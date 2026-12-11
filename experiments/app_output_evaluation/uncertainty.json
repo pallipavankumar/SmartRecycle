@@ -1,0 +1,11 @@
+{
+  "all_request_accuracy_95_percentile_group_bootstrap_interval": [
+    0.8448692818129176,
+    0.9129213483146067
+  ],
+  "replicates": 2000,
+  "seed": 20261026,
+  "macro_f1_all_requests": 0.9300248949099914,
+  "service_errors_retained": true,
+  "note": "One run of the deployed provider mixture; not a training-seed experiment or app camera/Blender evaluation."
+}

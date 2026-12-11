@@ -1,0 +1,7 @@
+# Replace this hostname with your real DNS name before starting.
+models.example.com {
+    request_body {
+        max_size 9MB
+    }
+    reverse_proxy 127.0.0.1:8000
+}

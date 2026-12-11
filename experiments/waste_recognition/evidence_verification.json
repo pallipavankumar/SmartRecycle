@@ -1,0 +1,13 @@
+{
+  "app_files_verified_unchanged": 94,
+  "app_check_skipped": false,
+  "changed_app_files": [],
+  "split_overlap": 0,
+  "seeds_verified": [
+    2026,
+    42,
+    7
+  ],
+  "metrics_recomputed_from_saved_probabilities": true,
+  "checkpoint_selection_uses_validation_only": true
+}

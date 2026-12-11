@@ -1,0 +1,8 @@
+{
+  "plastic_bottle": "assets/models/plastic/plastic_bottle.glb",
+  "glass_bottle": "assets/models/glass/glass_bottle.glb",
+  "aluminum_can": "assets/models/metal/aluminum_can.glb",
+  "cardboard_box": "assets/models/paper/cardboard_box.glb",
+  "banana_peel": "assets/models/organic/banana_peel.glb",
+  "battery": "assets/models/e_waste/battery.glb"
+}

@@ -1,0 +1,14 @@
+{
+  "all_378_images_accounted_for": true,
+  "scorable_images": 357,
+  "diagnostic_only_images": 21,
+  "raw_analysis_to_final_app_gate_reproduced": true,
+  "metrics_recomputed": true,
+  "cohort_and_data_hashes_verified": true,
+  "app_files_verified_unchanged": 94,
+  "all_request_correct": 314,
+  "all_request_agreement": 0.8795518207282913,
+  "valid_response_agreement": 0.9048991354466859,
+  "all_request_macro_f1": 0.9300248949099914,
+  "service_failures": 10
+}

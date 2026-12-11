@@ -1,0 +1,62 @@
+[
+  {
+    "id": "plastic_bottle",
+    "objectName": "Plastic Bottle",
+    "material": "PET Plastic",
+    "category": "Plastic",
+    "recyclability": "Commonly recyclable",
+    "reusability": "Depends on condition",
+    "modelId": "plastic_bottle",
+    "modelPath": "assets/models/plastic/plastic_bottle.glb"
+  },
+  {
+    "id": "cardboard_box",
+    "objectName": "Cardboard Box",
+    "material": "Cardboard",
+    "category": "Paper",
+    "recyclability": "Highly recyclable",
+    "reusability": "Reusable for storage/shipping",
+    "modelId": "cardboard_box",
+    "modelPath": "assets/models/paper/cardboard_box.glb"
+  },
+  {
+    "id": "banana_peel",
+    "objectName": "Banana Peel",
+    "material": "Organic",
+    "category": "Organic",
+    "recyclability": "Compostable",
+    "reusability": "Not reusable",
+    "modelId": "banana_peel",
+    "modelPath": "assets/models/organic/banana_peel.glb"
+  },
+  {
+    "id": "battery",
+    "objectName": "Battery",
+    "material": "Mixed Metals/Chemicals",
+    "category": "E-Waste",
+    "recyclability": "Specialized recycling required",
+    "reusability": "Rechargeable types are reusable",
+    "modelId": "battery",
+    "modelPath": "assets/models/e_waste/battery.glb"
+  },
+  {
+    "id": "aluminum_can",
+    "objectName": "Aluminum Can",
+    "material": "Aluminum",
+    "category": "Metal",
+    "recyclability": "Highly recyclable",
+    "reusability": "Not reusable",
+    "modelId": "aluminum_can",
+    "modelPath": "assets/models/metal/aluminum_can.glb"
+  },
+  {
+    "id": "glass_bottle",
+    "objectName": "Glass Bottle",
+    "material": "Glass",
+    "category": "Glass",
+    "recyclability": "Highly recyclable",
+    "reusability": "Reusable if cleaned",
+    "modelId": "glass_bottle",
+    "modelPath": "assets/models/glass/glass_bottle.glb"
+  }
+]

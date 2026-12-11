@@ -1,0 +1,12 @@
+{
+  "appId": "com.therecycleapp.android",
+  "appName": "The Recycle App",
+  "webDir": "dist",
+  "plugins": {
+    "SystemBars": { "style": "LIGHT" }
+  },
+  "server": {
+    "cleartext": true,
+    "androidScheme": "https"
+  }
+}

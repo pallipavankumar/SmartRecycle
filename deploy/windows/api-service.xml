@@ -1,0 +1,13 @@
+<service>
+  <id>SmartRecycleAPI</id>
+  <name>SmartRecycle model service</name>
+  <description>Authenticated photo analysis and isolated Blender generation.</description>
+  <executable>%BASE%\..\..\.venv\Scripts\python.exe</executable>
+  <arguments>-u -m uvicorn backend.server:app --host 127.0.0.1 --port 8000 --no-access-log</arguments>
+  <workingdirectory>%BASE%\..\..</workingdirectory>
+  <env name="REMOTE_MODE" value="1" />
+  <startmode>Automatic</startmode>
+  <onfailure action="restart" delay="10 sec" />
+  <stoptimeout>150 sec</stoptimeout>
+  <log mode="roll-by-size"><sizeThreshold>10240</sizeThreshold><keepFiles>3</keepFiles></log>
+</service>

@@ -1,0 +1,40 @@
+{
+  "created_at": "2026-10-26T16:48:46.816699+00:00",
+  "n_images": 378,
+  "n_category_scorable": 357,
+  "source_manifest_sha256": "5aea3d7b14a56d6a76d912bb8b542d4da77610e3805107358954a1b9b87581cc",
+  "cohort_sha256": "86e87a8446331b4e194b308e7fe38051e0ee574248c5b7b9fe0c6156680fd8fb",
+  "app_snapshot_sha256": "f53ea6a16d4c2ff0236640a388c767321fbf6364a8cc39ef12685e33c9b27d04",
+  "app_files_verified": 94,
+  "mapping": {
+    "cardboard": "Paper",
+    "paper": "Paper",
+    "plastic": "Plastic",
+    "metal": "Metal",
+    "glass": "Glass"
+  },
+  "unmapped_label": "trash",
+  "classes_scored": [
+    "Paper",
+    "Plastic",
+    "Metal",
+    "Glass"
+  ],
+  "provider_order": [
+    "reka",
+    "groq",
+    "gemini"
+  ],
+  "vision_models": {
+    "reka": "glm5.3-flash",
+    "groq": "qwen/qwen3.8-27b",
+    "gemini": "gemini-3.5-flash-lite"
+  },
+  "endpoint_stage": "Existing backend identification functions, before Blender; no UI or generation-success claim",
+  "inputs": "Single image only; empty objectHint and municipality; confirmedElectronics false; no labels or filenames sent",
+  "sample_policy": "All 378 held-out TrashNet images; labels and cohort frozen before any API prediction",
+  "scoring": "Exact final app category against mapped author label on 357 mappable images; Unknown/other category are incorrect in overall scorable accuracy. Report accepted coverage and conditional accuracy separately. Service errors retained separately and in an all-request success metric.",
+  "trash_policy": "All 21 trash images are sent and recorded, but not assigned an invented app truth category; excluded from category accuracy.",
+  "scope": "Four app material categories only. No ground truth for product name, electronics, organic, composites, biodegradability or 3D fidelity.",
+  "retries": "Existing provider fallback only. No per-image retry or dropping failures to improve scores. A service outage stops the batch; unattempted images stay pending."
+}

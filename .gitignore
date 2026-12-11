@@ -1,0 +1,74 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+backend/.env
+backend/data/
+backend/runtime/
+__pycache__/
+*.pyc
+.venv/
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Credentials, private settings and signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+google-services.json
+service-account*.json
+credentials*.json
+
+# Local build output, downloaded tools and generated model history
+/tmp/
+/output/
+/gen/
+/android.zip
+/public/generated_models/
+# Legacy model catalog is not used by the current image-to-Blender app.
+/public/models/
+/public/assets/models/
+/android/local.properties
+
+# Local reports and source attachments; maintain curated documentation in docs/.
+/*.pdf
+/*.docx
+/Project Report/
+/PROJECT_REPORT_DRAFT.md
+/build_report_doc.py
+
+# Re-download public data and train weights with the experiment setup scripts.
+/experiments/waste_recognition/data/images/
+/experiments/waste_recognition/data/*.zip
+/experiments/waste_recognition/cache/
+/experiments/waste_recognition/runs/
+/experiments/waste_recognition/figures/
+/experiments/app_output_evaluation/responses/
+/experiments/app_output_evaluation/figures/
+*.pt
+*.pth
+*.safetensors

@@ -1,0 +1,7 @@
+class,train,validation,test
+cardboard,282,60,61
+glass,348,75,75
+metal,288,61,60
+paper,415,90,89
+plastic,336,72,72
+trash,95,21,21

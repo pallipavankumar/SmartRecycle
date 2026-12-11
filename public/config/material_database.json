@@ -1,0 +1,218 @@
+[
+  {
+    "id": "earbuds_case",
+    "objectName": "Earbuds Charging Case",
+    "material": "Polycarbonate Case with Lithium-Ion Battery & Microcircuitry",
+    "category": "E-Waste",
+    "modelPath": "models/earbuds_case.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "metal_water_bottle",
+    "objectName": "Metal Water Bottle",
+    "material": "Food-Grade 18/8 Stainless Steel / Aluminum",
+    "category": "Metal",
+    "modelPath": "models/metal_water_bottle.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "scissors",
+    "objectName": "Scissors",
+    "material": "Stainless Steel Blades & Recyclable Plastic Handles",
+    "category": "Metal",
+    "modelPath": "models/scissors.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "laptop",
+    "objectName": "Laptop",
+    "material": "Aluminum Unibody, Lithium Battery & Circuit Board",
+    "category": "E-Waste",
+    "modelPath": "models/laptop.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "chicken_paprika",
+    "objectName": "Food Waste",
+    "material": "Organic Food Waste / Kitchen Scraps",
+    "category": "Organic",
+    "modelPath": "models/chicken_paprika.glb",
+    "targetBin": "Organic"
+  },
+  {
+    "id": "banana_peel",
+    "objectName": "Banana Peel",
+    "material": "Fruit / Compostable Biomass",
+    "category": "Organic",
+    "modelPath": "models/banana_peel.glb",
+    "targetBin": "Organic"
+  },
+  {
+    "id": "hay_fruit_composter",
+    "objectName": "Compost & Organic Waste",
+    "material": "Organic Compost",
+    "category": "Organic",
+    "modelPath": "models/hay_fruit_composter.glb",
+    "targetBin": "Organic"
+  },
+  {
+    "id": "hand_gripper",
+    "objectName": "Hand Gripper",
+    "material": "High-Carbon Steel & Aluminum",
+    "category": "Metal",
+    "modelPath": "models/hand_gripper.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "toy_idol",
+    "objectName": "Toy Idol",
+    "material": "Polyresin / Molded Plastic / Brass",
+    "category": "Plastic",
+    "modelPath": "models/toy_idol.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "toy_car",
+    "objectName": "Toy Car",
+    "material": "Recyclable Rigid Plastic (ABS/PP)",
+    "category": "Plastic",
+    "modelPath": "models/toy_car.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "computer_mouse",
+    "objectName": "Computer Mouse",
+    "material": "ABS Plastic & Electronic Circuitry",
+    "category": "E-Waste",
+    "modelPath": "models/computer_mouse.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "mobile_phone",
+    "objectName": "Mobile Phone",
+    "material": "Electronic Circuitry & Lithium Battery",
+    "category": "E-Waste",
+    "modelPath": "models/mobile_phone.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "phone_charger_with_usb_cable",
+    "objectName": "Phone Charger",
+    "material": "Copper Wiring & Transformer",
+    "category": "E-Waste",
+    "modelPath": "models/phone_charger_with_usb_cable.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "connector_-_usb_-_charger",
+    "objectName": "USB Cable",
+    "material": "Insulated Copper Cable",
+    "category": "E-Waste",
+    "modelPath": "models/connector_-_usb_-_charger.glb",
+    "targetBin": "E-Waste"
+  },
+  {
+    "id": "plastic_water_bottle",
+    "objectName": "Plastic Water Bottle",
+    "material": "PET Plastic",
+    "category": "Plastic",
+    "modelPath": "models/plastic_water_bottle.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "plastic_clamshell_container",
+    "objectName": "Plastic Container",
+    "material": "Rigid PET/PP Plastic",
+    "category": "Plastic",
+    "modelPath": "models/plastic_clamshell_container.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "blue_plastic_bag",
+    "objectName": "Plastic Bag",
+    "material": "LDPE Plastic Film",
+    "category": "Plastic",
+    "modelPath": "models/blue_plastic_bag.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "trash_bag",
+    "objectName": "Trash Bag",
+    "material": "HDPE/LDPE Film",
+    "category": "Plastic",
+    "modelPath": "models/trash_bag.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "plastic_box",
+    "objectName": "Plastic Box",
+    "material": "Polypropylene Plastic",
+    "category": "Plastic",
+    "modelPath": "models/plastic_box.glb",
+    "targetBin": "Plastic"
+  },
+  {
+    "id": "paper",
+    "objectName": "Paper Sheets",
+    "material": "Recyclable Paper",
+    "category": "Paper",
+    "modelPath": "models/paper.glb",
+    "targetBin": "Paper"
+  },
+  {
+    "id": "pile_of_papers",
+    "objectName": "Pile of Papers",
+    "material": "Office Paper / Documents",
+    "category": "Paper",
+    "modelPath": "models/pile_of_papers.glb",
+    "targetBin": "Paper"
+  },
+  {
+    "id": "cardboard_box",
+    "objectName": "Cardboard Box",
+    "material": "Corrugated Cardboard",
+    "category": "Paper",
+    "modelPath": "models/cardboard_box.glb",
+    "targetBin": "Paper"
+  },
+  {
+    "id": "aluminium_can_500ml",
+    "objectName": "Aluminum Can",
+    "material": "Recyclable Aluminum",
+    "category": "Metal",
+    "modelPath": "models/aluminium_can_500ml.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "metal_can",
+    "objectName": "Metal Can",
+    "material": "Tinplate Steel",
+    "category": "Metal",
+    "modelPath": "models/metal_can.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "low_poly_tin__soda_cans_pixels",
+    "objectName": "Soda Cans",
+    "material": "Aluminum",
+    "category": "Metal",
+    "modelPath": "models/low_poly_tin__soda_cans_pixels.glb",
+    "targetBin": "Metal"
+  },
+  {
+    "id": "glass_bottle",
+    "objectName": "Glass Bottle",
+    "material": "Flint Glass",
+    "category": "Glass",
+    "modelPath": "models/glass_bottle.glb",
+    "targetBin": "Glass"
+  },
+  {
+    "id": "simple_glass_bottle",
+    "objectName": "Simple Glass Bottle",
+    "material": "Recycled Glass",
+    "category": "Glass",
+    "modelPath": "models/simple_glass_bottle.glb",
+    "targetBin": "Glass"
+  }
+]

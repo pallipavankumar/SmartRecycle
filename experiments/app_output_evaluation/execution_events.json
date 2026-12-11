@@ -1,0 +1,79 @@
+[
+  {
+    "event": "Restart evaluator between requests to use two workers; all received responses retained",
+    "at": "2026-10-26T17:06:39.845416+00:00",
+    "completed_records": 50,
+    "seconds_after_record_save": 0.021965742111206055,
+    "serial_workers": 1,
+    "next_workers": 2
+  },
+  {
+    "event": "Return to serial requests after two concurrent batches each hit a Gemini 503. All results/failures retained; no model, prompt, label or scoring changes.",
+    "at": "2026-10-26T17:10:39.046498+00:00",
+    "workers": 1
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:26:03.363813+00:00",
+    "new_records": 44,
+    "new_valid_outputs": 43,
+    "pending": 278,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:29:02.205118+00:00",
+    "new_records": 9,
+    "new_valid_outputs": 8,
+    "pending": 269,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:31:22.370028+00:00",
+    "new_records": 7,
+    "new_valid_outputs": 6,
+    "pending": 262,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:33:04.186814+00:00",
+    "new_records": 5,
+    "new_valid_outputs": 4,
+    "pending": 257,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:47:26.007828+00:00",
+    "new_records": 41,
+    "new_valid_outputs": 40,
+    "pending": 216,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T17:50:48.103952+00:00",
+    "new_records": 12,
+    "new_valid_outputs": 11,
+    "pending": 204,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T18:12:46.417249+00:00",
+    "new_records": 85,
+    "new_valid_outputs": 84,
+    "pending": 119,
+    "consecutive_low_progress_outages": 0
+  },
+  {
+    "event": "Outage-limited serial batch",
+    "at": "2026-10-26T18:20:40.796283+00:00",
+    "new_records": 16,
+    "new_valid_outputs": 15,
+    "pending": 103,
+    "consecutive_low_progress_outages": 0
+  }
+]

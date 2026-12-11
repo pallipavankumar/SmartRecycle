@@ -1,0 +1,62 @@
+[
+  {
+    "path": "data/images/glass/glass115.jpg",
+    "class": "glass",
+    "label": 1,
+    "sha256": "81546d1362d75fc60718e5852593c58f66f813e8c1e9d1eae6871fedb02e2868",
+    "pixel_sha256": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d",
+    "phash": "f363092c67333b89",
+    "dhash": "c8c8cccccccc8c94",
+    "reason": "identical decoded pixels carry conflicting labels"
+  },
+  {
+    "path": "data/images/metal/metal91.jpg",
+    "class": "metal",
+    "label": 2,
+    "sha256": "81546d1362d75fc60718e5852593c58f66f813e8c1e9d1eae6871fedb02e2868",
+    "pixel_sha256": "684010bfdc81e925e7be6b70521ce2169c41e63d88a75ee7a3451683df38278d",
+    "phash": "f363092c67333b89",
+    "dhash": "c8c8cccccccc8c94",
+    "reason": "identical decoded pixels carry conflicting labels"
+  },
+  {
+    "path": "data/images/glass/glass176.jpg",
+    "class": "glass",
+    "label": 1,
+    "sha256": "c41b99aec8a3257c8668a2144ebbaf8042018f0a85d88e22bf4e413b43693dd8",
+    "pixel_sha256": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100",
+    "phash": "95e5f8aa074b264d",
+    "dhash": "860e46646464b87c",
+    "reason": "identical decoded pixels carry conflicting labels"
+  },
+  {
+    "path": "data/images/plastic/plastic152.jpg",
+    "class": "plastic",
+    "label": 4,
+    "sha256": "c41b99aec8a3257c8668a2144ebbaf8042018f0a85d88e22bf4e413b43693dd8",
+    "pixel_sha256": "25fbdb9baa0a577acbab2a31896f96c4451d6df8b0f9f59cdf52734db579c100",
+    "phash": "95e5f8aa074b264d",
+    "dhash": "860e46646464b87c",
+    "reason": "identical decoded pixels carry conflicting labels"
+  },
+  {
+    "path": "data/images/glass/glass389.jpg",
+    "class": "glass",
+    "label": 1,
+    "sha256": "e971f4f8f50e960e454ea724cec922fc2988bbf4027aa48b553e139bb5890968",
+    "pixel_sha256": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548",
+    "phash": "ea4e91b5873292b6",
+    "dhash": "020305030716949c",
+    "reason": "identical decoded pixels carry conflicting labels"
+  },
+  {
+    "path": "data/images/plastic/plastic332.jpg",
+    "class": "plastic",
+    "label": 4,
+    "sha256": "e971f4f8f50e960e454ea724cec922fc2988bbf4027aa48b553e139bb5890968",
+    "pixel_sha256": "0d1773b331b5c727c6546f213437b508f40976b9c59e088f777eb57fbedd0548",
+    "phash": "ea4e91b5873292b6",
+    "dhash": "020305030716949c",
+    "reason": "identical decoded pixels carry conflicting labels"
+  }
+]

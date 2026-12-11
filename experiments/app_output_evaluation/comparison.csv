@@ -1,0 +1,379 @@
+id,path,source_label,expected_app_category,status,predicted_category,object_name,needs_another_view,provider_model,seconds
+image_001,data/images/cardboard/cardboard286.jpg,cardboard,Paper,ok,Composite,Yogurt carton,False,groq:qwen/qwen3.8-27b,2.648
+image_002,data/images/glass/glass163.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,23.986
+image_003,data/images/metal/metal307.jpg,metal,Metal,ok,Metal,Canned beans,False,gemini:gemini-3.5-flash-lite,17.774
+image_004,data/images/paper/paper367.jpg,paper,Paper,ok,Paper,colored paper collage pieces,False,groq:qwen/qwen3.8-27b,3.768
+image_005,data/images/plastic/plastic335.jpg,plastic,Plastic,ok,Unknown,Crushed clear plastic bottle,True,groq:qwen/qwen3.8-27b,2.953
+image_006,data/images/trash/trash79.jpg,trash,,ok,Composite,Fruit Flavored Snacks Wrapper,False,gemini:gemini-3.5-flash-lite,21.602
+image_007,data/images/cardboard/cardboard120.jpg,cardboard,Paper,ok,Paper,Corrugated cardboard sheet,False,gemini:gemini-3.5-flash-lite,18.757
+image_008,data/images/glass/glass372.jpg,glass,Glass,ok,Glass,Glass bottle,False,groq:qwen/qwen3.8-27b,3.824
+image_009,data/images/metal/metal395.jpg,metal,Metal,ok,Metal,Metal food can,False,gemini:gemini-3.5-flash-lite,25.638
+image_010,data/images/paper/paper94.jpg,paper,Paper,ok,Composite,Crushed paper packaging containing a razor,True,gemini:gemini-3.5-flash-lite,26.427
+image_011,data/images/plastic/plastic154.jpg,plastic,Plastic,ok,Composite,Small glass bottle with red cap,False,groq:qwen/qwen3.8-27b,2.425
+image_012,data/images/trash/trash16.jpg,trash,,ok,Paper,Used brown paper towel,False,gemini:gemini-3.5-flash-lite,26.577
+image_013,data/images/cardboard/cardboard3.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,16.78
+image_014,data/images/glass/glass220.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,17.698
+image_015,data/images/metal/metal83.jpg,metal,Metal,ok,Metal,Metal Food Can,False,gemini:gemini-3.5-flash-lite,27.312
+image_016,data/images/paper/paper594.jpg,paper,Paper,ok,Paper,cardboard packaging box,False,gemini:gemini-3.5-flash-lite,26.78
+image_017,data/images/plastic/plastic36.jpg,plastic,Plastic,ok,Plastic,plastic bottle,False,gemini:gemini-3.5-flash-lite,23.781
+image_018,data/images/trash/trash92.jpg,trash,,ok,Organic,Textured slab,True,groq:qwen/qwen3.8-27b,2.908
+image_019,data/images/cardboard/cardboard318.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,27.775
+image_020,data/images/glass/glass160.jpg,glass,Glass,ok,Glass,glass jar bottom,True,gemini:gemini-3.5-flash-lite,26.41
+image_021,data/images/metal/metal127.jpg,metal,Metal,ok,Composite,Circular optical accessory (possibly a macro lens or lens adapter ring),True,groq:qwen/qwen3.8-27b,2.67
+image_022,data/images/paper/paper500.jpg,paper,Paper,ok,Paper,Paper Document,False,gemini:gemini-3.5-flash-lite,25.839
+image_023,data/images/plastic/plastic266.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,24.846
+image_024,data/images/trash/trash124.jpg,trash,,ok,Paper,Open cardboard packaging box,True,groq:qwen/qwen3.8-27b,5.042
+image_025,data/images/cardboard/cardboard61.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,22.795
+image_026,data/images/glass/glass196.jpg,glass,Glass,ok,Glass,wine glass,False,gemini:gemini-3.5-flash-lite,18.427
+image_027,data/images/metal/metal22.jpg,metal,Metal,ok,Metal,Metal Jar Lid,False,gemini:gemini-3.5-flash-lite,20.422
+image_028,data/images/paper/paper186.jpg,paper,Paper,ok,Paper,Paper promotional flyer,False,gemini:gemini-3.5-flash-lite,21.19
+image_029,data/images/plastic/plastic160.jpg,plastic,Plastic,ok,Plastic,plastic milk jug,False,gemini:gemini-3.5-flash-lite,26.607
+image_030,data/images/trash/trash30.jpg,trash,,ok,Paper,crumpled paper towel,False,gemini:gemini-3.5-flash-lite,28.196
+image_031,data/images/cardboard/cardboard192.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,gemini:gemini-3.5-flash-lite,22.796
+image_032,data/images/glass/glass384.jpg,glass,Glass,ok,Glass,Wine Bottle,False,gemini:gemini-3.5-flash-lite,31.456
+image_033,data/images/metal/metal319.jpg,metal,Metal,ok,Metal,Crumpled aluminum foil sheet,False,gemini:gemini-3.5-flash-lite,29.41
+image_034,data/images/paper/paper153.jpg,paper,Paper,ok,Paper,Paper Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,19.653
+image_035,data/images/plastic/plastic330.jpg,plastic,Plastic,ok,Plastic,Plastic grape container,False,gemini:gemini-3.5-flash-lite,42.724
+image_036,data/images/trash/trash115.jpg,trash,,ok,Composite,Crushed snack packaging,False,gemini:gemini-3.5-flash-lite,35.999
+image_037,data/images/cardboard/cardboard2.jpg,cardboard,Paper,ok,Unknown,Corrugated cardboard box,True,groq:qwen/qwen3.8-27b,3.252
+image_038,data/images/glass/glass306.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,15.299
+image_039,data/images/metal/metal54.jpg,metal,Metal,ok,Metal,Crushed Metal Food Can,False,gemini:gemini-3.5-flash-lite,28.351
+image_040,data/images/paper/paper411.jpg,paper,Paper,ok,Paper,Black Friday Shopping Flyer,False,groq:qwen/qwen3.8-27b,3.828
+image_041,data/images/plastic/plastic219.jpg,plastic,Plastic,ok,Plastic,Plastic Jug with Cap,False,gemini:gemini-3.5-flash-lite,18.154
+image_042,data/images/trash/trash122.jpg,trash,,ok,Composite,Wrapped Candy,False,gemini:gemini-3.5-flash-lite,18.658
+image_043,data/images/cardboard/cardboard212.jpg,cardboard,Paper,ok,Paper,Torn paper packaging,False,groq:qwen/qwen3.8-27b,3.708
+image_044,data/images/glass/glass39.jpg,glass,Glass,ok,Glass,glass jar,False,gemini:gemini-3.5-flash-lite,16.302
+image_045,data/images/metal/metal266.jpg,metal,Metal,ok,Metal,Crumpled aluminum foil sheet,False,gemini:gemini-3.5-flash-lite,28.817
+image_046,data/images/paper/paper369.jpg,paper,Paper,ok,Paper,grocery_flyer_newsprint,False,groq:qwen/qwen3.8-27b,3.983
+image_047,data/images/plastic/plastic462.jpg,plastic,Plastic,ok,Plastic,Crushed Flexible Packaging Wrapper,False,gemini:gemini-3.5-flash-lite,17.882
+image_048,data/images/trash/trash24.jpg,trash,,ok,Plastic,Resealable plastic food storage bag,False,gemini:gemini-3.5-flash-lite,30.387
+image_049,data/images/cardboard/cardboard202.jpg,cardboard,Paper,ok,Paper,Corrugated cardboard box fragment,False,groq:qwen/qwen3.8-27b,3.97
+image_050,data/images/glass/glass185.jpg,glass,Glass,ok,Glass,glass jar with metal lid,False,gemini:gemini-3.5-flash-lite,21.698
+image_051,data/images/metal/metal71.jpg,metal,Metal,ok,Metal,Canned Food Can,False,gemini:gemini-3.5-flash-lite,28.402
+image_052,data/images/paper/paper567.jpg,paper,Paper,ok,Paper,Crumpled paper scrap,False,groq:qwen/qwen3.8-27b,3.489
+image_053,data/images/plastic/plastic61.jpg,plastic,Plastic,error,,,,,6.318
+image_054,data/images/trash/trash76.jpg,trash,,ok,Paper,Paper napkin with food residue,False,gemini:gemini-3.5-flash-lite,32.329
+image_055,data/images/cardboard/cardboard352.jpg,cardboard,Paper,ok,Paper,Cardboard shipping box,False,groq:qwen/qwen3.8-27b,3.026
+image_056,data/images/glass/glass366.jpg,glass,Glass,error,,,,,11.727
+image_057,data/images/metal/metal186.jpg,metal,Metal,ok,Metal,Metal food can,False,gemini:gemini-3.5-flash-lite,21.518
+image_058,data/images/paper/paper527.jpg,paper,Paper,ok,Paper,Paper promotional flyer,False,gemini:gemini-3.5-flash-lite,24.767
+image_059,data/images/plastic/plastic54.jpg,plastic,Plastic,ok,Plastic,Drain Bottle,True,groq:qwen/qwen3.8-27b,4.564
+image_060,data/images/trash/trash59.jpg,trash,,ok,Paper,crumpled paper towel,False,gemini:gemini-3.5-flash-lite,20.836
+image_061,data/images/cardboard/cardboard92.jpg,cardboard,Paper,ok,Paper,cardboard box panel,False,gemini:gemini-3.5-flash-lite,24.47
+image_062,data/images/glass/glass218.jpg,glass,Glass,ok,Glass,Salsa glass bottle,False,groq:qwen/qwen3.8-27b,2.975
+image_063,data/images/metal/metal10.jpg,metal,Metal,ok,Metal,Aluminum Beverage Can,False,gemini:gemini-3.5-flash-lite,22.611
+image_064,data/images/paper/paper423.jpg,paper,Paper,ok,Paper,Magazine page,False,gemini:gemini-3.5-flash-lite,20.54
+image_065,data/images/plastic/plastic244.jpg,plastic,Plastic,ok,Plastic,clear plastic egg carton,False,gemini:gemini-3.5-flash-lite,27.926
+image_066,data/images/trash/trash27.jpg,trash,,ok,Composite,crushed foil snack wrapper,False,gemini:gemini-3.5-flash-lite,20.229
+image_067,data/images/cardboard/cardboard180.jpg,cardboard,Paper,ok,Paper,Open cardboard box,False,groq:qwen/qwen3.8-27b,3.326
+image_068,data/images/glass/glass41.jpg,glass,Glass,ok,Glass,glass jar,False,gemini:gemini-3.5-flash-lite,23.445
+image_069,data/images/metal/metal212.jpg,metal,Metal,ok,Metal,crushed beverage can,False,gemini:gemini-3.5-flash-lite,19.419
+image_070,data/images/paper/paper103.jpg,paper,Paper,ok,Paper,Paper Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,27.516
+image_071,data/images/plastic/plastic405.jpg,plastic,Plastic,ok,Plastic,clear plastic tray,False,gemini:gemini-3.5-flash-lite,25.906
+image_072,data/images/trash/trash35.jpg,trash,,ok,Plastic,Disused white plastic cup,False,groq:qwen/qwen3.8-27b,3.938
+image_073,data/images/cardboard/cardboard207.jpg,cardboard,Paper,ok,Paper,cardboard mailer envelope,False,gemini:gemini-3.5-flash-lite,25.339
+image_074,data/images/glass/glass269.jpg,glass,Glass,ok,Glass,Glass Vodka Bottle,False,gemini:gemini-3.5-flash-lite,18.97
+image_075,data/images/metal/metal177.jpg,metal,Metal,ok,Metal,Aluminium foil food container tray,False,gemini:gemini-3.5-flash-lite,22.231
+image_076,data/images/paper/paper26.jpg,paper,Paper,ok,Paper,Printed paper advertisement circular,False,gemini:gemini-3.5-flash-lite,25.302
+image_077,data/images/plastic/plastic341.jpg,plastic,Plastic,ok,Plastic,Plastic Jug,False,gemini:gemini-3.5-flash-lite,19.532
+image_078,data/images/trash/trash37.jpg,trash,,ok,Paper,crumpled brown paper bag,False,gemini:gemini-3.5-flash-lite,32.783
+image_079,data/images/cardboard/cardboard381.jpg,cardboard,Paper,ok,Paper,Corrugated cardboard box,False,groq:qwen/qwen3.8-27b,3.349
+image_080,data/images/glass/glass10.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,20.158
+image_081,data/images/metal/metal148.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,24.776
+image_082,data/images/paper/paper490.jpg,paper,Paper,ok,Paper,Advertising flyer,False,gemini:gemini-3.5-flash-lite,29.316
+image_083,data/images/plastic/plastic331.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,21.683
+image_084,data/images/trash/trash12.jpg,trash,,ok,Plastic,crumpled empty flexible plastic product pouch,True,groq:qwen/qwen3.8-27b,4.287
+image_085,data/images/cardboard/cardboard357.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,28.388
+image_086,data/images/glass/glass157.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,31.777
+image_087,data/images/metal/metal235.jpg,metal,Metal,ok,Metal,Aluminum Beverage Can,False,gemini:gemini-3.5-flash-lite,36.157
+image_088,data/images/paper/paper91.jpg,paper,Paper,ok,Paper,White paper pull-flap mailer,True,groq:qwen/qwen3.8-27b,3.452
+image_089,data/images/plastic/plastic153.jpg,plastic,Plastic,ok,Plastic,Small plastic bottle with red cap and label,False,gemini:gemini-3.5-flash-lite,21.552
+image_090,data/images/trash/trash6.jpg,trash,,ok,Plastic,crumpled plastic film bag,False,gemini:gemini-3.5-flash-lite,25.455
+image_091,data/images/cardboard/cardboard375.jpg,cardboard,Paper,ok,Paper,cardboard box with blue tape,False,gemini:gemini-3.5-flash-lite,16.634
+image_092,data/images/glass/glass69.jpg,glass,Glass,ok,Glass,amber glass bottle,False,gemini:gemini-3.5-flash-lite,22.018
+image_093,data/images/metal/metal26.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,23.854
+image_094,data/images/paper/paper261.jpg,paper,Paper,ok,Paper,Ruled paper sheet,False,gemini:gemini-3.5-flash-lite,28.217
+image_095,data/images/plastic/plastic139.jpg,plastic,Plastic,ok,Plastic,Plastic juice bottle,False,gemini:gemini-3.5-flash-lite,25.504
+image_096,data/images/trash/trash74.jpg,trash,,ok,Paper,used paper towel,False,gemini:gemini-3.5-flash-lite,15.274
+image_097,data/images/cardboard/cardboard271.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,12.06
+image_098,data/images/glass/glass167.jpg,glass,Glass,ok,Glass,Glass bottle neck and opening,True,gemini:gemini-3.5-flash-lite,18.154
+image_099,data/images/metal/metal282.jpg,metal,Metal,ok,Metal,Aluminum beverage can,False,gemini:gemini-3.5-flash-lite,17.818
+image_100,data/images/paper/paper226.jpg,paper,Paper,error,,,,,8.192
+image_101,data/images/plastic/plastic239.jpg,plastic,Plastic,ok,Plastic,Clear Plastic Clamshell Container,False,gemini:gemini-3.5-flash-lite,13.008
+image_102,data/images/trash/trash57.jpg,trash,,ok,Composite,Candy Wrapper,False,gemini:gemini-3.5-flash-lite,32.249
+image_103,data/images/cardboard/cardboard372.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,groq:qwen/qwen3.8-27b,2.892
+image_104,data/images/glass/glass84.jpg,glass,Glass,ok,Glass,glass bottle neck and opening,False,gemini:gemini-3.5-flash-lite,18.706
+image_105,data/images/metal/metal46.jpg,metal,Metal,ok,Metal,crumpled aluminum foil sheet,False,gemini:gemini-3.5-flash-lite,12.615
+image_106,data/images/paper/paper268.jpg,paper,Paper,ok,Paper,Printed promotional flyer,False,groq:qwen/qwen3.8-27b,2.877
+image_107,data/images/plastic/plastic144.jpg,plastic,Plastic,ok,Unknown,plastic container fragment,True,gemini:gemini-3.5-flash-lite,13.288
+image_108,data/images/trash/trash41.jpg,trash,,ok,Composite,Chocolate square foil wrapper,False,gemini:gemini-3.5-flash-lite,14.363
+image_109,data/images/cardboard/cardboard374.jpg,cardboard,Paper,error,,,,,10.897
+image_110,data/images/glass/glass302.jpg,glass,Glass,ok,Glass,Small glass jar or cosmetic container,False,groq:qwen/qwen3.8-27b,3.267
+image_111,data/images/metal/metal100.jpg,metal,Metal,ok,Metal,crushed aluminum beverage can,False,gemini:gemini-3.5-flash-lite,12.532
+image_112,data/images/paper/paper466.jpg,paper,Paper,ok,Composite,razor,False,gemini:gemini-3.5-flash-lite,16.321
+image_113,data/images/plastic/plastic233.jpg,plastic,Plastic,ok,Plastic,plastic container base,False,gemini:gemini-3.5-flash-lite,15.446
+image_114,data/images/trash/trash120.jpg,trash,,ok,Plastic,Deodorant Stick,False,gemini:gemini-3.5-flash-lite,15.161
+image_115,data/images/cardboard/cardboard364.jpg,cardboard,Paper,ok,Paper,Corrugated cardboard edge,False,groq:qwen/qwen3.8-27b,3.623
+image_116,data/images/glass/glass438.jpg,glass,Glass,error,,,,,18.114
+image_117,data/images/metal/metal326.jpg,metal,Metal,ok,Metal,Mouton aluminum beverage can,False,groq:qwen/qwen3.8-27b,3.323
+image_118,data/images/paper/paper313.jpg,paper,Paper,ok,Paper,Crushed paper flyer,False,gemini:gemini-3.5-flash-lite,14.175
+image_119,data/images/plastic/plastic114.jpg,plastic,Plastic,ok,Unknown,Unclear object or blurred bottle portion,True,gemini:gemini-3.5-flash-lite,10.121
+image_120,data/images/trash/trash53.jpg,trash,,ok,Plastic,small plastic sachet,False,gemini:gemini-3.5-flash-lite,13.22
+image_121,data/images/cardboard/cardboard361.jpg,cardboard,Paper,error,,,,,6.922
+image_122,data/images/glass/glass149.jpg,glass,Glass,ok,Glass,Glass Water Bottle,False,groq:qwen/qwen3.8-27b,3.267
+image_123,data/images/metal/metal280.jpg,metal,Metal,ok,Metal,Crushed Beverage Can,False,gemini:gemini-3.5-flash-lite,58.468
+image_124,data/images/paper/paper80.jpg,paper,Paper,ok,Paper,Flattened cardboard packaging fragment,False,gemini:gemini-3.5-flash-lite,20.223
+image_125,data/images/plastic/plastic310.jpg,plastic,Plastic,ok,Plastic,Milk Jug,False,gemini:gemini-3.5-flash-lite,15.747
+image_126,data/images/trash/trash21.jpg,trash,,ok,Composite,Crushed cookie wrapper,False,gemini:gemini-3.5-flash-lite,14.534
+image_127,data/images/cardboard/cardboard140.jpg,cardboard,Paper,ok,Paper,cardboard box packaging,False,gemini:gemini-3.5-flash-lite,18.666
+image_128,data/images/glass/glass105.jpg,glass,Glass,ok,Glass,Wine Bottle,False,gemini:gemini-3.5-flash-lite,22.044
+image_129,data/images/metal/metal281.jpg,metal,Metal,ok,Metal,Metal Food Can,False,gemini:gemini-3.5-flash-lite,18.805
+image_130,data/images/paper/paper49.jpg,paper,Paper,ok,Paper,Grocery Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,32.652
+image_131,data/images/plastic/plastic56.jpg,plastic,Plastic,ok,Plastic,Clear Plastic Food Container Base,False,gemini:gemini-3.5-flash-lite,19.912
+image_132,data/images/cardboard/cardboard263.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,16.719
+image_133,data/images/glass/glass166.jpg,glass,Glass,ok,Glass,Green glass bottle,False,gemini:gemini-3.5-flash-lite,18.486
+image_134,data/images/metal/metal69.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,17.406
+image_135,data/images/paper/paper135.jpg,paper,Paper,ok,Paper,Paper flyers and coupons,False,gemini:gemini-3.5-flash-lite,19.624
+image_136,data/images/plastic/plastic197.jpg,plastic,Plastic,ok,Plastic,Plastic milk jug,False,gemini:gemini-3.5-flash-lite,16.435
+image_137,data/images/cardboard/cardboard356.jpg,cardboard,Paper,ok,Paper,Cardboard Box,False,gemini:gemini-3.5-flash-lite,20.658
+image_138,data/images/glass/glass382.jpg,glass,Glass,ok,Glass,empty glass jar,False,gemini:gemini-3.5-flash-lite,19.464
+image_139,data/images/metal/metal165.jpg,metal,Metal,ok,Metal,Crumpled aluminum foil,False,gemini:gemini-3.5-flash-lite,36.865
+image_140,data/images/paper/paper287.jpg,paper,Paper,ok,Paper,Magazine or Catalog,False,gemini:gemini-3.5-flash-lite,25.283
+image_141,data/images/plastic/plastic40.jpg,plastic,Plastic,ok,Glass,glass bottle,True,gemini:gemini-3.5-flash-lite,19.357
+image_142,data/images/cardboard/cardboard261.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,19.306
+image_143,data/images/glass/glass492.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,18.631
+image_144,data/images/metal/metal62.jpg,metal,Metal,ok,Metal,Canned Dark Red Kidney Beans,False,gemini:gemini-3.5-flash-lite,23.697
+image_145,data/images/paper/paper366.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,22.354
+image_146,data/images/plastic/plastic119.jpg,plastic,Plastic,ok,Plastic,Juice Bottle,False,gemini:gemini-3.5-flash-lite,20.169
+image_147,data/images/cardboard/cardboard337.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,gemini:gemini-3.5-flash-lite,17.018
+image_148,data/images/glass/glass68.jpg,glass,Glass,ok,Glass,Glass Beverage Bottle,False,gemini:gemini-3.5-flash-lite,20.322
+image_149,data/images/metal/metal162.jpg,metal,Metal,ok,Metal,Metal Can,False,gemini:gemini-3.5-flash-lite,18.164
+image_150,data/images/paper/paper496.jpg,paper,Paper,ok,Paper,Paper Advertisements and Coupons,False,gemini:gemini-3.5-flash-lite,20.84
+image_151,data/images/plastic/plastic334.jpg,plastic,Plastic,ok,Plastic,plastic soda bottle,False,gemini:gemini-3.5-flash-lite,14.146
+image_152,data/images/cardboard/cardboard267.jpg,cardboard,Paper,ok,Unknown,Cardboard box seam and edge,True,gemini:gemini-3.5-flash-lite,15.751
+image_153,data/images/glass/glass439.jpg,glass,Glass,ok,Plastic,Plastic Bottle,False,gemini:gemini-3.5-flash-lite,15.316
+image_154,data/images/metal/metal248.jpg,metal,Metal,ok,Metal,Metal Food Can,False,gemini:gemini-3.5-flash-lite,16.983
+image_155,data/images/paper/paper512.jpg,paper,Paper,ok,Paper,Newspaper flyer,False,gemini:gemini-3.5-flash-lite,11.392
+image_156,data/images/plastic/plastic34.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,11.115
+image_157,data/images/cardboard/cardboard342.jpg,cardboard,Paper,ok,Paper,cardboard box with packaging tape,False,gemini:gemini-3.5-flash-lite,14.273
+image_158,data/images/glass/glass417.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,12.467
+image_159,data/images/metal/metal383.jpg,metal,Metal,ok,Metal,Crushed Metal Beverage Can,False,gemini:gemini-3.5-flash-lite,10.315
+image_160,data/images/paper/paper76.jpg,paper,Paper,ok,Paper,Grocery Store Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,17.599
+image_161,data/images/plastic/plastic370.jpg,plastic,Plastic,ok,Plastic,Plastic juice bottle,False,gemini:gemini-3.5-flash-lite,12.291
+image_162,data/images/cardboard/cardboard383.jpg,cardboard,Paper,error,,,,,4.587
+image_163,data/images/glass/glass73.jpg,glass,Glass,ok,Composite,brown glass bottle with label,True,groq:qwen/qwen3.8-27b,3.15
+image_164,data/images/metal/metal273.jpg,metal,Metal,ok,Metal,Crushed Aluminum Can,False,gemini:gemini-3.5-flash-lite,14.421
+image_165,data/images/paper/paper442.jpg,paper,Paper,ok,Paper,Paper document fragment,True,gemini:gemini-3.5-flash-lite,11.571
+image_166,data/images/plastic/plastic17.jpg,plastic,Plastic,ok,Plastic,plastic clamshell container,False,gemini:gemini-3.5-flash-lite,13.195
+image_167,data/images/cardboard/cardboard144.jpg,cardboard,Paper,ok,Paper,torn corrugated cardboard piece,False,gemini:gemini-3.5-flash-lite,7.047
+image_168,data/images/glass/glass277.jpg,glass,Glass,ok,Glass,glass wine bottle,False,gemini:gemini-3.5-flash-lite,12.336
+image_169,data/images/metal/metal143.jpg,metal,Metal,ok,Metal,Soup can,False,gemini:gemini-3.5-flash-lite,12.077
+image_170,data/images/paper/paper25.jpg,paper,Paper,ok,Paper,Printed Paper Flyer,False,gemini:gemini-3.5-flash-lite,14.296
+image_171,data/images/plastic/plastic109.jpg,plastic,Plastic,ok,Plastic,egg carton packaging,False,gemini:gemini-3.5-flash-lite,17.951
+image_172,data/images/cardboard/cardboard280.jpg,cardboard,Paper,ok,Paper,cardboard shoebox,False,gemini:gemini-3.5-flash-lite,14.756
+image_173,data/images/glass/glass423.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,12.308
+image_174,data/images/metal/metal159.jpg,metal,Metal,error,,,,,8.207
+image_175,data/images/paper/paper386.jpg,paper,Paper,ok,Paper,Paper envelope,False,gemini:gemini-3.5-flash-lite,16.797
+image_176,data/images/plastic/plastic401.jpg,plastic,Plastic,ok,Plastic,Plastic Beverage Bottle,False,gemini:gemini-3.5-flash-lite,17.313
+image_177,data/images/cardboard/cardboard402.jpg,cardboard,Paper,ok,Paper,cardboard box interior,True,gemini:gemini-3.5-flash-lite,38.518
+image_178,data/images/glass/glass240.jpg,glass,Glass,ok,Glass,Glass bottle,False,gemini:gemini-3.5-flash-lite,21.383
+image_179,data/images/metal/metal47.jpg,metal,Metal,ok,Metal,Metal food can with paper label,False,gemini:gemini-3.5-flash-lite,15.603
+image_180,data/images/paper/paper353.jpg,paper,Paper,ok,Paper,Paper advertising flyer or circular,False,gemini:gemini-3.5-flash-lite,19.935
+image_181,data/images/plastic/plastic237.jpg,plastic,Plastic,ok,Plastic,plastic jug,False,gemini:gemini-3.5-flash-lite,16.789
+image_182,data/images/cardboard/cardboard27.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,12.119
+image_183,data/images/glass/glass91.jpg,glass,Glass,ok,Glass,glass jar with paper label,False,gemini:gemini-3.5-flash-lite,13.336
+image_184,data/images/metal/metal142.jpg,metal,Metal,ok,Metal,Metal Food Can,False,gemini:gemini-3.5-flash-lite,8.943
+image_185,data/images/paper/paper207.jpg,paper,Paper,ok,Paper,Paper Flyer,False,gemini:gemini-3.5-flash-lite,8.081
+image_186,data/images/plastic/plastic264.jpg,plastic,Plastic,ok,Unknown,plastic container corner,True,gemini:gemini-3.5-flash-lite,11.474
+image_187,data/images/cardboard/cardboard135.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,7.905
+image_188,data/images/glass/glass254.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,11.217
+image_189,data/images/metal/metal156.jpg,metal,Metal,ok,Metal,aluminum bottle,False,gemini:gemini-3.5-flash-lite,10.627
+image_190,data/images/paper/paper168.jpg,paper,Paper,ok,Paper,green cardboard box,False,gemini:gemini-3.5-flash-lite,8.778
+image_191,data/images/plastic/plastic450.jpg,plastic,Plastic,ok,Composite,packaged plastic food tray,False,gemini:gemini-3.5-flash-lite,10.391
+image_192,data/images/cardboard/cardboard93.jpg,cardboard,Paper,ok,Paper,cardboard box fragment,False,gemini:gemini-3.5-flash-lite,14.342
+image_193,data/images/glass/glass263.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,12.447
+image_194,data/images/metal/metal24.jpg,metal,Metal,ok,Metal,Metal Jar Lid,False,gemini:gemini-3.5-flash-lite,16.616
+image_195,data/images/paper/paper281.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,15.811
+image_196,data/images/plastic/plastic430.jpg,plastic,Plastic,ok,Plastic,Plastic Bottle Base,False,gemini:gemini-3.5-flash-lite,20.51
+image_197,data/images/cardboard/cardboard23.jpg,cardboard,Paper,ok,Unknown,unknown object,True,gemini:gemini-3.5-flash-lite,17.499
+image_198,data/images/glass/glass256.jpg,glass,Glass,ok,Glass,Amber Glass Bottle,False,gemini:gemini-3.5-flash-lite,11.764
+image_199,data/images/metal/metal360.jpg,metal,Metal,ok,Metal,Metal Can,False,gemini:gemini-3.5-flash-lite,23.171
+image_200,data/images/paper/paper503.jpg,paper,Paper,ok,Paper,crumpled lined paper,False,gemini:gemini-3.5-flash-lite,10.09
+image_201,data/images/plastic/plastic64.jpg,plastic,Plastic,ok,Plastic,Plastic Beverage Bottle,False,gemini:gemini-3.5-flash-lite,19.656
+image_202,data/images/cardboard/cardboard95.jpg,cardboard,Paper,ok,Paper,Flattened Cardboard Packaging,False,gemini:gemini-3.5-flash-lite,14.492
+image_203,data/images/glass/glass349.jpg,glass,Glass,ok,Glass,glass bottle,True,gemini:gemini-3.5-flash-lite,14.442
+image_204,data/images/metal/metal137.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,11.713
+image_205,data/images/paper/paper175.jpg,paper,Paper,ok,Composite,padded envelope,False,gemini:gemini-3.5-flash-lite,18.666
+image_206,data/images/plastic/plastic186.jpg,plastic,Plastic,ok,Plastic,Clear plastic egg carton with paper label,False,gemini:gemini-3.5-flash-lite,12.475
+image_207,data/images/cardboard/cardboard130.jpg,cardboard,Paper,ok,Paper,Flattened Cardboard Box,False,gemini:gemini-3.5-flash-lite,12.194
+image_208,data/images/glass/glass369.jpg,glass,Glass,ok,Glass,glass wine bottle,False,gemini:gemini-3.5-flash-lite,27.922
+image_209,data/images/metal/metal86.jpg,metal,Metal,ok,Metal,Aluminum Beverage Can,True,gemini:gemini-3.5-flash-lite,27.203
+image_210,data/images/paper/paper421.jpg,paper,Paper,ok,Paper,Paper Flyer,False,gemini:gemini-3.5-flash-lite,27.397
+image_211,data/images/plastic/plastic126.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,23.822
+image_212,data/images/cardboard/cardboard343.jpg,cardboard,Paper,ok,Paper,Cardboard box interior,False,gemini:gemini-3.5-flash-lite,22.917
+image_213,data/images/glass/glass20.jpg,glass,Glass,ok,Glass,Glass bottle with paper label,False,gemini:gemini-3.5-flash-lite,18.074
+image_214,data/images/metal/metal339.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,27.792
+image_215,data/images/paper/paper256.jpg,paper,Paper,ok,Paper,torn cardboard scrap,False,gemini:gemini-3.5-flash-lite,16.671
+image_216,data/images/plastic/plastic429.jpg,plastic,Plastic,ok,Plastic,Milk Jug,False,gemini:gemini-3.5-flash-lite,14.962
+image_217,data/images/cardboard/cardboard295.jpg,cardboard,Paper,ok,Unknown,Cardboard box edge,True,gemini:gemini-3.5-flash-lite,24.337
+image_218,data/images/glass/glass362.jpg,glass,Glass,ok,Glass,broken glass bottle,False,gemini:gemini-3.5-flash-lite,20.655
+image_219,data/images/metal/metal206.jpg,metal,Metal,ok,Metal,crushed beverage can,False,gemini:gemini-3.5-flash-lite,15.168
+image_220,data/images/paper/paper590.jpg,paper,Paper,ok,Plastic,Crushed Plastic Packaging Wrapper,False,gemini:gemini-3.5-flash-lite,13.321
+image_221,data/images/plastic/plastic326.jpg,plastic,Plastic,ok,Plastic,Plastic clamshell fruit container,False,gemini:gemini-3.5-flash-lite,10.374
+image_222,data/images/cardboard/cardboard360.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,gemini:gemini-3.5-flash-lite,17.673
+image_223,data/images/glass/glass424.jpg,glass,Glass,ok,Glass,Glass Wine Bottle,False,gemini:gemini-3.5-flash-lite,22.247
+image_224,data/images/metal/metal364.jpg,metal,Metal,ok,Metal,aluminum energy drink can,False,gemini:gemini-3.5-flash-lite,15.572
+image_225,data/images/paper/paper41.jpg,paper,Paper,ok,Paper,Grocery store flyer,False,gemini:gemini-3.5-flash-lite,5.437
+image_226,data/images/plastic/plastic191.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,18.375
+image_227,data/images/cardboard/cardboard353.jpg,cardboard,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,14.541
+image_228,data/images/glass/glass469.jpg,glass,Glass,ok,Glass,glass bottle base,True,gemini:gemini-3.5-flash-lite,15.715
+image_229,data/images/metal/metal138.jpg,metal,Metal,ok,Metal,bouillon jar lid,False,gemini:gemini-3.5-flash-lite,7.499
+image_230,data/images/paper/paper29.jpg,paper,Paper,ok,Paper,Paper Flyer,False,gemini:gemini-3.5-flash-lite,5.065
+image_231,data/images/plastic/plastic76.jpg,plastic,Plastic,ok,Glass,Glass Jar with Lid,True,gemini:gemini-3.5-flash-lite,9.142
+image_232,data/images/cardboard/cardboard15.jpg,cardboard,Paper,ok,Unknown,cardboard box,True,gemini:gemini-3.5-flash-lite,13.341
+image_233,data/images/glass/glass477.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,11.001
+image_234,data/images/metal/metal258.jpg,metal,Metal,ok,Metal,crumpled aluminum foil,False,gemini:gemini-3.5-flash-lite,8.208
+image_235,data/images/paper/paper214.jpg,paper,Paper,ok,Paper,Magazine,False,gemini:gemini-3.5-flash-lite,7.018
+image_236,data/images/plastic/plastic67.jpg,plastic,Plastic,ok,Plastic,clear plastic clamshell food container,False,gemini:gemini-3.5-flash-lite,11.626
+image_237,data/images/cardboard/cardboard283.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,9.129
+image_238,data/images/glass/glass407.jpg,glass,Glass,ok,Glass,glass bottle with screw cap,False,gemini:gemini-3.5-flash-lite,6.454
+image_239,data/images/metal/metal13.jpg,metal,Metal,ok,Metal,Canned Food Can,False,gemini:gemini-3.5-flash-lite,7.686
+image_240,data/images/paper/paper577.jpg,paper,Paper,ok,Paper,Torn Paper Packaging Fragment,False,gemini:gemini-3.5-flash-lite,11.76
+image_241,data/images/plastic/plastic424.jpg,plastic,Plastic,ok,Plastic,plastic clamshell packaging,False,gemini:gemini-3.5-flash-lite,7.009
+image_242,data/images/cardboard/cardboard74.jpg,cardboard,Paper,ok,Paper,cardboard box,False,gemini:gemini-3.5-flash-lite,5.479
+image_243,data/images/glass/glass445.jpg,glass,Glass,ok,Glass,Wine bottle,False,gemini:gemini-3.5-flash-lite,7.466
+image_244,data/images/metal/metal5.jpg,metal,Metal,ok,Metal,Disposable aluminum foil pan,False,gemini:gemini-3.5-flash-lite,6.477
+image_245,data/images/paper/paper278.jpg,paper,Paper,ok,Composite,Paper Flyer in Plastic Sleeve,False,gemini:gemini-3.5-flash-lite,8.311
+image_246,data/images/plastic/plastic289.jpg,plastic,Plastic,ok,Plastic,Clear Plastic Food Container,False,gemini:gemini-3.5-flash-lite,8.709
+image_247,data/images/cardboard/cardboard317.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,gemini:gemini-3.5-flash-lite,4.641
+image_248,data/images/glass/glass231.jpg,glass,Glass,ok,Glass,Glass Wine Bottle,False,gemini:gemini-3.5-flash-lite,8.102
+image_249,data/images/metal/metal211.jpg,metal,Metal,ok,Metal,crushed beverage can,False,gemini:gemini-3.5-flash-lite,7.476
+image_250,data/images/paper/paper384.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,5.678
+image_251,data/images/plastic/plastic363.jpg,plastic,Plastic,ok,Plastic,Plastic Bottle,False,gemini:gemini-3.5-flash-lite,11.227
+image_252,data/images/cardboard/cardboard305.jpg,cardboard,Paper,ok,Paper,cardboard box interior,False,gemini:gemini-3.5-flash-lite,6.495
+image_253,data/images/glass/glass83.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,4.381
+image_254,data/images/metal/metal7.jpg,metal,Metal,ok,Metal,Crushed beverage can,False,gemini:gemini-3.5-flash-lite,7.512
+image_255,data/images/paper/paper96.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,5.003
+image_256,data/images/plastic/plastic269.jpg,plastic,Plastic,ok,Plastic,Plastic Beverage Bottle,False,gemini:gemini-3.5-flash-lite,6.242
+image_257,data/images/cardboard/cardboard229.jpg,cardboard,Paper,ok,Paper,cardboard box packaging,False,gemini:gemini-3.5-flash-lite,14.935
+image_258,data/images/glass/glass400.jpg,glass,Glass,ok,Glass,glass jar,False,gemini:gemini-3.5-flash-lite,36.0
+image_259,data/images/metal/metal257.jpg,metal,Metal,error,,,,,18.171
+image_260,data/images/paper/paper569.jpg,paper,Paper,ok,Paper,Paper advertisement flyer or coupon insert,False,gemini:gemini-3.5-flash-lite,46.282
+image_261,data/images/plastic/plastic388.jpg,plastic,Plastic,ok,Plastic,Clear Plastic Food Container,False,gemini:gemini-3.5-flash-lite,38.153
+image_262,data/images/cardboard/cardboard167.jpg,cardboard,Paper,ok,Composite,Silk Soymilk Cardboard Packaging Sleeve,False,gemini:gemini-3.5-flash-lite,74.726
+image_263,data/images/glass/glass371.jpg,glass,Glass,ok,Glass,Glass bottle with paper label,False,gemini:gemini-3.5-flash-lite,38.038
+image_264,data/images/metal/metal232.jpg,metal,Metal,ok,Metal,crumpled aluminum foil,False,gemini:gemini-3.5-flash-lite,12.658
+image_265,data/images/paper/paper260.jpg,paper,Paper,ok,Paper,Newspaper insert or advertising flyer,False,gemini:gemini-3.5-flash-lite,20.443
+image_266,data/images/plastic/plastic316.jpg,plastic,Plastic,ok,Plastic,Clear plastic food container with paper label,False,gemini:gemini-3.5-flash-lite,24.254
+image_267,data/images/cardboard/cardboard111.jpg,cardboard,Paper,ok,Paper,cardboard box panel,False,gemini:gemini-3.5-flash-lite,5.512
+image_268,data/images/glass/glass212.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,6.525
+image_269,data/images/metal/metal141.jpg,metal,Metal,ok,Metal,crumpled aluminum foil,False,gemini:gemini-3.5-flash-lite,5.277
+image_270,data/images/paper/paper222.jpg,paper,Paper,ok,Composite,Window envelope,False,gemini:gemini-3.5-flash-lite,11.029
+image_271,data/images/plastic/plastic129.jpg,plastic,Plastic,ok,Plastic,plastic beverage bottle,False,gemini:gemini-3.5-flash-lite,33.089
+image_272,data/images/cardboard/cardboard59.jpg,cardboard,Paper,ok,Paper,cardboard shipping box with adhesive tape,False,gemini:gemini-3.5-flash-lite,10.237
+image_273,data/images/glass/glass281.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,24.221
+image_274,data/images/metal/metal327.jpg,metal,Metal,ok,Metal,Metal Food Can,False,gemini:gemini-3.5-flash-lite,50.154
+image_275,data/images/paper/paper459.jpg,paper,Paper,error,,,,,8.456
+image_276,data/images/plastic/plastic103.jpg,plastic,Plastic,ok,Plastic,Plastic Berry Clamshell Container,False,gemini:gemini-3.5-flash-lite,27.562
+image_277,data/images/cardboard/cardboard78.jpg,cardboard,Paper,ok,Paper,Cardboard Box,False,gemini:gemini-3.5-flash-lite,16.955
+image_278,data/images/glass/glass170.jpg,glass,Glass,ok,Metal,Metal Can Base,True,gemini:gemini-3.5-flash-lite,14.27
+image_279,data/images/metal/metal163.jpg,metal,Metal,ok,Metal,Aluminum Beverage Can,False,gemini:gemini-3.5-flash-lite,10.611
+image_280,data/images/paper/paper424.jpg,paper,Paper,ok,Paper,Paper advertising flyer,False,gemini:gemini-3.5-flash-lite,4.77
+image_281,data/images/plastic/plastic394.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,9.778
+image_282,data/images/cardboard/cardboard169.jpg,cardboard,Paper,ok,Composite,Crushed Soymilk Carton,False,gemini:gemini-3.5-flash-lite,8.592
+image_283,data/images/glass/glass189.jpg,glass,Glass,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,7.614
+image_284,data/images/metal/metal217.jpg,metal,Metal,ok,Metal,Metal food can,False,gemini:gemini-3.5-flash-lite,9.025
+image_285,data/images/paper/paper450.jpg,paper,Paper,ok,Paper,Printed paper flyer,False,groq:qwen/qwen3.8-27b,3.606
+image_286,data/images/plastic/plastic259.jpg,plastic,Plastic,ok,Plastic,plastic container lid,False,gemini:gemini-3.5-flash-lite,20.263
+image_287,data/images/cardboard/cardboard395.jpg,cardboard,Paper,ok,Paper,Paper Bag,False,gemini:gemini-3.5-flash-lite,33.658
+image_288,data/images/glass/glass235.jpg,glass,Glass,ok,Glass,Glass bottle,False,gemini:gemini-3.5-flash-lite,15.067
+image_289,data/images/metal/metal310.jpg,metal,Metal,ok,Metal,Crushed Aluminum Beverage Can,False,gemini:gemini-3.5-flash-lite,17.272
+image_290,data/images/paper/paper164.jpg,paper,Paper,ok,Paper,crumpled paper advertisement sheet,False,gemini:gemini-3.5-flash-lite,19.448
+image_291,data/images/plastic/plastic404.jpg,plastic,Plastic,ok,Plastic,clear plastic egg carton,False,gemini:gemini-3.5-flash-lite,8.581
+image_292,data/images/cardboard/cardboard139.jpg,cardboard,Paper,ok,Paper,Cardboard box,False,gemini:gemini-3.5-flash-lite,5.245
+image_293,data/images/glass/glass472.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,7.747
+image_294,data/images/metal/metal6.jpg,metal,Metal,ok,Metal,Aluminum Beverage Can,False,gemini:gemini-3.5-flash-lite,6.958
+image_295,data/images/paper/paper501.jpg,paper,Paper,ok,Paper,Printed paper advertisement flyer,False,gemini:gemini-3.5-flash-lite,6.803
+image_296,data/images/plastic/plastic390.jpg,plastic,Plastic,ok,Plastic,Plastic Berry Clamshell Packaging,False,gemini:gemini-3.5-flash-lite,4.912
+image_297,data/images/cardboard/cardboard183.jpg,cardboard,Paper,ok,Paper,Cardboard Box,False,gemini:gemini-3.5-flash-lite,7.049
+image_298,data/images/glass/glass223.jpg,glass,Glass,ok,Glass,glass bottle with metal lid,False,gemini:gemini-3.5-flash-lite,5.687
+image_299,data/images/metal/metal31.jpg,metal,Metal,ok,Metal,Metal Can,False,gemini:gemini-3.5-flash-lite,8.272
+image_300,data/images/paper/paper593.jpg,paper,Paper,ok,Paper,Cardboard retail packaging box,False,gemini:gemini-3.5-flash-lite,4.11
+image_301,data/images/plastic/plastic301.jpg,plastic,Plastic,ok,Plastic,Clear plastic clamshell food container,False,gemini:gemini-3.5-flash-lite,5.596
+image_302,data/images/cardboard/cardboard86.jpg,cardboard,Paper,ok,Unknown,unclear object,True,gemini:gemini-3.5-flash-lite,3.411
+image_303,data/images/glass/glass145.jpg,glass,Glass,ok,Glass,Glass Bottle,False,gemini:gemini-3.5-flash-lite,8.25
+image_304,data/images/metal/metal349.jpg,metal,Metal,ok,Metal,Monster Energy Drink Can,False,gemini:gemini-3.5-flash-lite,6.077
+image_305,data/images/paper/paper461.jpg,paper,Paper,ok,Paper,Window Envelope,False,gemini:gemini-3.5-flash-lite,5.049
+image_306,data/images/plastic/plastic69.jpg,plastic,Plastic,ok,Plastic,Plastic Juice Bottle,False,gemini:gemini-3.5-flash-lite,4.824
+image_307,data/images/cardboard/cardboard46.jpg,cardboard,Paper,ok,Paper,cardboard box interior,False,gemini:gemini-3.5-flash-lite,4.975
+image_308,data/images/glass/glass102.jpg,glass,Glass,ok,Glass,broken glass bottle,False,gemini:gemini-3.5-flash-lite,22.793
+image_309,data/images/metal/metal115.jpg,metal,Metal,ok,Metal,aluminum foil pie pan,False,gemini:gemini-3.5-flash-lite,4.187
+image_310,data/images/paper/paper338.jpg,paper,Paper,ok,Paper,Newspaper Advertisement Circular,False,gemini:gemini-3.5-flash-lite,3.867
+image_311,data/images/plastic/plastic293.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,6.692
+image_312,data/images/cardboard/cardboard250.jpg,cardboard,Paper,ok,Paper,cardboard shipping box,False,gemini:gemini-3.5-flash-lite,7.864
+image_313,data/images/glass/glass72.jpg,glass,Glass,ok,Glass,Glass Beer Bottle,False,gemini:gemini-3.5-flash-lite,4.494
+image_314,data/images/metal/metal3.jpg,metal,Metal,ok,Metal,aluminum beverage can,False,gemini:gemini-3.5-flash-lite,6.259
+image_315,data/images/paper/paper31.jpg,paper,Paper,ok,Paper,Paper catalog,False,gemini:gemini-3.5-flash-lite,5.701
+image_316,data/images/plastic/plastic32.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,6.687
+image_317,data/images/cardboard/cardboard313.jpg,cardboard,Paper,ok,Paper,cardboard box,True,gemini:gemini-3.5-flash-lite,4.432
+image_318,data/images/glass/glass295.jpg,glass,Glass,ok,Glass,Glass Jar,False,gemini:gemini-3.5-flash-lite,3.737
+image_319,data/images/metal/metal174.jpg,metal,Metal,ok,Metal,metal food can,False,gemini:gemini-3.5-flash-lite,5.292
+image_320,data/images/paper/paper532.jpg,paper,Paper,ok,Paper,Paper Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,3.502
+image_321,data/images/plastic/plastic227.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,9.7
+image_322,data/images/cardboard/cardboard49.jpg,cardboard,Paper,ok,Unknown,Cardboard Box Surface,True,gemini:gemini-3.5-flash-lite,8.384
+image_323,data/images/glass/glass184.jpg,glass,Glass,ok,Plastic,Plastic bottle,False,gemini:gemini-3.5-flash-lite,5.357
+image_324,data/images/paper/paper170.jpg,paper,Paper,ok,Paper,crumpled lined paper,False,gemini:gemini-3.5-flash-lite,5.768
+image_325,data/images/plastic/plastic325.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,6.454
+image_326,data/images/glass/glass114.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,6.07
+image_327,data/images/paper/paper395.jpg,paper,Paper,ok,Paper,Paper envelope,False,gemini:gemini-3.5-flash-lite,5.414
+image_328,data/images/plastic/plastic314.jpg,plastic,Plastic,ok,Plastic,empty plastic berry container,False,gemini:gemini-3.5-flash-lite,9.423
+image_329,data/images/glass/glass42.jpg,glass,Glass,ok,Glass,glass jar,False,gemini:gemini-3.5-flash-lite,5.918
+image_330,data/images/paper/paper381.jpg,paper,Paper,ok,Paper,Magazine page,False,gemini:gemini-3.5-flash-lite,6.218
+image_331,data/images/plastic/plastic283.jpg,plastic,Plastic,ok,Plastic,Clear Plastic Takeout Container,False,gemini:gemini-3.5-flash-lite,6.01
+image_332,data/images/glass/glass333.jpg,glass,Glass,ok,Glass,Brown Glass Bottle,False,gemini:gemini-3.5-flash-lite,6.729
+image_333,data/images/paper/paper371.jpg,paper,Paper,ok,Paper,Rolled Newspaper Circulars,False,gemini:gemini-3.5-flash-lite,6.496
+image_334,data/images/plastic/plastic193.jpg,plastic,Plastic,ok,Plastic,Plastic Milk Jug,False,gemini:gemini-3.5-flash-lite,7.403
+image_335,data/images/glass/glass287.jpg,glass,Glass,ok,Unknown,unclear object,True,gemini:gemini-3.5-flash-lite,6.047
+image_336,data/images/paper/paper399.jpg,paper,Paper,ok,Paper,Crushed advertising flyer,False,gemini:gemini-3.5-flash-lite,7.67
+image_337,data/images/plastic/plastic24.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,7.207
+image_338,data/images/glass/glass21.jpg,glass,Glass,ok,Glass,Glass Jar,False,gemini:gemini-3.5-flash-lite,5.957
+image_339,data/images/paper/paper172.jpg,paper,Paper,ok,Paper,Cardboard packaging cutout,False,gemini:gemini-3.5-flash-lite,5.492
+image_340,data/images/plastic/plastic364.jpg,plastic,Plastic,ok,Plastic,Plastic Jug with Label,False,gemini:gemini-3.5-flash-lite,5.801
+image_341,data/images/glass/glass26.jpg,glass,Glass,ok,Glass,Amber Glass Beer Bottle,False,gemini:gemini-3.5-flash-lite,6.779
+image_342,data/images/paper/paper61.jpg,paper,Paper,ok,Composite,Crushed food packaging bag,False,gemini:gemini-3.5-flash-lite,4.177
+image_343,data/images/plastic/plastic170.jpg,plastic,Plastic,ok,Plastic,Plastic Water Bottle,False,gemini:gemini-3.5-flash-lite,5.518
+image_344,data/images/glass/glass34.jpg,glass,Glass,ok,Glass,glass mason jar,False,gemini:gemini-3.5-flash-lite,8.319
+image_345,data/images/paper/paper36.jpg,paper,Paper,ok,Paper,paper envelope,False,gemini:gemini-3.5-flash-lite,5.583
+image_346,data/images/plastic/plastic63.jpg,plastic,Plastic,ok,Plastic,Plastic milk jug,False,gemini:gemini-3.5-flash-lite,5.852
+image_347,data/images/glass/glass135.jpg,glass,Glass,ok,Glass,glass jar,False,gemini:gemini-3.5-flash-lite,6.15
+image_348,data/images/paper/paper357.jpg,paper,Paper,ok,Paper,padded paper mailer,False,gemini:gemini-3.5-flash-lite,5.517
+image_349,data/images/plastic/plastic287.jpg,plastic,Plastic,ok,Plastic,Plastic Soda Bottle,False,gemini:gemini-3.5-flash-lite,5.124
+image_350,data/images/glass/glass415.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,5.968
+image_351,data/images/paper/paper535.jpg,paper,Paper,ok,Paper,Ruled Notebook Paper,False,gemini:gemini-3.5-flash-lite,5.077
+image_352,data/images/plastic/plastic122.jpg,plastic,Plastic,ok,Plastic,plastic water bottle,False,gemini:gemini-3.5-flash-lite,6.225
+image_353,data/images/glass/glass496.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,5.572
+image_354,data/images/paper/paper104.jpg,paper,Paper,ok,Paper,Printed paper advertisements and circulars,False,gemini:gemini-3.5-flash-lite,5.761
+image_355,data/images/plastic/plastic432.jpg,plastic,Plastic,ok,Plastic,Plastic bottle or container,False,gemini:gemini-3.5-flash-lite,8.804
+image_356,data/images/glass/glass448.jpg,glass,Glass,ok,Glass,glass jar with label,False,gemini:gemini-3.5-flash-lite,5.331
+image_357,data/images/paper/paper13.jpg,paper,Paper,ok,Composite,Paper envelope corner with metal fastener,False,gemini:gemini-3.5-flash-lite,5.142
+image_358,data/images/plastic/plastic367.jpg,plastic,Plastic,ok,Plastic,Clear plastic clamshell container,False,gemini:gemini-3.5-flash-lite,5.35
+image_359,data/images/glass/glass101.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,5.225
+image_360,data/images/paper/paper277.jpg,paper,Paper,ok,Paper,paper envelope,False,gemini:gemini-3.5-flash-lite,4.154
+image_361,data/images/glass/glass104.jpg,glass,Glass,ok,Glass,glass bottle,False,gemini:gemini-3.5-flash-lite,5.095
+image_362,data/images/paper/paper59.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,5.512
+image_363,data/images/glass/glass14.jpg,glass,Glass,ok,Glass,glass cup,False,gemini:gemini-3.5-flash-lite,8.547
+image_364,data/images/paper/paper397.jpg,paper,Paper,ok,Paper,Gold credit card mailer envelope,False,gemini:gemini-3.5-flash-lite,8.163
+image_365,data/images/paper/paper64.jpg,paper,Paper,ok,Paper,Magazine page showing an advertisement,False,gemini:gemini-3.5-flash-lite,7.649
+image_366,data/images/paper/paper346.jpg,paper,Paper,ok,Paper,Advertising Flyer,False,gemini:gemini-3.5-flash-lite,6.023
+image_367,data/images/paper/paper524.jpg,paper,Paper,ok,Paper,Paper pamphlet,False,gemini:gemini-3.5-flash-lite,3.756
+image_368,data/images/paper/paper444.jpg,paper,Paper,ok,Paper,Printed paper documents,False,gemini:gemini-3.5-flash-lite,6.583
+image_369,data/images/paper/paper478.jpg,paper,Paper,ok,Paper,advertising flyer,False,gemini:gemini-3.5-flash-lite,7.021
+image_370,data/images/paper/paper116.jpg,paper,Paper,ok,Paper,Lined notebook paper,False,gemini:gemini-3.5-flash-lite,5.486
+image_371,data/images/paper/paper73.jpg,paper,Paper,ok,Paper,Grocery circular flyer,False,gemini:gemini-3.5-flash-lite,4.916
+image_372,data/images/paper/paper575.jpg,paper,Paper,ok,Paper,Paper advertising circulars,False,gemini:gemini-3.5-flash-lite,5.845
+image_373,data/images/paper/paper69.jpg,paper,Paper,ok,Paper,Paper Advertisement Flyer,False,gemini:gemini-3.5-flash-lite,6.091
+image_374,data/images/paper/paper173.jpg,paper,Paper,ok,Paper,Crumpled Paper Document,False,gemini:gemini-3.5-flash-lite,13.891
+image_375,data/images/paper/paper10.jpg,paper,Paper,ok,Paper,Egg carton,False,gemini:gemini-3.5-flash-lite,41.447
+image_376,data/images/paper/paper32.jpg,paper,Paper,ok,Paper,Wrapped package,True,gemini:gemini-3.5-flash-lite,9.709
+image_377,data/images/paper/paper130.jpg,paper,Paper,ok,Paper,Printed Paper Brochure Sheet,False,gemini:gemini-3.5-flash-lite,12.229
+image_378,data/images/paper/paper279.jpg,paper,Paper,ok,Paper,Paper Envelope,False,gemini:gemini-3.5-flash-lite,4.609

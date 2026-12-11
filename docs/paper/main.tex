@@ -1,0 +1,383 @@
+% IEEE conference manuscript: general system design and measured evaluation.
+% Compile main.tex with pdfLaTeX (twice), or upload this folder to Overleaf.
+\documentclass[conference,a4paper]{IEEEtran}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{cite}
+\usepackage{amsmath}
+\usepackage{array}
+\usepackage{microtype}
+\usepackage{placeins}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{positioning,arrows.meta}
+\usepackage[hidelinks,breaklinks=true]{hyperref}
+\usepackage{url}
+\urlstyle{same}
+\graphicspath{{images/}}
+\definecolor{panelbg}{HTML}{F9FAF8}
+\definecolor{panelborder}{HTML}{D2D7D2}
+\hyphenation{Smart-Re-cycle Android Blender WebXR}
+\setlength{\textfloatsep}{8pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+
+
+\setlength{\floatsep}{7pt plus 2pt minus 2pt}
+\renewcommand{\topfraction}{0.92}
+\renewcommand{\bottomfraction}{0.85}
+\renewcommand{\textfraction}{0.08}
+\renewcommand{\floatpagefraction}{0.8}
+\setcounter{topnumber}{3}
+\setcounter{bottomnumber}{2}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+\hypersetup{
+  pdftitle={SmartRecycle AR: Evidence-Aware Waste Classification and Procedural 3D Learning},
+  pdfauthor={Palli Pavan Kumar; Gilledi Santhosh; Salva Soumya; Niha K},
+  pdfsubject={Waste-sorting education using image-driven procedural 3D modeling},
+  pdfkeywords={waste sorting, biodegradability, augmented reality, Blender, Android}}
+\newcommand{\screenpanel}[3]{%
+  \begin{minipage}[t]{0.48\columnwidth}\vspace{0pt}\centering
+  \begin{minipage}[c][#2][c]{\linewidth}\centering
+  \includegraphics[width=\linewidth,height=#2,keepaspectratio]{#1}
+  \end{minipage}\par\vspace{3pt}
+  {\footnotesize #3\par}
+  \end{minipage}}
+
+% Two balanced rows keep all four authors and their affiliations readable.
+\newcommand{\authorname}[1]{%
+  \IEEEauthorblockN{\makebox[.47\textwidth][c]{#1}}}
+\newcommand{\authoraffiliation}[1]{%
+  \IEEEauthorblockA{\parbox[t]{.47\textwidth}{\centering #1}}}
+\makeatletter
+\newcommand{\linebreakand}{%
+  \end{@IEEEauthorhalign}\hfill\mbox{}\par\vspace{10pt}%
+  \mbox{}\hfill\begin{@IEEEauthorhalign}}
+\makeatother
+
+\begin{document}
+\title{SmartRecycle AR: Evidence-Aware Waste Classification and Procedural 3D Learning}
+\author{\authorname{Palli Pavan Kumar}
+\authoraffiliation{Integrated M.Tech. CSE\\Vellore Institute of Technology\\Vellore, India\\pallipavan.kumar2023@vitstudent.ac.in}
+\and
+\authorname{Gilledi Santhosh}
+\authoraffiliation{Integrated M.Tech. CSE\\Vellore Institute of Technology\\Vellore, India\\gilledi.santhosh2023@vitstudent.ac.in}
+\linebreakand
+\authorname{Salva Soumya}
+\authoraffiliation{Integrated M.Tech. CSE\\Vellore Institute of Technology\\Vellore, India\\salva.soumya2023@vitstudent.ac.in}
+\and
+\authorname{Niha K}
+\authoraffiliation{School of Computer Science and Engineering\\Vellore Institute of Technology\\Vellore, India\\niha.k@vit.ac.in}}
+
+\maketitle
+\begin{abstract}
+SmartRecycle AR is an Android application designed to help students connect a photographed item with its material, waste properties and possible reuse or disposal options. Structured image analysis guides checked Blender Python, restricted execution and GLB export for interactive viewing. We evaluated the existing identification stage on 378 TrashNet images without supplying labels or hints. A mapping fixed in advance allowed four material categories to be scored on 357 images; the remaining 21 trash images were retained for diagnostic review. The app matched 314 labels, giving 87.96\% agreement with service failures included and 90.49\% among valid responses. All-request macro F1 was 0.930. A separate six-class MobileNetV3-Small experiment achieved mean accuracy of 91.98\% across three training seeds; this classifier is not deployed in the app. Saved predictions, learning curves and display examples document the implementation. The results concern material-label agreement, leaving 3D fidelity, biodegradability correctness, physical anchoring and learning gains unverified.
+\end{abstract}
+\begin{IEEEkeywords}
+waste-sorting education, image classification, biodegradability, procedural 3D modeling, Blender, Android.
+\end{IEEEkeywords}
+
+\section{Introduction}
+A paper cup may have a lining that is barely visible in a photograph. An apparently simple item can therefore raise several questions: what is it made of, can its parts be separated, and where will the local collection service accept it? Material recognition addresses only part of that decision. Waste-image datasets provide useful starting points \cite{ref1,ref2}, but students also need an explanation of the evidence, its limits and the next practical step.
+
+SmartRecycle AR, displayed as \emph{The Recycle App}, brings those explanations into an Android learning interface. A captured image leads to material and waste-type guidance, reduce, reuse and recycle suggestions, practice activities, and a newly generated 3D model. Students can inspect the model alongside the lesson. Geometry is created for the photographed item rather than selected from a predefined asset library. Material guides and practice also remain available offline.
+
+We contribute a workflow that links identification evidence to a lesson, a checked route from image analysis through a part plan to a stored Blender-generated GLB, and an evaluation of actual app outputs. A separately trained classifier provides additional experimental evidence. The contribution lies in integrating and examining these components; a new recognition algorithm or improved learning outcome is not claimed.
+
+\section{Literature Survey}
+The 45-paper survey connects waste recognition, educational AR and image-guided modeling. Waste-image classification and contextual litter detection address related but distinct tasks \cite{ref1,ref2}. Work on visual hallucination adds a caution: a plausible description need not be supported by the image \cite{ref28}. Educational AR reviews discuss adoption, learning and implementation conditions \cite{ref3,ref4,ref5,ref6,ref7,ref8,ref9}, while AI-assisted frameworks explore how feedback and interactive lessons might be brought together \cite{ref10,ref11,ref12,ref13}.
+
+Mixed-reality reading interfaces and multimodal assistants offer useful interaction ideas, although their results do not establish waste-classification performance \cite{ref24,ref25,ref26,ref27,ref31}. Sustainability reviews describe varied interventions and gaps in evaluation \cite{ref14,ref15,ref16,ref17,ref36,ref37,ref40}. Classroom studies report environmental or science learning in their own settings \cite{ref18,ref19,ref20,ref21,ref22,ref34,ref35,ref41}. Recycling feedback, serious games and gamification also inform the learning activities \cite{ref32,ref33,ref23,ref38,ref39,ref42}. Those findings are encouraging, but a classroom study would be needed before attributing similar gains to this app.
+
+Language-driven procedural modeling and vision-language editing suggest ways to turn an analysis into geometry. Single-image reconstruction takes a different route to the same broad modeling problem \cite{ref29,ref45,ref43,ref44}. Rendering alone, however, does not provide the tracking needed for AR registration \cite{ref30}. We therefore treat identification, software operation and model display as separate aspects of the implementation, each requiring its own evidence.
+
+\section{System Methodology}
+\subsection{Image Analysis and Procedural Generation}
+Figure~\ref{fig:flow} traces the route from capture to lesson. React, Three.js and Capacitor form the Android interface, while FastAPI and Blender 4.5 LTS run on a Windows host. Before upload, each capture is aligned with the visible camera frame, resized to a maximum of 1536 pixels on its longest side and compressed. Optional photographs can show other sides of the same item. These steps prepare the input; they do not segment the object or track it continuously.
+\begin{figure}[!htbp]\centering
+\begin{tikzpicture}[node distance=5pt,>=Stealth]
+\tikzset{pipelinebox/.style={draw,rounded corners=3pt,text width=228pt,minimum height=21pt,align=center,font=\sffamily\fontsize{7.5}{9}\selectfont,inner sep=3pt}}
+\node[pipelinebox,draw=blue!60,fill=blue!7] (a) {Capture image and optional reference views};
+\node[pipelinebox,draw=violet!60,fill=violet!7,below=of a] (b) {Analyze material, evidence and geometry parts};
+\node[pipelinebox,draw=orange!70,fill=orange!9,below=of b] (c) {Check identity and request another view if uncertain};
+\node[pipelinebox,draw=teal!70,fill=teal!7,below=of c] (d) {Generate Python; validate and execute in Blender};
+\node[pipelinebox,draw=green!50!black,fill=green!7,below=of d] (e) {Export GLB; display category, 3 Rs and learning tasks};
+\foreach \x/\y in {a/b,b/c,c/d,d/e}{\draw[->,black!55] (\x.south)--(\y.north);}
+\end{tikzpicture}
+\caption{Image-to-model learning workflow.}\label{fig:flow}
+\end{figure}
+
+The vision response records an identity, category, materials, visible clues, uncertainty, electronic features and a plan of named geometry parts. When evidence is insufficient or confidence is low, an identity gate asks for another view. An electronic-device identification needs supported device features or explicit confirmation. Hints and confirmations are kept separate from visual observations. There is a limit here: the observations are themselves AI-generated. The gate checks consistency, but cannot prove that the description is correct.
+
+Once identification passes, a second request uses the analysis and original images to generate Blender \texttt{bpy} code. Configured Reka, Groq and Gemini services allow fallback for selected connection, quota, availability and malformed-response failures. API keys stay on the backend. Generated scripts may build primitives, curves or custom meshes, but cannot retrieve predefined models or external textures. Static checks restrict imports, operators, built-ins and loop bounds. Execution then uses a Windows AppContainer without network capability; a Job Object limits memory, runtime and process count. Up to three validated candidates can address syntax, runtime or missing-part errors.
+
+A trusted wrapper checks for finite geometry, mesh presence, normals, materials and planned part names. It centers the object and enforces limits of 30,000 triangles and 15 MiB per GLB. Passing these checks does not guarantee a good likeness. A mesh can have the expected name yet the wrong shape or proportions. Captures, analyses, scripts, export metrics and GLBs are saved for each job, and completed models can be accessed again through the app.
+
+\subsection{Learning Interface and Deployment}
+The lesson has directly accessible sections for Overview, Waste type, The 3 Rs, 3D/AR and Practice. Material categories are Plastic, Paper/Cardboard, Glass, Metal, Organic, Electronics, Mixed Materials and Unknown. Separate fields describe biodegradability, compostability, recovery and special handling. These properties overlap. A biodegradable item is not necessarily home-compostable; a non-biodegradable item may still be recyclable. If identity remains uncertain, the app keeps the relevant properties unknown and qualifies disposal advice with local-rule limitations.
+
+Figure~\ref{fig:learning-view} pairs the waste-type guide with a camera-overlay example. Students can rotate and zoom the generated GLB, but the displayed overlay is not anchored to a detected surface or calibrated to physical scale. New generation uses USB and Android Debug Bridge reverse forwarding from phone port 18000 to host port 8000. The host needs internet access for AI requests. Python and Blender run there, not inside the APK; offline guides and practice do not depend on generation services.
+\begin{figure}[!htbp]\centering
+\begin{minipage}[c]{.48\columnwidth}\centering
+\includegraphics[height=80mm]{biodegradable-current.png}\par
+{\footnotesize (a) Waste-type guide}
+\end{minipage}\hfill
+\begin{minipage}[c]{.48\columnwidth}\centering
+\includegraphics[height=80mm]{plastic-ar-current.png}\par
+{\footnotesize (b) Camera overlay}
+\end{minipage}
+\caption{Learning guidance and generated-model display.}\label{fig:learning-view}
+\end{figure}
+
+\section{Dataset and Evaluation Protocol}
+\subsection{Data Audit and Direct App Test}
+TrashNet contains 2,527 images in six source classes \cite{ref1}. We excluded all six files in three identical-pixel pairs with conflicting labels, leaving 2,521 images before splitting. Twenty near-image pairs were grouped using pHash distance at most four and dHash distance at most six. A shuffled, stratified 20-fold group assignment with seed 2026 allocated folds 0--2 to test, 3--5 to validation and 6--19 to training. Table~\ref{tab:data} gives the class counts. No paths, decoded pixels or identified hash groups cross the partitions. Physical-object identities are unavailable, so this audit cannot establish object-level separation.
+\begin{table}[!htbp]
+\caption{Dataset Split and App Mapping}\label{tab:data}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrr>{\raggedright\arraybackslash}p{.22\columnwidth}@{}}\toprule
+\textbf{Source class} & \textbf{Train} & \textbf{Val.} & \textbf{Test} & \textbf{App label}\\\midrule
+Cardboard & 282 & 60 & 61 & Paper\\
+Glass & 348 & 75 & 75 & Glass\\
+Metal & 288 & 61 & 60 & Metal\\
+Paper & 415 & 90 & 89 & Paper\\
+Plastic & 336 & 72 & 72 & Plastic\\
+Trash & 95 & 21 & 21 & Unscored\\\midrule
+Total & 1764 & 379 & 378 & n/a\\\bottomrule
+\end{tabularx}
+\end{table}
+
+For the direct test on 26--27 October 2026, we ran the app's existing image decoding, analysis prompt, response schema, provider fallback and identity gate, stopping before Blender. Requests supplied no reference label, filename, hint, municipality or device confirmation. We fixed the category mapping before predictions: cardboard and paper became Paper, while Plastic, Metal and Glass mapped directly. Trash had no single corresponding app category. All 21 trash images were processed and saved for diagnostic review, leaving 357 requests with scorable reference labels.
+
+Unknown responses, unmatched categories and provider failures count as non-matches in the primary result. Failed images were not retried for a more favorable answer; after an outage, testing resumed with unattempted images. The first 50 outputs were collected serially. Two brief two-worker batches were followed by serial execution and bounded outage backoff. We retained every received outcome and returned model identifier. The run thus evaluates the recorded provider mixture, not a controlled comparison of providers or availability. Hash checks confirmed that 94 app source/configuration files remained unchanged.
+
+\subsection{Auxiliary Classifier and Metrics}
+To provide a separate trained-model result, we adapted MobileNetV3-Small \cite{mobilenetv3} from official ImageNet-1K weights to six TrashNet classes. It is not deployed in the app. Training used 1,764 images and checkpoint selection used 379 validation images. Seeds 2026, 42 and 7 shared a fixed split; 2026 was designated the primary run in advance. Each run completed 18 epochs, with the backbone frozen for three epochs before full fine-tuning. AdamW used head and backbone learning rates of $10^{-3}$ and $3\times10^{-4}$, respectively, weight decay $10^{-4}$, batch size 32 and a cosine fine-tuning schedule. Training-frequency-weighted cross-entropy addressed class imbalance.
+
+Only training images received random $224\times224$ crops, flips, rotations up to $15^{\circ}$ and mild color jitter. Validation and test images used resize-to-256, center cropping and ImageNet normalization. We selected checkpoints by validation macro F1, resolving ties with lower validation cross-entropy. Early stopping allowed six non-improving fine-tuning epochs, and all checkpoints were frozen before testing. Comparators were a training-majority predictor and balanced logistic regression ($C=1$) on standardized frozen ImageNet features, fitted only on training examples.
+
+The training environment used Python 3.13.7, PyTorch 2.8.0, TorchVision 0.23.0 and an NVIDIA RTX 3050 Laptop GPU with 4 GiB memory. Selected checkpoints occupy about 6.2 MB each. Split manifests, configurations, epoch histories, checkpoint selections and test predictions were retained. The app evaluation separately preserves raw responses and the fixed category mapping.
+
+For the mapped app requests, $N=357$, $V$ is the number of valid analyses and $C$ is the number of label matches. Agreement is reported as both $C/N$ and $C/V$. Per-class F1 and macro F1 are calculated as
+\begin{equation}
+F_{1,k}=\frac{2TP_k}{2TP_k+FP_k+FN_k},\quad
+F_{1,\mathrm{macro}}=\frac{1}{K}\sum_{k=1}^{K}F_{1,k}.
+\end{equation}
+We use $K=4$ reference classes for the app and $K=6$ for the classifier, assigning zero to undefined ratios. In the app metrics, Unknown, other categories and API failures contribute false negatives. Macro precision, macro recall and support-weighted F1 use the same reference supports. The 95\% agreement interval comes from 2,000 percentile bootstrap resamples of test hash groups, with seed 20261026. Variation across training seeds is reported separately.
+
+\section{Results and Discussion}
+\subsection{Actual App Identification}
+The app attempted all 378 images, returning 368 valid analyses and ten provider failures. Within the mapped subset, 314 labels matched out of 357 requests, or 87.96\%; among the 347 valid responses, agreement was 90.49\%. Table~\ref{tab:app} keeps all 357 reference supports in its class metrics. Macro precision, recall and F1 were 0.974, 0.891 and 0.930, and weighted F1 was 0.926. The primary agreement interval was [84.49, 91.29]\%. These scores describe agreement with mapped material labels. They do not establish whether every disposal recommendation is correct.
+\begin{table}[!htbp]
+\caption{App Identification Results}\label{tab:app}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xr@{}}\toprule
+\textbf{Aggregate measure} & \textbf{Result}\\\midrule
+All-request agreement & 87.96\% (314/357)\\
+Valid-response agreement & 90.49\% (314/347)\\
+Macro P / R / F1 & 0.974 / 0.891 / 0.930\\
+95\% agreement interval & [84.49, 91.29]\%\\\bottomrule
+\end{tabularx}\\[5pt]
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrrr@{}}\toprule
+\textbf{Class} & \textbf{n} & \textbf{P (\%)} & \textbf{R (\%)} & \textbf{F1}\\\midrule
+Paper & 150 & 100.00 & 84.67 & 0.917\\
+Plastic & 72 & 94.03 & 87.50 & 0.906\\
+Metal & 60 & 98.28 & 95.00 & 0.966\\
+Glass & 75 & 97.10 & 89.33 & 0.931\\\bottomrule
+\end{tabularx}
+\end{table}
+
+Figure~\ref{fig:app} shows where the mapped outcomes went: 314 matches, seven cross-material predictions, 14 Composite responses, 12 Unknown responses and ten API failures. Cells contain counts; colors are normalized within each reference class. Metal had the highest recall and Paper the lowest. Paper precision reached 1.000 because no other mapped class was predicted as Paper, although some paper images were missed. The accompanying examples are the first two fixed test inputs. One disagrees with the mapped label and one matches, avoiding a display of successes alone.
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\columnwidth]{app_outcomes.pdf}\\[3pt]
+\includegraphics[width=.92\columnwidth]{label_examples.pdf}
+\caption{App predictions and labeled test examples.}\label{fig:app}
+\end{figure}
+
+We also examined valid responses that named a category other than Unknown and did not request another view. This clear-answer subset covered 318/347 valid analyses (91.64\%), or 89.08\% of all mapped requests, with agreement of 303/318 (95.28\%). The higher score comes with reduced coverage. It should not replace the primary result or be read as calibrated confidence or Blender completion. All 21 diagnostic trash images produced valid analyses, but their source label cannot determine an app material category. Assigning reference labels from the predictions would make the assessment circular.
+
+Groq \texttt{qwen/qwen3.8-27b} supplied 30 valid outputs and Gemini \texttt{gemini-3.5-flash-lite} supplied 338. Reka returned no valid analysis in this run. The saved fallback records include access rejection, quota/rate limits and 503 responses. This records what happened during testing, rather than promising current provider availability. A separate script reproduces the evidence gate, verifies cohort hashes and recomputes the metrics from the saved records.
+
+\subsection{Training and Functional Evaluation}
+The primary auxiliary classifier matched 348/378 test labels, achieving 92.06\% accuracy and macro F1 of 0.903. Table~\ref{tab:training} includes all training seeds and both comparators. Across seeds, mean accuracy was 91.98\% with sample standard deviation of 0.15 percentage points; mean macro F1 was $0.907\pm0.008$. These runs reused the same test images. They are not three independent datasets, and their six-class scores are not directly comparable with the app's mapped four-category result.
+\begin{table}[!htbp]
+\caption{Auxiliary Six-Class Results}\label{tab:training}
+\centering\footnotesize\setlength{\tabcolsep}{3pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabularx}{\columnwidth}{@{}>{\raggedright\arraybackslash}Xrrr@{}}\toprule
+\textbf{Run / comparator} & \textbf{Epoch} & \textbf{Acc. (\%)} & \textbf{Macro F1}\\\midrule
+Seed 2026 & 13 & 92.06 & 0.903\\
+Seed 42 & 17 & 91.80 & 0.901\\
+Seed 7 & 13 & 92.06 & 0.916\\
+Mean $\pm$ SD & n/a & $91.98\pm0.15$ & $0.907\pm0.008$\\
+Frozen features + LR & n/a & 87.04 & 0.860\\
+Train majority & n/a & 23.54 & 0.064\\\bottomrule
+\end{tabularx}
+\end{table}
+
+In Fig.~\ref{fig:training}, stars mark the selected checkpoints at epochs 13, 17 and 13. The dotted line separates the three frozen-backbone epochs from fine-tuning. Primary validation macro F1 reached 0.880 at the selected epoch 13. We plot unweighted cross-entropy for loss comparison, even though training gradients use class weights. Test results played no part in selecting checkpoints.
+\begin{figure}[!htbp]\centering
+\includegraphics[width=\columnwidth]{training_curves.pdf}
+\caption{Validation scores and training loss.}\label{fig:training}
+\end{figure}
+
+Software checks recorded 45 passing backend tests and 15 frontend utility tests. Retained Blender smoke checks exercised export and selected missing-part or faceless-mesh rejections; phone views demonstrated display of stored GLBs. These are useful checks of selected functions. They do not count correctly identified physical objects or measure the visual fidelity of a reconstruction.
+
+\subsection{Limitations}
+The public-data test covers four mapped materials, leaving the app's other learning categories outside the scored evaluation. Coated packaging may reasonably conflict with a single-material source label, but we did not independently relabel the images. The test cohort was withheld from local classifier training; its possible presence in remote-provider pretraining is unknown. Hash grouping also cannot prove physical-object separation, and simple dataset backgrounds differ from student camera scenes. The bootstrap interval applies to this cohort. Provider mixing and outage backoff further limit any comparison of providers or availability.
+
+Neither experiment establishes performance for Electronics, Organic or Composite, exact product names, biodegradability or local disposal rules. Nor do camera-overlay screenshots demonstrate 6-DoF tracking or physical scale. Geometry quality, generation success across representative objects, phone frame time and learning gains remain unmeasured. A stronger evaluation would combine independently labeled phone captures across all categories with geometric references and classroom pre/post and retention assessments.
+
+\section{Conclusion}
+SmartRecycle AR brings material explanations, overlapping waste-type guidance, checked procedural modeling and learning activities into one app without predefined object assets. Its identification stage matched 314/357 mapped labels with failures included (87.96\%). A separate trained classifier adds six-class evidence without being presented as the app's deployed model. Saved records make these results inspectable. Broader category testing, measured geometric fidelity and classroom evaluation are still needed before making stronger claims about recognition or learning.
+
+% Balance the final-page reference columns for this six-page layout.
+\IEEEtriggeratref{37}
+\begin{thebibliography}{46}
+
+\interlinepenalty=10000
+
+\bibitem{ref1}
+M. Yang and G. Thung, ``Classification of trash for recyclability status,'' Stanford Univ., CS229 project report, 2016.
+
+\bibitem{ref2}
+P. F. Proença and P. Simões, ``TACO: Trash annotations in context for litter detection,'' arXiv:2003.06975, 2020.
+
+\bibitem{ref28}
+Y. Li, Y. Du, K. Zhou, J. Wang, W. X. Zhao, and J.-R. Wen, ``Evaluating object hallucination in large vision-language models,'' in Proc. EMNLP, pp. 292-305, 2023, doi: 10.18653/v1/2023.emnlp-main.20.
+
+\bibitem{ref3}
+T. Mirza, R. Dutta, N. Tuli, and A. Mantri, ``Leveraging augmented reality in education involving new pedagogies with emerging societal relevance,'' Discover Sustainability, vol. 6, no. 1, Art. no. 77, 2025, doi: 10.1007/s43621-025-00877-8.
+
+\bibitem{ref4}
+A. Sakr, and T. Abdullah, ``Virtual, augmented reality and learning analytics impact on learners, and educators: A systematic review,'' Education and Information Technologies, vol. 29, no. 15, pp. 19913-19962, 2024, doi: 10.1007/s10639-024-12602-5.
+
+\bibitem{ref5}
+H. Balalle, ``Learning beyond realities: exploring virtual reality, augmented reality, and mixed reality in higher education---a systematic literature review,'' Discover Education, vol. 4, no. 1, Art. no. 151, 2025, doi: 10.1007/s44217-025-00559-7.
+
+\bibitem{ref6}
+R. Hidayat, S. Samsudin, X. Wang, and S. N. A. Rahman, ``Augmented Reality in Science, Technology, Engineering and Mathematics Education: A Meta-Analysis,'' Journal of Computer Assisted Learning, vol. 42, no. 1, Art. no. e70164, 2026, doi: 10.1002/jcal.70164.
+
+\bibitem{ref7}
+C. H. Godoy, Jr., ``Augmented reality for education: A review,'' Int. J. Innovative Sci. Res. Technol., vol. 5, no. 6, pp. 39-45, 2020, doi: 10.38124/IJISRT20JUN256.
+
+\bibitem{ref8}
+C. H. Godoy, Jr., ``A review of augmented reality apps for an AR-based STEM education framework,'' Southeast Asian J. STEM Educ., vol. 3, no. 1, pp. 63-72, 2022; author version arXiv:2203.07024.
+
+\bibitem{ref9}
+S. Graser and S. Böhm, ``A systematic literature review on technology acceptance research on augmented reality in the field of training and education,'' in Proc. CENTRIC, pp. 20-28, 2022; author version arXiv:2411.13946.
+
+\bibitem{ref10}
+R. Kaviyaraj, and U. Mohan, ``An Augmented Reality Framework for Education: Deep Learning Integration and Impact Evaluation,'' IEEE Access, vol. 13, pp. 56067-56084, 2025, doi: 10.1109/ACCESS.2025.3551656.
+
+\bibitem{ref11}
+N. Garg, A. Kaur, F. Ahmad, and R. Dutta, ``Augmenting Education: The Transformative Power of AR, AI, and Emerging Technologies,'' Human Behavior and Emerging Technologies, vol. 2025, no. 1, Art. no. 5681184, 2025, doi: 10.1155/HBE2/5681184.
+
+\bibitem{ref12}
+A. J. Mahamuni, S. Suryawanshi, S. S. Tonpe, and P. Kale, ``Integration of AR/VR with AI for Experiential Learning in Science Subjects,'' 2025 IEEE 5th International Conference on ICT in Business Industry \& Government (ICTBIG), pp. 1-7, 2025, doi: 10.1109/ICTBIG68706.2025.11323857.
+
+\bibitem{ref13}
+F. Gelana, and A. Campbell, ``The Possibilities of AI and Augmented Reality in Education,'' 2024 IEEE International Conference on Consumer Electronics (ICCE), pp. 1-4, 2024, doi: 10.1109/ICCE59016.2024.10444487.
+
+\bibitem{ref24}
+G. Beniwal, S. P. Prajapati, S. Das, and R. Majumdar, ``Extending the textbook: Co-designing AI-augmented interfaces for mixed reality learning in Indian classrooms,'' in Proc. 33rd Int. Conf. Comput. Educ., 2025, doi: 10.58459/icce.2025.6055.
+
+\bibitem{ref25}
+S. P. Prajapati, and S. Das, ``Understanding Student Engagement During Academic Reading in a Smartphone-Based XR-LLM Phygital Learning System,'' Artificial Intelligence in Education, CCIS, vol. 3032, pp. 217-230, 2026, doi: 10.1007/978-3-032-29791-4\_16.
+
+\bibitem{ref26}
+X. Zhang, V. Dörig, P. Cui, V. Zouhar, T. Netland, and M. Sachan, ``Harmonizing Assistance: Moderating Visual and Textual Aids in AI-Enhanced Textbook Reading with IRead,'' International Journal of Artificial Intelligence in Education, vol. 35, no. 6, pp. 3780-3812, 2025, doi: 10.1007/s40593-025-00515-4.
+
+\bibitem{ref27}
+M. Imran, and N. Almusharraf, ``Google Gemini as a next generation AI educational tool: a review of emerging educational technology,'' Smart Learning Environments, vol. 11, no. 1, Art. no. 22, 2024, doi: 10.1186/s40561-024-00310-z.
+
+\bibitem{ref31}
+H. Kunder, D. C M, S. S. Shetty, S. T, and S. S. Poojary, ``A Multimodal Retrieval-Augmented Generation System for Intelligent Document Processing and Study Assistance,'' 2026 International Conference on Artificial Intelligence and Data Engineering (AIDE), pp. 416-421, 2026, doi: 10.1109/AIDE69088.2026.11544235.
+
+\bibitem{ref14}
+C. M. Yusoff, N. Ghazali, P. S. Sulaiman, W. Rizhan, and M. F. Abdul Hanid, ``Development Techniques in Creating Augmented Reality Applications for Education Sustainability: A Systematic Literature Review,'' Journal of Public Administration and Governance, vol. 15, no. 3, pp. 108-126, 2025, doi: 10.5296/jpag.v15i3.23481.
+
+\bibitem{ref15}
+I. A. Rizqillah, M. Anggaryani, M. Budiyanto, and M. Satriawan, ``Implementation and impact of augmented reality in education for sustainable development (ESD) for science learning: A systematic literature review,'' IJIS Edu, vol. 8, no. 2, pp. 193-210, 2026, doi: 10.29300/ijisedu.v8i2.10335.
+
+\bibitem{ref16}
+S. A. Sari, H. Hasibuan, M. Sinaga, and C. A. Talib, ``The Role of Augmented Reality in Transforming Education to Support Sustainable Development Goals: A Literature Review,'' Jurnal Pendidikan Sains Indonesia, vol. 13, no. 4, pp. 1006-1031, 2025, doi: 10.24815/jpsi.v13i4.47732.
+
+\bibitem{ref17}
+P. D. Simon, Y. Zhong, I. C. D. Cruz, and L. K. Fryer, ``Scoping Review of Research on Augmented Reality in Environmental Education,'' Journal of Science Education and Technology, vol. 34, no. 4, pp. 919-935, 2025, doi: 10.1007/s10956-025-10218-z.
+
+\bibitem{ref36}
+T. I. Ladykova, E. I. Sokolova, L. Y. Grebenshchikova, Y. V. Chereshneva, N. I. Lapidus, and R. G. Sakhieva, ``Augmented reality in environmental education: A systematic review,'' Eurasia Journal of Mathematics, Science and Technology Education, vol. 20, no. 8, Art. no. em2488, 2024, doi: 10.29333/ejmste/14914.
+
+\bibitem{ref37}
+A. Biswas, and I. Ghosal, ``Augmented Reality as a Catalyst for Environmental Awareness and Sustainability Education,'' Addressing Environmental Challenges With AI, Robotics, and Augmented Reality, pp. 113-144, 2025, doi: 10.4018/979-8-3373-1892-9.ch005.
+
+\bibitem{ref40}
+M. Hajj-Hassan, R. Chaker, and A. M. Cederqvist, ``Environmental Education: A Systematic Review on the Use of Digital Tools for Fostering Sustainability Awareness,'' Sustainability, vol. 16, no. 9, Art. no. 3733, 2024, doi: 10.3390/su16093733.
+
+\bibitem{ref18}
+B. Koparan, ``Examining the Impact of Augmented Reality Texts on Students' Attitudes Toward Environmental Issues and Sustainable Development,'' Sustainability, vol. 17, no. 13, Art. no. 6172, 2025, doi: 10.3390/su17136172.
+
+\bibitem{ref19}
+N. S. Mohd Ali Khan, M. Karpudewan, and I. Mohamad Yusoff, ``Harnessing Augmented Reality in climate change education to correct climate misconceptions among secondary school students,'' Environmental Education Research, vol. 32, no. 10, pp. 3186-3205, 2026, doi: 10.1080/13504622.2025.2471985.
+
+\bibitem{ref20}
+D. Safitri, A. Marini, P. Irwansyah, and A. Sudrajat, ``Transforming environmental education with augmented reality: A model for learning outcome,'' Social Sciences \& Humanities Open, vol. 12, Art. no. 101796, 2025, doi: 10.1016/j.ssaho.2025.101796.
+
+\bibitem{ref21}
+N. Mansour, C. Aras, J. K. Staarman, and S. B. M. Alotaibi, ``Embodied learning of science concepts through augmented reality technology,'' Education and Information Technologies, vol. 30, no. 6, pp. 8245-8275, 2025, doi: 10.1007/s10639-024-13120-0.
+
+\bibitem{ref22}
+A. Ramdani, I. Wilujeng, A. A. Purwoko, D. Setiadi, Kosim, M. Yustiqvar, and N. Islamiah, ``STEM-based inquiry science e-book assisted by augmented reality to improve students' science literacy,'' Discover Education, vol. 5, no. 1, Art. no. 645, 2026, doi: 10.1007/s44217-026-01641-4.
+
+\bibitem{ref34}
+S. Syskowski, C. Lathwesen, N. Maurer, A. Siol, I. Eilks, and J. Huwer, ``Interactive Learning with iPads and Augmented Reality: A Sustainability-Oriented Approach to Teaching Plastics Chemistry,'' Sustainability, vol. 16, no. 8, Art. no. 3342, 2024, doi: 10.3390/su16083342.
+
+\bibitem{ref35}
+S. K. Negi, ``Exploring the Impact of Virtual Reality and Augmented Reality Technologies in Sustainability Education on Green Energy and Sustainability Behavioral Change: A Qualitative Analysis,'' Procedia Computer Science, vol. 236, pp. 550-557, 2024, doi: 10.1016/j.procs.2024.05.065.
+
+\bibitem{ref41}
+A. R. Balcha, H. L. Chen, and R. Ramadhana A.B, ``The impact of augmented reality-assisted structured learning on environmental education for preschool children,'' Education and Information Technologies, vol. 30, no. 17, pp. 25467-25503, 2025, doi: 10.1007/s10639-025-13737-9.
+
+\bibitem{ref32}
+Q. Sun, I. H. Hsiao, and S. Y. Chien, ``Immersive Educational Technology for Waste Management Learning: A Study of Waste Detection and Feedback Delivery in Augmented Reality,'' HCI International 2023 Posters, CCIS, vol. 1835, pp. 509-515, 2023, doi: 10.1007/978-3-031-36001-5\_66.
+
+\bibitem{ref33}
+Q. Sun, I.-H. Hsiao, and S.-Y. Chien, ``Immersive educational recycling assistant (ERA): Learning waste sorting in augmented reality,'' in Proc. 9th Int. Conf. Immersive Learning Res. Netw., pp. 453-467, 2023. [Online]. Available: \url{https://publications.immersivelrn.org/index.php/academic/article/view/168}
+
+\bibitem{ref23}
+I. Capecchi, T. Borghini, M. Bellotti, and I. Bernetti, ``Enhancing Education Outcomes Integrating Augmented Reality and Artificial Intelligence for Education in Nutrition and Food Sustainability,'' Sustainability, vol. 17, no. 5, Art. no. 2113, 2025, doi: 10.3390/su17052113.
+
+\bibitem{ref38}
+I. Logothetis, I. Andrianakis, A. Stamatakis, V. E. Chatzea, and N. Vidakis, ``Stop Recycling the Past and Start Building for the Future: An AR Board Game Promoting Recycling and Sustainability Education,'' Electronics, vol. 14, no. 24, Art. no. 4931, 2025, doi: 10.3390/electronics14244931.
+
+\bibitem{ref39}
+M. K. Ambar, and A. Z. Sena, ``Harnessing Sustainability: Integrating AI and XR for Eco-Friendly Education,'' Journal of STEAM Education, vol. 8, no. 2, pp. 38-55, 2025, doi: 10.55290/steam.1697286.
+
+\bibitem{ref42}
+J. Rosenlund, M. Helmefalk, S. Stenfelt, and A. Palmquist, ``Levelling up the Recycling Experience: Gamification of Recycling through an Innovative Recycling Station,'' Circular Economy and Sustainability, vol. 5, no. 3, pp. 1983-2007, 2025, doi: 10.1007/s43615-025-00510-w.
+
+\bibitem{ref29}
+C. Sun, J. Han, W. Deng, X. Wang, Z. Qin, and S. Gould, ``3D-GPT: Procedural 3D modeling with large language models,'' arXiv:2310.12945, 2023.
+
+\bibitem{ref45}
+I. Huang, G. Yang, and L. Guibas, ``BlenderAlchemy: Editing 3D graphics with vision-language models,'' arXiv:2404.17672, 2024.
+
+\bibitem{ref43}
+D. Tochilkin et al., ``TripoSR: Fast 3D object reconstruction from a single image,'' arXiv:2403.02151, technical report, 2024.
+
+\bibitem{ref44}
+J. Xu, W. Cheng, Y. Gao, X. Wang, S. Gao, and Y. Shan, ``InstantMesh: Efficient 3D mesh generation from a single image with sparse-view large reconstruction models,'' arXiv:2404.07191, 2024.
+
+\bibitem{ref30}
+R. T. Azuma, ``A Survey of Augmented Reality,'' Presence: Teleoperators and Virtual Environments, vol. 6, no. 4, pp. 355-385, 1997, doi: 10.1162/pres.1997.6.4.355.
+\bibitem{mobilenetv3}
+A. Howard et al., ``Searching for MobileNetV3,'' in Proc. IEEE/CVF Int. Conf. Comput. Vis. (ICCV), 2019, pp. 1314--1324. [Online]. Available: \url{https://openaccess.thecvf.com/content_ICCV_2019/html/Howard_Searching_for_MobileNetV3_ICCV_2019_paper.html}
+
+
+\end{thebibliography}
+\end{document}

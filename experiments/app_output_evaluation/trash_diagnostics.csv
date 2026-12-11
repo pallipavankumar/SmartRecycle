@@ -1,0 +1,22 @@
+id,source_file,dataset_label,app_predicted_name,app_predicted_category,status
+image_006,trash79.jpg,trash,Fruit Flavored Snacks Wrapper,Composite,ok
+image_012,trash16.jpg,trash,Used brown paper towel,Paper,ok
+image_018,trash92.jpg,trash,Textured slab,Organic,ok
+image_024,trash124.jpg,trash,Open cardboard packaging box,Paper,ok
+image_030,trash30.jpg,trash,crumpled paper towel,Paper,ok
+image_036,trash115.jpg,trash,Crushed snack packaging,Composite,ok
+image_042,trash122.jpg,trash,Wrapped Candy,Composite,ok
+image_048,trash24.jpg,trash,Resealable plastic food storage bag,Plastic,ok
+image_054,trash76.jpg,trash,Paper napkin with food residue,Paper,ok
+image_060,trash59.jpg,trash,crumpled paper towel,Paper,ok
+image_066,trash27.jpg,trash,crushed foil snack wrapper,Composite,ok
+image_072,trash35.jpg,trash,Disused white plastic cup,Plastic,ok
+image_078,trash37.jpg,trash,crumpled brown paper bag,Paper,ok
+image_084,trash12.jpg,trash,crumpled empty flexible plastic product pouch,Plastic,ok
+image_090,trash6.jpg,trash,crumpled plastic film bag,Plastic,ok
+image_096,trash74.jpg,trash,used paper towel,Paper,ok
+image_102,trash57.jpg,trash,Candy Wrapper,Composite,ok
+image_108,trash41.jpg,trash,Chocolate square foil wrapper,Composite,ok
+image_114,trash120.jpg,trash,Deodorant Stick,Plastic,ok
+image_120,trash53.jpg,trash,small plastic sachet,Plastic,ok
+image_126,trash21.jpg,trash,Crushed cookie wrapper,Composite,ok

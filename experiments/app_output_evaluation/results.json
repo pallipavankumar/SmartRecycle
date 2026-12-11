@@ -1,0 +1,155 @@
+{
+  "complete": true,
+  "attempted": 378,
+  "planned": 378,
+  "pending": 0,
+  "all_service_errors": 10,
+  "scorable_attempted": 357,
+  "scorable_valid_responses": 347,
+  "scorable_correct": 314,
+  "scorable_service_errors": 10,
+  "all_request_correct_fraction": 0.8795518207282913,
+  "category_accuracy_valid_responses": 0.9048991354466859,
+  "macro_f1_four_ground_truth_categories": 0.9433219000483188,
+  "accepted_coverage_among_valid": 0.9164265129682997,
+  "accepted_only_category_accuracy": 0.9528301886792453,
+  "confusion_matrix_labels": [
+    "Paper",
+    "Plastic",
+    "Metal",
+    "Glass",
+    "Organic",
+    "E-Waste",
+    "Composite",
+    "Unknown"
+  ],
+  "confusion_matrix": [
+    [
+      127,
+      1,
+      0,
+      0,
+      0,
+      0,
+      10,
+      7
+    ],
+    [
+      0,
+      63,
+      0,
+      2,
+      0,
+      0,
+      2,
+      4
+    ],
+    [
+      0,
+      0,
+      57,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      67,
+      0,
+      0,
+      1,
+      1
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  ],
+  "per_class": {
+    "Paper": {
+      "precision": 1.0,
+      "recall": 0.8758620689655172,
+      "f1-score": 0.9338235294117647,
+      "support": 145.0
+    },
+    "Plastic": {
+      "precision": 0.9402985074626866,
+      "recall": 0.8873239436619719,
+      "f1-score": 0.9130434782608695,
+      "support": 71.0
+    },
+    "Metal": {
+      "precision": 0.9827586206896551,
+      "recall": 0.9827586206896551,
+      "f1-score": 0.9827586206896551,
+      "support": 58.0
+    },
+    "Glass": {
+      "precision": 0.9710144927536232,
+      "recall": 0.9178082191780822,
+      "f1-score": 0.9436619718309859,
+      "support": 73.0
+    },
+    "micro avg": {
+      "precision": 0.9781931464174455,
+      "recall": 0.9048991354466859,
+      "f1-score": 0.9401197604790419,
+      "support": 347.0
+    },
+    "macro avg": {
+      "precision": 0.9735179052264912,
+      "recall": 0.9159382131238066,
+      "f1-score": 0.9433219000483188,
+      "support": 347.0
+    },
+    "weighted avg": {
+      "precision": 0.9788047608094099,
+      "recall": 0.9048991354466859,
+      "f1-score": 0.9398208145962235,
+      "support": 347.0
+    }
+  },
+  "diagnostic_only_trash_attempted": 21,
+  "app_files_verified_unchanged": 94,
+  "interpretation": "Partial progress is not final accuracy. This measures backend identification, not full Android/Blender performance. Dataset labels are author annotations, not generated-model predictions."
+}

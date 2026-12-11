@@ -1,0 +1,3026 @@
+[
+  {
+    "id": "image_001",
+    "path": "data/images/cardboard/cardboard286.jpg",
+    "sha256": "1a9a65f62c99390c99e17c3b929ecc449f88e3586721b0e2113834336395a0f1",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0207"
+  },
+  {
+    "id": "image_002",
+    "path": "data/images/glass/glass163.jpg",
+    "sha256": "95851206148705a6ba4b7df6f0b8d094e47b8053930fc5da8a5fdd46876c2b24",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0473"
+  },
+  {
+    "id": "image_003",
+    "path": "data/images/metal/metal307.jpg",
+    "sha256": "617a85c765e82f6036997e6204090dffda026898eba70f46e26fcaafb0df9cc3",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1132"
+  },
+  {
+    "id": "image_004",
+    "path": "data/images/paper/paper367.jpg",
+    "sha256": "bda46f84cccf7394f321f2838152afca18d6c60b5cef25a03bd20dd3168263e5",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1607"
+  },
+  {
+    "id": "image_005",
+    "path": "data/images/plastic/plastic335.jpg",
+    "sha256": "3a8fdcb0c7b95bc9474fa8302f77da9eeb113aeb3bc3a1dbcd6f84d07161e748",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2164"
+  },
+  {
+    "id": "image_006",
+    "path": "data/images/trash/trash79.jpg",
+    "sha256": "e753e1d34c583c97ea2ba5dbf79ae14d4fa22c2e6e3bc93f0c2f19ec930c53ea",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2498"
+  },
+  {
+    "id": "image_007",
+    "path": "data/images/cardboard/cardboard120.jpg",
+    "sha256": "ad5db05d8cd20a051b84b0354659e462dfd9709febbc88c9d2d1acac5ff7b3f6",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0024"
+  },
+  {
+    "id": "image_008",
+    "path": "data/images/glass/glass372.jpg",
+    "sha256": "3a33c3a34bd6f93cb166d7502ba11fcc6b9d8f585e4ad96709bfa540d6883e0c",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0704"
+  },
+  {
+    "id": "image_009",
+    "path": "data/images/metal/metal395.jpg",
+    "sha256": "6ed31f3df9dabc2642d832ca5ff886a10106d3ad38af087ad23a8e270c7bcde7",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1229"
+  },
+  {
+    "id": "image_010",
+    "path": "data/images/paper/paper94.jpg",
+    "sha256": "fc31668ab981babaf03d2f380744914d5651a83c0639fcfba0841b351c720a3c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1898"
+  },
+  {
+    "id": "image_011",
+    "path": "data/images/plastic/plastic154.jpg",
+    "sha256": "30d4a12de850e642437cd40013f09f68b32193d7d935ec2ef3a3200c0a80b4b3",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1964"
+  },
+  {
+    "id": "image_012",
+    "path": "data/images/trash/trash16.jpg",
+    "sha256": "63ad4e3c8a3e85adaedcc92f48fe900fd02cb9e1973b42d684fda45a3139edf2",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2429"
+  },
+  {
+    "id": "image_013",
+    "path": "data/images/cardboard/cardboard3.jpg",
+    "sha256": "cdbd6d14568286cd85c1ec1fbcefc95eb2f98d1d26935b526b2f858b244f166d",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0222"
+  },
+  {
+    "id": "image_014",
+    "path": "data/images/glass/glass220.jpg",
+    "sha256": "6d2b84f527458a009bf1e57c05ace354a0377684840dea2a4dd6986baac0215b",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0536"
+  },
+  {
+    "id": "image_015",
+    "path": "data/images/metal/metal83.jpg",
+    "sha256": "f51eb5b4486ed937312af3e6d46736661acabb1cb03b36352328c8a5748f33e0",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1293"
+  },
+  {
+    "id": "image_016",
+    "path": "data/images/paper/paper594.jpg",
+    "sha256": "599fbe6a3100966f04191ef72d57667e931232749390a7ccde24215951989032",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1859"
+  },
+  {
+    "id": "image_017",
+    "path": "data/images/plastic/plastic36.jpg",
+    "sha256": "45b4e36df6c6750a9d602c296afec5c54d044d0b045352030e2c72a2198890ca",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2191"
+  },
+  {
+    "id": "image_018",
+    "path": "data/images/trash/trash92.jpg",
+    "sha256": "7eb5719dc7a61fa54d46e7f7ebe17933322c94d7b1913e0545f3b5362c684745",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2513"
+  },
+  {
+    "id": "image_019",
+    "path": "data/images/cardboard/cardboard318.jpg",
+    "sha256": "352bd249d8783b2b576e8d95ad3bc2b1b44161004de7c1b4e77af1ef5c41d185",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0243"
+  },
+  {
+    "id": "image_020",
+    "path": "data/images/glass/glass160.jpg",
+    "sha256": "ba551bcd81aee13427047c07da6d014c184b218a4c2e481280cf79f062288308",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0470"
+  },
+  {
+    "id": "image_021",
+    "path": "data/images/metal/metal127.jpg",
+    "sha256": "0a87299066ebc0b2188ceb3b7191bacef452188b6aaaf17aeb6c44227a0001d1",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0932"
+  },
+  {
+    "id": "image_022",
+    "path": "data/images/paper/paper500.jpg",
+    "sha256": "97cd5afbed0a12646203faf02ee292f53ea517306d2953c1de86a77208d6bd01",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1756"
+  },
+  {
+    "id": "image_023",
+    "path": "data/images/plastic/plastic266.jpg",
+    "sha256": "c8def67db4e56d42dd7216fa2fa842fc2d5f23f424305d6c09bb69d6c777591c",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2088"
+  },
+  {
+    "id": "image_024",
+    "path": "data/images/trash/trash124.jpg",
+    "sha256": "39bb0a46e81cb3c6ea99737e63b8fdc1dfb6b48e5f40a210ebe2f722b50e0ea5",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2412"
+  },
+  {
+    "id": "image_025",
+    "path": "data/images/cardboard/cardboard61.jpg",
+    "sha256": "f5ddc7f1e11d9192efb6618268afe867fab4546550e4a7ff2139b1698dbb2cfc",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0361"
+  },
+  {
+    "id": "image_026",
+    "path": "data/images/glass/glass196.jpg",
+    "sha256": "a11e9d23a7b72cf45327529a371f06efdd1cb423d7df11178219d1721a85434b",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0508"
+  },
+  {
+    "id": "image_027",
+    "path": "data/images/metal/metal22.jpg",
+    "sha256": "6b353b75aea6d88340649a52d1a40feb3d6022474d48ad7d38eb8c694b452b48",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1035"
+  },
+  {
+    "id": "image_028",
+    "path": "data/images/paper/paper186.jpg",
+    "sha256": "8474feb827c0e0e31c261bcb535898b1b22546039ecb54daeabe6cdbef723f8b",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1406"
+  },
+  {
+    "id": "image_029",
+    "path": "data/images/plastic/plastic160.jpg",
+    "sha256": "393c105a4f5bb2eb904f6b2e4bd9da533fc7ade97df1f3c79d8e51da9c2b9d14",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1971"
+  },
+  {
+    "id": "image_030",
+    "path": "data/images/trash/trash30.jpg",
+    "sha256": "2c901b1adab005e369501f859ef06678dcbc7b83d775188e41ab1ce54ba3c963",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2445"
+  },
+  {
+    "id": "image_031",
+    "path": "data/images/cardboard/cardboard192.jpg",
+    "sha256": "d88df2bceff6f2702c550f6f78e64eb598a9fb961222f83de9ede85fea44fc45",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0103"
+  },
+  {
+    "id": "image_032",
+    "path": "data/images/glass/glass384.jpg",
+    "sha256": "522c8be0b80105819ed646fa667f3d4dd35652d85aec16865237ff6487206b36",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0717"
+  },
+  {
+    "id": "image_033",
+    "path": "data/images/metal/metal319.jpg",
+    "sha256": "b3c7a9f37fe4da737d9194e3199eb310fdb025b100977d0013934c873f1b69a2",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1145"
+  },
+  {
+    "id": "image_034",
+    "path": "data/images/paper/paper153.jpg",
+    "sha256": "0e358d72119e9683595d119f511d65212e0bff253196494c48d31a297cdf976f",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1370"
+  },
+  {
+    "id": "image_035",
+    "path": "data/images/plastic/plastic330.jpg",
+    "sha256": "b86fbccff6107a77b1af8a3291da8b3b31a90d45e800103a1b528114c32b62fe",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2160"
+  },
+  {
+    "id": "image_036",
+    "path": "data/images/trash/trash115.jpg",
+    "sha256": "35a98f9f5eb24a8f320082900e2cfb71ab6bced3bd8ff10e32b9940115b31b54",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2402"
+  },
+  {
+    "id": "image_037",
+    "path": "data/images/cardboard/cardboard2.jpg",
+    "sha256": "c368bda01fcf3d9cb13cb16062bbbf5c96843ceb905e730fa9d69f533b318d7e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0111"
+  },
+  {
+    "id": "image_038",
+    "path": "data/images/glass/glass306.jpg",
+    "sha256": "5ed3c43a1b31daea8ae3c6d0837d3a353f7b3033cd183d95d9363ffbbc2d7ee8",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0631"
+  },
+  {
+    "id": "image_039",
+    "path": "data/images/metal/metal54.jpg",
+    "sha256": "baeb710766e950fc6a544b7a42c834572c9168e1705235762f82314f13ae9975",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1261"
+  },
+  {
+    "id": "image_040",
+    "path": "data/images/paper/paper411.jpg",
+    "sha256": "f5d2b72bfa7372201c49690bba1081c936c5554aa18e3cd7fa3a1dcb31fc8a3e",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1657"
+  },
+  {
+    "id": "image_041",
+    "path": "data/images/plastic/plastic219.jpg",
+    "sha256": "45ccd79331785e8cc08dc6f31a02f471c4bbf44300d562a553e8fb21b18c3857",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2036"
+  },
+  {
+    "id": "image_042",
+    "path": "data/images/trash/trash122.jpg",
+    "sha256": "fa4983ac23ece0873100911089cafe10436b5db22894c6a2b629487e7db30efe",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2410"
+  },
+  {
+    "id": "image_043",
+    "path": "data/images/cardboard/cardboard212.jpg",
+    "sha256": "d5faa87e6021912bc14add04f04c9cf6548dc920a750e47680696d8db6de25ed",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0126"
+  },
+  {
+    "id": "image_044",
+    "path": "data/images/glass/glass39.jpg",
+    "sha256": "cc81d4bc6d925497c073a7c95c9621dd1c5f833028466beacbf0332aa356801e",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0722"
+  },
+  {
+    "id": "image_045",
+    "path": "data/images/metal/metal266.jpg",
+    "sha256": "423df73e6a1bd921e9e7a1ffee26f7ab06f57bac182b063df421b5b728178f3b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1086"
+  },
+  {
+    "id": "image_046",
+    "path": "data/images/paper/paper369.jpg",
+    "sha256": "a6b659138d8904930078cbcf24bf0793e5778b58614238b823a764b05f199e0f",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1609"
+  },
+  {
+    "id": "image_047",
+    "path": "data/images/plastic/plastic462.jpg",
+    "sha256": "d6f6a0c3089a770f97cfc4349c17a2d689daef2547084c66525d81eb342e4cac",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2305"
+  },
+  {
+    "id": "image_048",
+    "path": "data/images/trash/trash24.jpg",
+    "sha256": "016c256ade2e52c40791cd3fca036b17e3e01219c80a2f7a4798dd055b2b9ecf",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2438"
+  },
+  {
+    "id": "image_049",
+    "path": "data/images/cardboard/cardboard202.jpg",
+    "sha256": "a6d3fd0f1fe12e064594e598ea1ebf4bf2357d3aeb657aff74302b129f003664",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0115"
+  },
+  {
+    "id": "image_050",
+    "path": "data/images/glass/glass185.jpg",
+    "sha256": "c1d7a8a84753d430e208139416f6ce1cdb3c897a50b2f284632dd4d30805add4",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0496"
+  },
+  {
+    "id": "image_051",
+    "path": "data/images/metal/metal71.jpg",
+    "sha256": "7f174868aec04cf615763c51c00d3cb4004c67da204d40238656b79d4cd8ad4e",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1280"
+  },
+  {
+    "id": "image_052",
+    "path": "data/images/paper/paper567.jpg",
+    "sha256": "c8d3a7748ce6fefced94ffabf8d155b9cbb513856402cde0947f075579570e57",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1829"
+  },
+  {
+    "id": "image_053",
+    "path": "data/images/plastic/plastic61.jpg",
+    "sha256": "6c3efdb40a993a64e1d2c3eab03dd634101cf8ba124d65b092537ff0116626ab",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2342"
+  },
+  {
+    "id": "image_054",
+    "path": "data/images/trash/trash76.jpg",
+    "sha256": "d7381dad5ada3fecdd4745dcb87190dc0cdb7b23331d0612e218bf695ec07531",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2495"
+  },
+  {
+    "id": "image_055",
+    "path": "data/images/cardboard/cardboard352.jpg",
+    "sha256": "06ed07ee05770c9b54c0bb775e50183a898985c514ec191ad00432c0bae46583",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0281"
+  },
+  {
+    "id": "image_056",
+    "path": "data/images/glass/glass366.jpg",
+    "sha256": "719509ea0c6e99e7f6dd9607573795773242094da0f036268dca31373d209c0f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0697"
+  },
+  {
+    "id": "image_057",
+    "path": "data/images/metal/metal186.jpg",
+    "sha256": "f6fbe70ee36fb0907264735e8abf67ebea2283dcaa3fcf08a273baf528ab35e5",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0997"
+  },
+  {
+    "id": "image_058",
+    "path": "data/images/paper/paper527.jpg",
+    "sha256": "5f0563d1616649c3e42b0b1217ec1c2b32c6caf5566d372d92a826cba8eee152",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1785"
+  },
+  {
+    "id": "image_059",
+    "path": "data/images/plastic/plastic54.jpg",
+    "sha256": "75beda52e2fdd625ca9ddf6bc2aaf2fcfce906172f0c3e857dc5b05fdada092e",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2334"
+  },
+  {
+    "id": "image_060",
+    "path": "data/images/trash/trash59.jpg",
+    "sha256": "1dcfe18ce806594e916f2009ffabb209ff89d78bf5bbdd1acb258d023eee6215",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2476"
+  },
+  {
+    "id": "image_061",
+    "path": "data/images/cardboard/cardboard92.jpg",
+    "sha256": "c0082c81d357fc12b22b80b4d7b7f405e70dd1d2ee5ead90748a63bc3c7707db",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0395"
+  },
+  {
+    "id": "image_062",
+    "path": "data/images/glass/glass218.jpg",
+    "sha256": "e9c17878a28c94b225d82a8f71e6742f335aa0c44f4d84b5a7f62a49610c90ff",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0533"
+  },
+  {
+    "id": "image_063",
+    "path": "data/images/metal/metal10.jpg",
+    "sha256": "2d292a6bed9ca1414ac38f46008cdb9869804ed4e1681d75cd191a5116b70337",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0902"
+  },
+  {
+    "id": "image_064",
+    "path": "data/images/paper/paper423.jpg",
+    "sha256": "c25745d2b149af1dc2278847f7fbf54a70b970010b8689af88c292d679fef05f",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1670"
+  },
+  {
+    "id": "image_065",
+    "path": "data/images/plastic/plastic244.jpg",
+    "sha256": "6455853ec978543d38b1e012685b9fc5f9fa4b3405d3c309bd9c0ccd804726f9",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2064"
+  },
+  {
+    "id": "image_066",
+    "path": "data/images/trash/trash27.jpg",
+    "sha256": "4d42396489dde5bf8147267df6629a4ccc13147bcd4b72b6c67fbca854a61558",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2441"
+  },
+  {
+    "id": "image_067",
+    "path": "data/images/cardboard/cardboard180.jpg",
+    "sha256": "d0d33e05ddf5a1464af7d3ceed2d30dc161bdd7ac140402020091087c4e6f6d9",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0090"
+  },
+  {
+    "id": "image_068",
+    "path": "data/images/glass/glass41.jpg",
+    "sha256": "56547e1418465473898c49ad3eb5a5228901bebbea4bd9db02b7129bea65d3b2",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0745"
+  },
+  {
+    "id": "image_069",
+    "path": "data/images/metal/metal212.jpg",
+    "sha256": "7a1d9f2b32b18b73e591427b5ec4669e21ac23f01db9f71eaf65cc4b4655fcd7",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1027"
+  },
+  {
+    "id": "image_070",
+    "path": "data/images/paper/paper103.jpg",
+    "sha256": "8afd191f79f0d13ea26a83af9f4bd4f94a38abd161c1f2a400c564520daae03c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1315"
+  },
+  {
+    "id": "image_071",
+    "path": "data/images/plastic/plastic405.jpg",
+    "sha256": "d61be560ee231eac62e7dc581fc44160644ba269c08cd9fa6eea7d9e68a9162d",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2242"
+  },
+  {
+    "id": "image_072",
+    "path": "data/images/trash/trash35.jpg",
+    "sha256": "833249f46ab948636615e0be201b1a120bd889b1561946523173fbe48d83ad2b",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2450"
+  },
+  {
+    "id": "image_073",
+    "path": "data/images/cardboard/cardboard207.jpg",
+    "sha256": "0d19e7e6ef97e06bae787b9283eaa8f08df88b9b653e5be0e9ff75720d0239fb",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0120"
+  },
+  {
+    "id": "image_074",
+    "path": "data/images/glass/glass269.jpg",
+    "sha256": "a06eefb006aa3c59fe25c95d68f7316b07c979b36ecd9197f7f79a4becffd8eb",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0589"
+  },
+  {
+    "id": "image_075",
+    "path": "data/images/metal/metal177.jpg",
+    "sha256": "52d1479756eae984dc1f0734e54487ac24df871d9b1d53d95bf0fe78039f1ece",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0987"
+  },
+  {
+    "id": "image_076",
+    "path": "data/images/paper/paper26.jpg",
+    "sha256": "e66bc5e7650e12d64bebabd46ec5e1c814e312c677f72d3556c06e2aa66febc8",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1488"
+  },
+  {
+    "id": "image_077",
+    "path": "data/images/plastic/plastic341.jpg",
+    "sha256": "ac16c747706a759a7010c88466769ecd70a9d0348f6e80e68d58b567e4fdf1c6",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2171"
+  },
+  {
+    "id": "image_078",
+    "path": "data/images/trash/trash37.jpg",
+    "sha256": "10bc95b47a1870bdc56ebfd73843edd207914efae70ff84b10e4b7a12e28758a",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2452"
+  },
+  {
+    "id": "image_079",
+    "path": "data/images/cardboard/cardboard381.jpg",
+    "sha256": "5d14a1bea6909c3ab86f976d03263861e93910596a2e9b995836546e516625d4",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0313"
+  },
+  {
+    "id": "image_080",
+    "path": "data/images/glass/glass10.jpg",
+    "sha256": "f11d856b820653d32078fa0b0cdca5b3976f1410d40fe8e222431d2087607f6f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0404"
+  },
+  {
+    "id": "image_081",
+    "path": "data/images/metal/metal148.jpg",
+    "sha256": "8b589d4d3c385ba8ff4f25b2b450ecf651ba437d2ebce67aa9b5eb4e71724c29",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0955"
+  },
+  {
+    "id": "image_082",
+    "path": "data/images/paper/paper490.jpg",
+    "sha256": "0a79fde1ce7784eaffff4d5902eb37de1a0f9b7500bb3ce3c1b7c5a97cb8f46d",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1744"
+  },
+  {
+    "id": "image_083",
+    "path": "data/images/plastic/plastic331.jpg",
+    "sha256": "b9b6354dafaf94c8e9aeb8e472ef7712193b3f11ae8ea72dfda7df52d35e91c5",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2161"
+  },
+  {
+    "id": "image_084",
+    "path": "data/images/trash/trash12.jpg",
+    "sha256": "e17b2ee40dac3524051c42121de539c097010e7cbdb572f17b329877b8833df7",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2407"
+  },
+  {
+    "id": "image_085",
+    "path": "data/images/cardboard/cardboard357.jpg",
+    "sha256": "868c4afe5202cd867753d6ff2422894c43d74d64b907db1d57fe33fd93f7307d",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0286"
+  },
+  {
+    "id": "image_086",
+    "path": "data/images/glass/glass157.jpg",
+    "sha256": "cc7e7354f7f9e59579775e989e76ffb826a2693095033eeaa373a1ea3a62402d",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0466"
+  },
+  {
+    "id": "image_087",
+    "path": "data/images/metal/metal235.jpg",
+    "sha256": "b4b65449c9b9d7f98ce5f304a51f8241a4a3bce4b57d44418670e298d715a31f",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1052"
+  },
+  {
+    "id": "image_088",
+    "path": "data/images/paper/paper91.jpg",
+    "sha256": "ca7957de64e9ed35415141e78514fd1d246c3a9b6451230619c36269ac513874",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1895"
+  },
+  {
+    "id": "image_089",
+    "path": "data/images/plastic/plastic153.jpg",
+    "sha256": "214c390cd34fce2b18dd269926f2dce3f7defb135278d800bcc0cea0db207aca",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1963"
+  },
+  {
+    "id": "image_090",
+    "path": "data/images/trash/trash6.jpg",
+    "sha256": "20018f7c4b30f387edbca44d6b4b1233f65fb0e194992119609d0af807985057",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2477"
+  },
+  {
+    "id": "image_091",
+    "path": "data/images/cardboard/cardboard375.jpg",
+    "sha256": "9d5dbc110b3bc4ec6a14dc2ea591aeb9997d91df54c3e069ec665bd07694dc8b",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0306"
+  },
+  {
+    "id": "image_092",
+    "path": "data/images/glass/glass69.jpg",
+    "sha256": "a628149c45066502561a77573c71accbafc87018e1128282c2b8f4f5c464cf38",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0867"
+  },
+  {
+    "id": "image_093",
+    "path": "data/images/metal/metal26.jpg",
+    "sha256": "06c1dd04695d400b37ba96e1fb2455b6bd8dbb6e7f0cb5b9b6cc0ffc4b6eb32b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1079"
+  },
+  {
+    "id": "image_094",
+    "path": "data/images/paper/paper261.jpg",
+    "sha256": "fffeb7a6d2d37225aee38ba0943b14b052529f3c4113c651913731b8eb80d52e",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1490"
+  },
+  {
+    "id": "image_095",
+    "path": "data/images/plastic/plastic139.jpg",
+    "sha256": "20b51c7dd0604e23b351783aaee67367ffcd8edfe34df32fc83e338fe5e13b9f",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1948"
+  },
+  {
+    "id": "image_096",
+    "path": "data/images/trash/trash74.jpg",
+    "sha256": "37e7a1e4a4b3acdd91d9a4a89d25e0e2b2b5f35b972952168a2fd5e278e9addc",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2493"
+  },
+  {
+    "id": "image_097",
+    "path": "data/images/cardboard/cardboard271.jpg",
+    "sha256": "f50c13b1af91c3ee565fe5b969017c652ca350b897c2bda2ab55070b96d5bcac",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0191"
+  },
+  {
+    "id": "image_098",
+    "path": "data/images/glass/glass167.jpg",
+    "sha256": "70749dbea65d0c7a0fcffd756af389a0dc508b2e9c92613b2e6826673ca778f4",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0477"
+  },
+  {
+    "id": "image_099",
+    "path": "data/images/metal/metal282.jpg",
+    "sha256": "6b283a3bafadb0b812d6032eabb77e76eacb862d3d7352b07e4ffff8eb94b623",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1104"
+  },
+  {
+    "id": "image_100",
+    "path": "data/images/paper/paper226.jpg",
+    "sha256": "ee07fc315592bd8a3ae9fd02da7604eb8e645b54baf155565be394454eac1997",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1451"
+  },
+  {
+    "id": "image_101",
+    "path": "data/images/plastic/plastic239.jpg",
+    "sha256": "f43fb84c64704b4ccd3117a763f018c3d1698e4dc4a50e6b362476fe14e93049",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2058"
+  },
+  {
+    "id": "image_102",
+    "path": "data/images/trash/trash57.jpg",
+    "sha256": "c7ee0e7c2884b87a5c453265ca11cb4bbf3e621eb0af36967a77d8ee74faf6d8",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2474"
+  },
+  {
+    "id": "image_103",
+    "path": "data/images/cardboard/cardboard372.jpg",
+    "sha256": "d0794e6bc06131435a388869c9d836045538403bc261d45e213d6adb72eac80c",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0303"
+  },
+  {
+    "id": "image_104",
+    "path": "data/images/glass/glass84.jpg",
+    "sha256": "4b91ae276e0d7d43d842608a18788fa3f7acde3ed171521275707d7616d825eb",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0884"
+  },
+  {
+    "id": "image_105",
+    "path": "data/images/metal/metal46.jpg",
+    "sha256": "0fd71c2e973de5faf29906659e41c111a8cb023f6dade971af1a2fc972ba0004",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1252"
+  },
+  {
+    "id": "image_106",
+    "path": "data/images/paper/paper268.jpg",
+    "sha256": "2de03f5598ae7f6182e5a3ce33516d2508185bedb6fba0987624483558c9e1c3",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1497"
+  },
+  {
+    "id": "image_107",
+    "path": "data/images/plastic/plastic144.jpg",
+    "sha256": "cb1e8246f2413ce6bdbf4ec97083a88eef3577ff55362fc0b0045373c514f641",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1954"
+  },
+  {
+    "id": "image_108",
+    "path": "data/images/trash/trash41.jpg",
+    "sha256": "f2ecd5c9e529eb4848bd7a7df35c81abc543d3bdbf7c3659b80ae8a6485b4ef3",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2457"
+  },
+  {
+    "id": "image_109",
+    "path": "data/images/cardboard/cardboard374.jpg",
+    "sha256": "d73ced2cbeec5aeb982aa5063d53c22598c367b5694743e7131fe12af74e23e2",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0305"
+  },
+  {
+    "id": "image_110",
+    "path": "data/images/glass/glass302.jpg",
+    "sha256": "39b5c2bce4fa36bd900247e549871485ca3be3a2eb318a3b425da04583f460e7",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0627"
+  },
+  {
+    "id": "image_111",
+    "path": "data/images/metal/metal100.jpg",
+    "sha256": "59ed484f669bb032b4ff95ff7304f60d0ac9b2b02eaaed7f132b1c450e3bd78b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0903"
+  },
+  {
+    "id": "image_112",
+    "path": "data/images/paper/paper466.jpg",
+    "sha256": "c76f0fb0e0c2a4b00c462f434438309e32e12392f729658269997d3626bd7d50",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1709"
+  },
+  {
+    "id": "image_113",
+    "path": "data/images/plastic/plastic233.jpg",
+    "sha256": "8962cbbe0477599e4565fdd6c37fba57ae9a391c92ff84390bcb38d06e0ef770",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2052"
+  },
+  {
+    "id": "image_114",
+    "path": "data/images/trash/trash120.jpg",
+    "sha256": "b7c5b1376393f9158951a75749488150e9847c1e3bad3a08a2c3e47a52d97d19",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2408"
+  },
+  {
+    "id": "image_115",
+    "path": "data/images/cardboard/cardboard364.jpg",
+    "sha256": "306d6a0f7fc048387a150f63699c79151d09dcc267e801840df7694720fc5c05",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0294"
+  },
+  {
+    "id": "image_116",
+    "path": "data/images/glass/glass438.jpg",
+    "sha256": "8e19f208abb0e92bf7a9ea90879496a3cf774abf4ccb1400dd8a5002d818b84b",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0776"
+  },
+  {
+    "id": "image_117",
+    "path": "data/images/metal/metal326.jpg",
+    "sha256": "f58e4a31e9d5b76d462d32ae5a530f50684bc525a95957e0d7958a84703649b0",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1153"
+  },
+  {
+    "id": "image_118",
+    "path": "data/images/paper/paper313.jpg",
+    "sha256": "6b55d190dacf6e904875b30c31a8a55d8dc01713b4de1a5d7d4972649e669e2c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1548"
+  },
+  {
+    "id": "image_119",
+    "path": "data/images/plastic/plastic114.jpg",
+    "sha256": "721001d815684542d682a210cdc5eb7f3ee84a6b45a5a2208275f5d9bb34c5bb",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1921"
+  },
+  {
+    "id": "image_120",
+    "path": "data/images/trash/trash53.jpg",
+    "sha256": "3336119215d7d0d000aaba1c7b19ecd96290d1f0576db8c97e7f693b2d1b4efc",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2470"
+  },
+  {
+    "id": "image_121",
+    "path": "data/images/cardboard/cardboard361.jpg",
+    "sha256": "6a62bee00c5bbe0670670e965aa1295eb6919c8808a08ca19202e331895b2df2",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0056"
+  },
+  {
+    "id": "image_122",
+    "path": "data/images/glass/glass149.jpg",
+    "sha256": "ec2d7c20b64c2cb0b417b98644c7c80ce98a4946137b2955699f2e883ac4a97a",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0457"
+  },
+  {
+    "id": "image_123",
+    "path": "data/images/metal/metal280.jpg",
+    "sha256": "2667ce6cb65c06bb6826444ffb2c2389042494b54c4a3cf0aee2a098d5a4220e",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1102"
+  },
+  {
+    "id": "image_124",
+    "path": "data/images/paper/paper80.jpg",
+    "sha256": "446d91c53349d060d565485ee9be553f3f0a694b5b2f56f40bd03ca4be8e4abf",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1883"
+  },
+  {
+    "id": "image_125",
+    "path": "data/images/plastic/plastic310.jpg",
+    "sha256": "178bcccdc927df8f61789569ea50814d110b0443355ecbb4227e4ae6452293d9",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2138"
+  },
+  {
+    "id": "image_126",
+    "path": "data/images/trash/trash21.jpg",
+    "sha256": "70cf27625f47d388ae067b2b74559dcaa498205a60140957e88413dc74c0f476",
+    "source_label": "trash",
+    "expected_app_category": null,
+    "group_id": "g2435"
+  },
+  {
+    "id": "image_127",
+    "path": "data/images/cardboard/cardboard140.jpg",
+    "sha256": "5c07ab0e59bbf265410c979526ab9b388b28a5fd5fe93fa7d713ed96954ba7f4",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0046"
+  },
+  {
+    "id": "image_128",
+    "path": "data/images/glass/glass105.jpg",
+    "sha256": "f24ff61b6f2a0fafba7c476265a7a12d5a4af6d48a5fbe2e79b059da8cb4dd43",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0410"
+  },
+  {
+    "id": "image_129",
+    "path": "data/images/metal/metal281.jpg",
+    "sha256": "c820ec4d35ec9f7f74ba3a42d0d5089dc2b9371eec31d5a81d366d7d1d2f7710",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1103"
+  },
+  {
+    "id": "image_130",
+    "path": "data/images/paper/paper49.jpg",
+    "sha256": "7ec43fc936a809ca74cb55daabd0097236017cb4f205de16befb96dda33e779c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1743"
+  },
+  {
+    "id": "image_131",
+    "path": "data/images/plastic/plastic56.jpg",
+    "sha256": "5f196349256f720044b8222e8e7027b95ab12afbd042c8c08c86e1ebf7637db8",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2336"
+  },
+  {
+    "id": "image_132",
+    "path": "data/images/cardboard/cardboard263.jpg",
+    "sha256": "da59749d8ac3a70598658f13558c4b632f968ac1a5fa4eac9af6d28278f33b18",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0182"
+  },
+  {
+    "id": "image_133",
+    "path": "data/images/glass/glass166.jpg",
+    "sha256": "37b39b89ac20b1e95790047208d505c94e11284d100b2005bf27fb297b278e3e",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0476"
+  },
+  {
+    "id": "image_134",
+    "path": "data/images/metal/metal69.jpg",
+    "sha256": "af49fd0677db625844199f24ff7ca542e5a2fbbb174839d57ae3ac034fcb28b7",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1277"
+  },
+  {
+    "id": "image_135",
+    "path": "data/images/paper/paper135.jpg",
+    "sha256": "2e51e5375c6ff51842ee556c2d31ed0447c8fe4836b523821dc0eaaa03174d97",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1350"
+  },
+  {
+    "id": "image_136",
+    "path": "data/images/plastic/plastic197.jpg",
+    "sha256": "2b8514ca220fb7845a3d00a99c9264aeb973ec292e43ee04adacda7d86436b45",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2011"
+  },
+  {
+    "id": "image_137",
+    "path": "data/images/cardboard/cardboard356.jpg",
+    "sha256": "38014677d0ca639b0c8a5ec235b9f7b7987cc95a77764c7dbcd5955f936b5f3e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0285"
+  },
+  {
+    "id": "image_138",
+    "path": "data/images/glass/glass382.jpg",
+    "sha256": "24ad3a3342e4f1fbf4ff5060171fb26835225df98dba3dbc0fa2269a71582110",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0715"
+  },
+  {
+    "id": "image_139",
+    "path": "data/images/metal/metal165.jpg",
+    "sha256": "eff1d07a51e334759b266f2651e87c59a615feefdf703a5fb7bf5934073ed192",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0974"
+  },
+  {
+    "id": "image_140",
+    "path": "data/images/paper/paper287.jpg",
+    "sha256": "6fc75011e3c5fac3ed013385945a324e4047880f0cca70ad2e47b01b17076a2d",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1518"
+  },
+  {
+    "id": "image_141",
+    "path": "data/images/plastic/plastic40.jpg",
+    "sha256": "d39aaa99980604a54b7b6fc5173a36dd8138b8dde3f3e4bae486a1ed78e78437",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2236"
+  },
+  {
+    "id": "image_142",
+    "path": "data/images/cardboard/cardboard261.jpg",
+    "sha256": "6a50dee7c1aaea0110dfe3483f88741407375757ff6bf34783ae2b241f13e98c",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0180"
+  },
+  {
+    "id": "image_143",
+    "path": "data/images/glass/glass492.jpg",
+    "sha256": "98877759ead414a4d505eaac1e37ae0a503fe30e9d104b6c66298baf5143ce7e",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0836"
+  },
+  {
+    "id": "image_144",
+    "path": "data/images/metal/metal62.jpg",
+    "sha256": "ba1e9103370776db0f48019aaa67ecf449d359e76b7f7cce8cc4fae189f8528b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1270"
+  },
+  {
+    "id": "image_145",
+    "path": "data/images/paper/paper366.jpg",
+    "sha256": "ea850c4b381a54d360db35fb5ad3bb002e3dffa2db7fe516f03c65d2a77e7121",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1606"
+  },
+  {
+    "id": "image_146",
+    "path": "data/images/plastic/plastic119.jpg",
+    "sha256": "8f05ce513eb42effe218cd00c0a552d1f610e53e40a44804335dadbf3ef2c0a9",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1926"
+  },
+  {
+    "id": "image_147",
+    "path": "data/images/cardboard/cardboard337.jpg",
+    "sha256": "fc9b771a9b4ae60823fde39497a4facd82926d13b51c0c851aeb6bd26bec2f14",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0264"
+  },
+  {
+    "id": "image_148",
+    "path": "data/images/glass/glass68.jpg",
+    "sha256": "b209df41ef8cf844aba8190a2655dc1d080f6409e541bf37d176773ebadc78b7",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0866"
+  },
+  {
+    "id": "image_149",
+    "path": "data/images/metal/metal162.jpg",
+    "sha256": "2142ccd5346addd31bb14056d17acaddfa61738d85b4a9a424714059263ac574",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0971"
+  },
+  {
+    "id": "image_150",
+    "path": "data/images/paper/paper496.jpg",
+    "sha256": "ea0e35589e6c56a3ede6489df7eba026abc77745e75c92224e1f18e58891cbcd",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1350"
+  },
+  {
+    "id": "image_151",
+    "path": "data/images/plastic/plastic334.jpg",
+    "sha256": "892ed231f4d541b31c3f49bc5765a8c93647ddf5a317034742f83d46cb940ad7",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2163"
+  },
+  {
+    "id": "image_152",
+    "path": "data/images/cardboard/cardboard267.jpg",
+    "sha256": "946cd8879f7fee0903565ffc3800ebda7ca33ac087561ca0bf1612714bcd4d5c",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0186"
+  },
+  {
+    "id": "image_153",
+    "path": "data/images/glass/glass439.jpg",
+    "sha256": "7eb308d3a1169c1cdfbb10c9a9facda01204aba733795f1051225c4932866b1f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0777"
+  },
+  {
+    "id": "image_154",
+    "path": "data/images/metal/metal248.jpg",
+    "sha256": "748f022de77f98b4f437853c8bfbe63c505115f1632f1c2379abc75485c743ab",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1066"
+  },
+  {
+    "id": "image_155",
+    "path": "data/images/paper/paper512.jpg",
+    "sha256": "8389eea3660c3bfcf6dac97bb4a4c0f39d2d1157a6c3d2769cf6f3bf3dd0e8f9",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1769"
+  },
+  {
+    "id": "image_156",
+    "path": "data/images/plastic/plastic34.jpg",
+    "sha256": "36ef6e2a3544bebfd29e73d3ded40dc58a05871f3712a02bace6f108ecf72a98",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2169"
+  },
+  {
+    "id": "image_157",
+    "path": "data/images/cardboard/cardboard342.jpg",
+    "sha256": "be001a7b04e7181e07a4bc372628114d44bcd4444ff9fd6a0db9de7f4867a227",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0270"
+  },
+  {
+    "id": "image_158",
+    "path": "data/images/glass/glass417.jpg",
+    "sha256": "f89d45dadc7209ea7521688288ff0f4967608a72e3026e3fbc39cdfd38953961",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0753"
+  },
+  {
+    "id": "image_159",
+    "path": "data/images/metal/metal383.jpg",
+    "sha256": "e8faf1522a235b7022da1fefabeb339e2c761c5ddb9c5d77b50fb82b2a68cfac",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1216"
+  },
+  {
+    "id": "image_160",
+    "path": "data/images/paper/paper76.jpg",
+    "sha256": "6cb1b0932891aaf84852c0b7a05adfc2d1711682af5918a26e63bbd5110b0a07",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1878"
+  },
+  {
+    "id": "image_161",
+    "path": "data/images/plastic/plastic370.jpg",
+    "sha256": "f12898504b448ad7c3134742b61d69297dde32f9b4b037d5a60dbe1c429ddafc",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2203"
+  },
+  {
+    "id": "image_162",
+    "path": "data/images/cardboard/cardboard383.jpg",
+    "sha256": "c3bc0ac0a346864525d4c75f9e6edb426e935659d5e70d3598fda0123b07d761",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0315"
+  },
+  {
+    "id": "image_163",
+    "path": "data/images/glass/glass73.jpg",
+    "sha256": "3634290f2e8e578e36042841453d307eb95437fdc0001834403b3a3f9b7d27e2",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0872"
+  },
+  {
+    "id": "image_164",
+    "path": "data/images/metal/metal273.jpg",
+    "sha256": "7642c2315d9009be45a58f9fbbd78a2e786f9b00d74f09213bbee05bdc2e5fd4",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1094"
+  },
+  {
+    "id": "image_165",
+    "path": "data/images/paper/paper442.jpg",
+    "sha256": "28a89d70d811cdbc534b659a7692f948a40de7415f76b3028a593c9fb6e43c52",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1691"
+  },
+  {
+    "id": "image_166",
+    "path": "data/images/plastic/plastic17.jpg",
+    "sha256": "fd9a37742993b172a194cd520203a6e684db8872facad1f8780da5f763b3ece3",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1981"
+  },
+  {
+    "id": "image_167",
+    "path": "data/images/cardboard/cardboard144.jpg",
+    "sha256": "10ceb0bffebd2fa284a0bd4000dfb9a0ee68af5412279cedcb414300be18161a",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0050"
+  },
+  {
+    "id": "image_168",
+    "path": "data/images/glass/glass277.jpg",
+    "sha256": "2d420703ffe1daa3b7966c2faa247c02bd020602c080940fc96f887634a7ba00",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0598"
+  },
+  {
+    "id": "image_169",
+    "path": "data/images/metal/metal143.jpg",
+    "sha256": "06a375005afe2eaa148c3151b5887374b35724bd7f0998027602c111a468565c",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0950"
+  },
+  {
+    "id": "image_170",
+    "path": "data/images/paper/paper25.jpg",
+    "sha256": "08d34a8e2c1c957356bac99fe209d888a26de1567219a05c709f9bad4622d902",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1477"
+  },
+  {
+    "id": "image_171",
+    "path": "data/images/plastic/plastic109.jpg",
+    "sha256": "bec428c22bb87fe0c47558ad00516742c36558c87d8da223803baa40e8bb450e",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1915"
+  },
+  {
+    "id": "image_172",
+    "path": "data/images/cardboard/cardboard280.jpg",
+    "sha256": "c34dc0814f96979e3df5383522338a06d370d3cd60004ba1829bcd0e6f4d7417",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0201"
+  },
+  {
+    "id": "image_173",
+    "path": "data/images/glass/glass423.jpg",
+    "sha256": "93593c57dd926131e3c2a1a2354936f9c898de04dc1c4d5b62b783908137bb8d",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0760"
+  },
+  {
+    "id": "image_174",
+    "path": "data/images/metal/metal159.jpg",
+    "sha256": "2db6e692e6f70e497acd068167546bb14ee4b3e423e8c80deb5a35a7215c2453",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0967"
+  },
+  {
+    "id": "image_175",
+    "path": "data/images/paper/paper386.jpg",
+    "sha256": "5a4eb22235a4eeed0170455067d4ce246adfac26a87679053bfc58f5f598e414",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1628"
+  },
+  {
+    "id": "image_176",
+    "path": "data/images/plastic/plastic401.jpg",
+    "sha256": "41691dd04158ed6b0a2cffe6470a4e4c28bc1a172d6b0abc57233f7564872443",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2238"
+  },
+  {
+    "id": "image_177",
+    "path": "data/images/cardboard/cardboard402.jpg",
+    "sha256": "0508c9888988e9c335d2ed849c10f4206e73bef9c2603b5fca4c73cb8d956eb4",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0337"
+  },
+  {
+    "id": "image_178",
+    "path": "data/images/glass/glass240.jpg",
+    "sha256": "af9a4dd92be8a8bbe9123c51acd35a11b01dc18f6703bb0ccfe0f5d735748014",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0558"
+  },
+  {
+    "id": "image_179",
+    "path": "data/images/metal/metal47.jpg",
+    "sha256": "44edfada36d51d2098507fb89d79f50e79df3ea8c2b122c18502ae782e0ca4f2",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1253"
+  },
+  {
+    "id": "image_180",
+    "path": "data/images/paper/paper353.jpg",
+    "sha256": "23db8d661b2814c349d03707bf918afe1a19f419397b0b10e6581984e9175bdc",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1592"
+  },
+  {
+    "id": "image_181",
+    "path": "data/images/plastic/plastic237.jpg",
+    "sha256": "46790a275ac54d841ca2f6a981f192a2c212473a9408f9b2fd5c42e021019c4b",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2056"
+  },
+  {
+    "id": "image_182",
+    "path": "data/images/cardboard/cardboard27.jpg",
+    "sha256": "ffa853cb7c8dc3fe1ef474084dbb5a275a132175096b3534090183d87569e9c9",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0189"
+  },
+  {
+    "id": "image_183",
+    "path": "data/images/glass/glass91.jpg",
+    "sha256": "c1c6eb287885d70899ab080246cb1fb6ccda43953c0d74d036d5937e0578b876",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0892"
+  },
+  {
+    "id": "image_184",
+    "path": "data/images/metal/metal142.jpg",
+    "sha256": "d0ec9cfc4fcd1e4f8d2ce2acef9a3390ef42f98a0bda76935e4a218d55265ebf",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0949"
+  },
+  {
+    "id": "image_185",
+    "path": "data/images/paper/paper207.jpg",
+    "sha256": "e943a0022479a2ebc65e0c288fcdfc4cf1ea811ec69731becb49608eb01ba3c6",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1430"
+  },
+  {
+    "id": "image_186",
+    "path": "data/images/plastic/plastic264.jpg",
+    "sha256": "1df8d5c5690689c8d0119bbb7f8fd98d94943931e281a0776f84a89eecb4250d",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2086"
+  },
+  {
+    "id": "image_187",
+    "path": "data/images/cardboard/cardboard135.jpg",
+    "sha256": "3e3a0532e27cab09824cc8de8dbc113e9597367ef0768c765bdad44f4e7869f1",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0040"
+  },
+  {
+    "id": "image_188",
+    "path": "data/images/glass/glass254.jpg",
+    "sha256": "49b80c75f7eef7b103083f8e1d61055a6aca02c33100c13ca19c752d9cd81c73",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0573"
+  },
+  {
+    "id": "image_189",
+    "path": "data/images/metal/metal156.jpg",
+    "sha256": "c09910726706083dedfa7d1e13e7dfe2d05ce66c2f422648e52ed2890928cecd",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0964"
+  },
+  {
+    "id": "image_190",
+    "path": "data/images/paper/paper168.jpg",
+    "sha256": "6d76c054d32b26ea011b9cf8f3587c5a4bb0bb1369ebbd50f2876fc499867ab5",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1386"
+  },
+  {
+    "id": "image_191",
+    "path": "data/images/plastic/plastic450.jpg",
+    "sha256": "dd4019a8f22ba1f519fe5a75936edb16ed8f9098f0274a67826face7129b59e5",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2292"
+  },
+  {
+    "id": "image_192",
+    "path": "data/images/cardboard/cardboard93.jpg",
+    "sha256": "082481ed884286c4380d107d5c20ec264ad27808210a960f2d7fe1acbfaeb2ca",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0396"
+  },
+  {
+    "id": "image_193",
+    "path": "data/images/glass/glass263.jpg",
+    "sha256": "92a9ab9dcd2bea53ccc6926bc4d1509e0eba74f124342b9190e3c92fa68de1b5",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0583"
+  },
+  {
+    "id": "image_194",
+    "path": "data/images/metal/metal24.jpg",
+    "sha256": "b135bd2ebbcaccd4f1e134372bf85e177d3f42afa5415758a9e4c615c57d8607",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1057"
+  },
+  {
+    "id": "image_195",
+    "path": "data/images/paper/paper281.jpg",
+    "sha256": "204aec08ea3e72d57d09f1f25b692c23ca2be48268914d5aa8dc5264ccd0c54d",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1512"
+  },
+  {
+    "id": "image_196",
+    "path": "data/images/plastic/plastic430.jpg",
+    "sha256": "1c639ba85cffc1704c6661df756984b81d362366b6190e42966b39018e2d4f61",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2270"
+  },
+  {
+    "id": "image_197",
+    "path": "data/images/cardboard/cardboard23.jpg",
+    "sha256": "6d0a8b0300bf3bb64274dc4752b94438a4f20100e6aaffcc731d12388811bb49",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0145"
+  },
+  {
+    "id": "image_198",
+    "path": "data/images/glass/glass256.jpg",
+    "sha256": "090284c9439f7721302127d75180f285d148ead5f923a3b0ca020260bacf18fa",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0575"
+  },
+  {
+    "id": "image_199",
+    "path": "data/images/metal/metal360.jpg",
+    "sha256": "5dbd501eccfbbaf0bd30ef527ccd97e050e9fd4398721fc2cc5ac6e5493c88ce",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1191"
+  },
+  {
+    "id": "image_200",
+    "path": "data/images/paper/paper503.jpg",
+    "sha256": "c180ebcfa2a33dc1be03fe5e76da08a57d11cbfe2f8b90849f6450c18d8e2e87",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1759"
+  },
+  {
+    "id": "image_201",
+    "path": "data/images/plastic/plastic64.jpg",
+    "sha256": "daaba9da8e9b2d76aae5c21030392f8069bd053c9993b2b227f6df5ded49e03a",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2345"
+  },
+  {
+    "id": "image_202",
+    "path": "data/images/cardboard/cardboard95.jpg",
+    "sha256": "9a52a19f10f0188a54c09716c926c29bed255f32c18d068b47795b442a1336de",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0398"
+  },
+  {
+    "id": "image_203",
+    "path": "data/images/glass/glass349.jpg",
+    "sha256": "2a05d2057ef441bb72b549c2faf5d5f519d1f0ba7e3f69b765fff30f5d91f0ea",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0678"
+  },
+  {
+    "id": "image_204",
+    "path": "data/images/metal/metal137.jpg",
+    "sha256": "8068751cd8ae7208f9f7af575fa1406cf8aeb5af232882baf091dd99544c2b5b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0943"
+  },
+  {
+    "id": "image_205",
+    "path": "data/images/paper/paper175.jpg",
+    "sha256": "f051d89e030cf2787b459a1586cc04d6ca226512899e41645916ff77ab6a68a6",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1394"
+  },
+  {
+    "id": "image_206",
+    "path": "data/images/plastic/plastic186.jpg",
+    "sha256": "7ef599e5edf2b0c5ba84992507aa5a90250faf7c1fa9cbc93c0c42601a0e0c24",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1999"
+  },
+  {
+    "id": "image_207",
+    "path": "data/images/cardboard/cardboard130.jpg",
+    "sha256": "c03d6ce3de22e4139e2429950d3c993f6924acbe505801e38ba88e34a6b769dd",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0035"
+  },
+  {
+    "id": "image_208",
+    "path": "data/images/glass/glass369.jpg",
+    "sha256": "d7e92c0bf35bbd89e620301bbb9418c4dd402514da897fe341f523b8ca82e5c5",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0700"
+  },
+  {
+    "id": "image_209",
+    "path": "data/images/metal/metal86.jpg",
+    "sha256": "c182b5868c699359a7196d6e91f77451ec43c76f82b1929ac57d56353920be31",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1296"
+  },
+  {
+    "id": "image_210",
+    "path": "data/images/paper/paper421.jpg",
+    "sha256": "2d38a56f93deb17e1ce71b48564ee56fdcb103c35b17e0bf98e4821d9eef04ec",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1668"
+  },
+  {
+    "id": "image_211",
+    "path": "data/images/plastic/plastic126.jpg",
+    "sha256": "219faadf8ca0140bbe363127e9414f3e53718c2ff180c4ac1a6173a66a2abae1",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1934"
+  },
+  {
+    "id": "image_212",
+    "path": "data/images/cardboard/cardboard343.jpg",
+    "sha256": "257611cab3bdb086ace64cb249436bb66da6a52ac2fc292a2b8a74b62b49c768",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0271"
+  },
+  {
+    "id": "image_213",
+    "path": "data/images/glass/glass20.jpg",
+    "sha256": "da59384bc0cec94c8f3b5b4e9fb60fc43037651a2eef134ad3e9cc54ee0a0c61",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0513"
+  },
+  {
+    "id": "image_214",
+    "path": "data/images/metal/metal339.jpg",
+    "sha256": "90eba51676932b482a1052128e3eb86fd318c988f5acf7c81eb959012c53ffc3",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1167"
+  },
+  {
+    "id": "image_215",
+    "path": "data/images/paper/paper256.jpg",
+    "sha256": "7033c6864102c25d3f4a68a330351f245ecd7bbc785d59e5b6829081eb1b62aa",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1484"
+  },
+  {
+    "id": "image_216",
+    "path": "data/images/plastic/plastic429.jpg",
+    "sha256": "de94c032e81df55a168ba4c0f6fdb6d6d91704cc799e34839fbe9c6500745a99",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2268"
+  },
+  {
+    "id": "image_217",
+    "path": "data/images/cardboard/cardboard295.jpg",
+    "sha256": "41ee3fc020aa9b670f392a81dba3dd965cf2bd79762b61fdb508f5ab79e2d55e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0217"
+  },
+  {
+    "id": "image_218",
+    "path": "data/images/glass/glass362.jpg",
+    "sha256": "552dbcbacc1c63cc69540259f4aa446454124bba167927a3e8d2151d2cc590eb",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0693"
+  },
+  {
+    "id": "image_219",
+    "path": "data/images/metal/metal206.jpg",
+    "sha256": "c40edd7d2496bf7a271c1c4f6125d24384a84944b4c5f4bb94f316438823bc9f",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1020"
+  },
+  {
+    "id": "image_220",
+    "path": "data/images/paper/paper590.jpg",
+    "sha256": "7aed1fd9b1cf2a04270b3d90e182dabcdb6c96d604000d0e24f5d8c78715f2fc",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1855"
+  },
+  {
+    "id": "image_221",
+    "path": "data/images/plastic/plastic326.jpg",
+    "sha256": "8674e04ee46792c5cc1c5148b070495a749f189d0495f18d9f8b29df428decdc",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2155"
+  },
+  {
+    "id": "image_222",
+    "path": "data/images/cardboard/cardboard360.jpg",
+    "sha256": "e46438a35440cd67f9214df0232ac1534408ad69e6f164586aacd69d2f73963c",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0290"
+  },
+  {
+    "id": "image_223",
+    "path": "data/images/glass/glass424.jpg",
+    "sha256": "3f106cb0813a448be81714e980df86c50260283f262d10b2ab0a5c6f81cc4af7",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0761"
+  },
+  {
+    "id": "image_224",
+    "path": "data/images/metal/metal364.jpg",
+    "sha256": "b95bc24b3a9779fac5aed239cc482c3eae8515e762b67f754464f9458307b03d",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1195"
+  },
+  {
+    "id": "image_225",
+    "path": "data/images/paper/paper41.jpg",
+    "sha256": "e121109328264a87c9a4f22986ae4e5a177807618393382eced5211b812c3acd",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1655"
+  },
+  {
+    "id": "image_226",
+    "path": "data/images/plastic/plastic191.jpg",
+    "sha256": "ec065cf4559fb3b6aca7e07624d2bed44edd2495850087dde7decbf2af6a8070",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2005"
+  },
+  {
+    "id": "image_227",
+    "path": "data/images/cardboard/cardboard353.jpg",
+    "sha256": "9bb88f6c16fd5944403a0e9da568e1908301422d5908b2b4af99cf50db12c504",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0282"
+  },
+  {
+    "id": "image_228",
+    "path": "data/images/glass/glass469.jpg",
+    "sha256": "0381217bb245aadb51014ebd8f8cd802013dc1ee9a3cfd263c5fa9563a346760",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0810"
+  },
+  {
+    "id": "image_229",
+    "path": "data/images/metal/metal138.jpg",
+    "sha256": "b152ec937b301f5eb955c08b2fab4ada9ea7d84a2f238294b211c30a62d1c342",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0944"
+  },
+  {
+    "id": "image_230",
+    "path": "data/images/paper/paper29.jpg",
+    "sha256": "f9967fecfa2ac3d694a8a4af77cd10268dfbb43faddeb21a180336a636ab81a7",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1521"
+  },
+  {
+    "id": "image_231",
+    "path": "data/images/plastic/plastic76.jpg",
+    "sha256": "447ead7e3de2c149161648bc34fcfbd4e9fe5d98efa686d617685631969b5159",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2358"
+  },
+  {
+    "id": "image_232",
+    "path": "data/images/cardboard/cardboard15.jpg",
+    "sha256": "2e3bc470e7c2d4838739df371a850a1abadcdaa3c1d98c9f06a6c9416502910d",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0056"
+  },
+  {
+    "id": "image_233",
+    "path": "data/images/glass/glass477.jpg",
+    "sha256": "14882250d08eb7d7e509275d44e326b5db190634c97221b3e8d93e3030c6e22c",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0819"
+  },
+  {
+    "id": "image_234",
+    "path": "data/images/metal/metal258.jpg",
+    "sha256": "408da93fefe2c7c939e13aabdde2c8ede85690177d8377a244d0794ec38466a3",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1077"
+  },
+  {
+    "id": "image_235",
+    "path": "data/images/paper/paper214.jpg",
+    "sha256": "2f3f3552a8d8fa4e80648fa19af5c83e21f0c0c20b013545ebfd1f8cd833c8f6",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1438"
+  },
+  {
+    "id": "image_236",
+    "path": "data/images/plastic/plastic67.jpg",
+    "sha256": "bac537b6725eceb69e3aa20ed650cb9540aff2543e83e9df4214394c008f48c3",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2348"
+  },
+  {
+    "id": "image_237",
+    "path": "data/images/cardboard/cardboard283.jpg",
+    "sha256": "e9efede53192ffd5126cb11ce465ffcc102a3fb65120c3e0663b2f2ce18cb74e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0204"
+  },
+  {
+    "id": "image_238",
+    "path": "data/images/glass/glass407.jpg",
+    "sha256": "90c0931c3cf6c7ed6ccbbf8d1bc81b248876b19a9a84f5aa9dcd56809abe8af3",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0742"
+  },
+  {
+    "id": "image_239",
+    "path": "data/images/metal/metal13.jpg",
+    "sha256": "a4d7df36d807f540e62fb91552e0a1926a8154c30c80fbf4207d4c1b845c4e6d",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0935"
+  },
+  {
+    "id": "image_240",
+    "path": "data/images/paper/paper577.jpg",
+    "sha256": "9ce06b4214115851c2a0b489cf5506521eaddc4827f4557e9ac7bc1a6a7213b3",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1840"
+  },
+  {
+    "id": "image_241",
+    "path": "data/images/plastic/plastic424.jpg",
+    "sha256": "3f3832c7c25c9b7f8fddaf2ade395408e7881c9624ede81e0ac7c02899a6e7e4",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2263"
+  },
+  {
+    "id": "image_242",
+    "path": "data/images/cardboard/cardboard74.jpg",
+    "sha256": "59bd90b91ea0e57f74a27fece286fea17e421fccbcb9a1a137e1141ee5b4bb69",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0375"
+  },
+  {
+    "id": "image_243",
+    "path": "data/images/glass/glass445.jpg",
+    "sha256": "7dedc80de04250cc8fc8668b818bc6cc2933a749006f2a40dd3d28ec5c442c84",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0784"
+  },
+  {
+    "id": "image_244",
+    "path": "data/images/metal/metal5.jpg",
+    "sha256": "0d7a4d93a05909296f09b8e7717252bf51dd2630ac120418155f590beb005e93",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1256"
+  },
+  {
+    "id": "image_245",
+    "path": "data/images/paper/paper278.jpg",
+    "sha256": "fdc84b251b53941070fca55f2a1d9344f3b84687f08fdcaf8b6262d1210740f7",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1508"
+  },
+  {
+    "id": "image_246",
+    "path": "data/images/plastic/plastic289.jpg",
+    "sha256": "9ce5bf6a6e1486c1c6c09a9adedbbfb9abcf0c026a7fed1fbf7d7a0008b54696",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2113"
+  },
+  {
+    "id": "image_247",
+    "path": "data/images/cardboard/cardboard317.jpg",
+    "sha256": "9ee00b4d9ea88e330ec53523c2dea1b780385dd28690b76f1ae871138802bc3c",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0242"
+  },
+  {
+    "id": "image_248",
+    "path": "data/images/glass/glass231.jpg",
+    "sha256": "4e6863464c1fa0976c3177e9cb6117e481ff252f6b7294faed6bd2d4aeb7d868",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0548"
+  },
+  {
+    "id": "image_249",
+    "path": "data/images/metal/metal211.jpg",
+    "sha256": "249e102551f9b38e40bc026485a7be3a7623f3abbfcd0108ee8cea531d0532f4",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1026"
+  },
+  {
+    "id": "image_250",
+    "path": "data/images/paper/paper384.jpg",
+    "sha256": "d419be16b9299f863b9cb62b392221ba0b7f7ee9723b93ee2aa39d6efab64ef9",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1626"
+  },
+  {
+    "id": "image_251",
+    "path": "data/images/plastic/plastic363.jpg",
+    "sha256": "406d94f0202c91a7396337fffc1ab626151fccb951aa4ccc3b221ef87a1ea6ae",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2195"
+  },
+  {
+    "id": "image_252",
+    "path": "data/images/cardboard/cardboard305.jpg",
+    "sha256": "416cf318238625e3c4a465e685e372ea5edbb69c10c832b666b2fdb1050bc17e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0229"
+  },
+  {
+    "id": "image_253",
+    "path": "data/images/glass/glass83.jpg",
+    "sha256": "956d8be4a2512c9cba2208849ef6350a64205ebd4aedc88705a5a3a584c0b7df",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0883"
+  },
+  {
+    "id": "image_254",
+    "path": "data/images/metal/metal7.jpg",
+    "sha256": "9b90ca957763cc688295ce4d2ac488b588f1c16384ebe4bf62c12373b0203968",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1278"
+  },
+  {
+    "id": "image_255",
+    "path": "data/images/paper/paper96.jpg",
+    "sha256": "f310fda98ea28062df72f8ff060e63f6ab4ae0496da18a32b01ee9110cb4d848",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1900"
+  },
+  {
+    "id": "image_256",
+    "path": "data/images/plastic/plastic269.jpg",
+    "sha256": "cdb990f12cecb4b31a21ff16f7fb7db098bf62825606de5769571b1b1d988ff9",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2091"
+  },
+  {
+    "id": "image_257",
+    "path": "data/images/cardboard/cardboard229.jpg",
+    "sha256": "2ad343008c70f6944bfa9c17e20d739957622803e62c54b9ccc0e27bbf4ab3b2",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0144"
+  },
+  {
+    "id": "image_258",
+    "path": "data/images/glass/glass400.jpg",
+    "sha256": "d4816cc6379b22bfcbcb6709337e08dfc0bb6c037bf20072fa79dc63b628442f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0735"
+  },
+  {
+    "id": "image_259",
+    "path": "data/images/metal/metal257.jpg",
+    "sha256": "0647d5376a54912ffb1ad2a53a18139a3d78d5901f34f9e372dab207f6dc7c3c",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1076"
+  },
+  {
+    "id": "image_260",
+    "path": "data/images/paper/paper569.jpg",
+    "sha256": "72d0fbc7794576c241cecfdacbabdac24a61ece7c9d9dd6734158cc6040a0185",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1831"
+  },
+  {
+    "id": "image_261",
+    "path": "data/images/plastic/plastic388.jpg",
+    "sha256": "3cea91cd461f29869fb632d8e6e4ee625dcc6dcdaf4d2a3e5c457c70a0ed7bd9",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2222"
+  },
+  {
+    "id": "image_262",
+    "path": "data/images/cardboard/cardboard167.jpg",
+    "sha256": "aeef14b55de1b144084e8c760d2353476589ab96310af05ab3efc395eabf2fb4",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0075"
+  },
+  {
+    "id": "image_263",
+    "path": "data/images/glass/glass371.jpg",
+    "sha256": "4b4c2b6c1b12ae00bd8b4075aacaf05c4127f26a70f71a389060155f8adc475f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0703"
+  },
+  {
+    "id": "image_264",
+    "path": "data/images/metal/metal232.jpg",
+    "sha256": "efb51aa6882025d081049b6bb807b664430e630be9f1285d993fd392f6a2bb4a",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1049"
+  },
+  {
+    "id": "image_265",
+    "path": "data/images/paper/paper260.jpg",
+    "sha256": "185094a156a4f7e66bf42e8901621859727d5835eedf36102c2ca4a4419c9b9a",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1489"
+  },
+  {
+    "id": "image_266",
+    "path": "data/images/plastic/plastic316.jpg",
+    "sha256": "49318dd9db948da708c19047298d85870d0e764ca7d98be8e957d308b5781240",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2144"
+  },
+  {
+    "id": "image_267",
+    "path": "data/images/cardboard/cardboard111.jpg",
+    "sha256": "6e3a26fd8d05780baf6107b104a2d077f4046fe5cda9f00aa12c8a34630dbd0e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0014"
+  },
+  {
+    "id": "image_268",
+    "path": "data/images/glass/glass212.jpg",
+    "sha256": "dad8d57ce5f7de43c823e6cd481af0b53ae1f3dc41d92beef37fea03527b47de",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0527"
+  },
+  {
+    "id": "image_269",
+    "path": "data/images/metal/metal141.jpg",
+    "sha256": "86a37aa48d59b282eacbc926500172c55c7836b4ad45517423c23cc99f7058c4",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0948"
+  },
+  {
+    "id": "image_270",
+    "path": "data/images/paper/paper222.jpg",
+    "sha256": "95538159877b7076fde78f55fb9c9ee4e688e8a51b440ac01ca55d62f034837e",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1447"
+  },
+  {
+    "id": "image_271",
+    "path": "data/images/plastic/plastic129.jpg",
+    "sha256": "cc4229329892f78ad0551448cbb1d659834e211bfce1aa839d4877b88f410c20",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1937"
+  },
+  {
+    "id": "image_272",
+    "path": "data/images/cardboard/cardboard59.jpg",
+    "sha256": "4f9771df1dd0aec9a905098a05d2a8f426adc266d532b2ed2d76800c01b95bf3",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0358"
+  },
+  {
+    "id": "image_273",
+    "path": "data/images/glass/glass281.jpg",
+    "sha256": "9d015edae42ccb821521d675ccd03a12820cb15feb1d7697ca932773fb7999db",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0603"
+  },
+  {
+    "id": "image_274",
+    "path": "data/images/metal/metal327.jpg",
+    "sha256": "6efc5622ce7a76fffb3785f57fa8dbdf44dfc99956c2a2909a8ee46b8cc92dec",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1154"
+  },
+  {
+    "id": "image_275",
+    "path": "data/images/paper/paper459.jpg",
+    "sha256": "d27e94858036fc53947cb3d3747d7bf1f1dc8cddf6d03bffa1f4742b84b61d6f",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1709"
+  },
+  {
+    "id": "image_276",
+    "path": "data/images/plastic/plastic103.jpg",
+    "sha256": "87b7c1963f3edaf573ca0b650117b57f082754cf03e96e9b5f32c89bb0d4baf3",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1909"
+  },
+  {
+    "id": "image_277",
+    "path": "data/images/cardboard/cardboard78.jpg",
+    "sha256": "922a4eebb8634424a2b96f8d649cb97ef38f98bd08148f973c010edcb8c31de6",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0379"
+  },
+  {
+    "id": "image_278",
+    "path": "data/images/glass/glass170.jpg",
+    "sha256": "4b1396d54ca62643c1a7a5ccf3bae8ba0e880551c13e3f61d391ba608bcfcee0",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0481"
+  },
+  {
+    "id": "image_279",
+    "path": "data/images/metal/metal163.jpg",
+    "sha256": "344a7f02c7d2f4cfeb25b734c802eda5e8c1a683a0ffc57e14a3d1f045bbc696",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0972"
+  },
+  {
+    "id": "image_280",
+    "path": "data/images/paper/paper424.jpg",
+    "sha256": "23e78e4678ddb10aa6d602d59c6bc6050bf66f6fcedd4c46265ada535706f265",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1671"
+  },
+  {
+    "id": "image_281",
+    "path": "data/images/plastic/plastic394.jpg",
+    "sha256": "86404f9ce0592b4dbc0c53ea0354c85114bf9e0fc640719b31400273ed929db8",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2229"
+  },
+  {
+    "id": "image_282",
+    "path": "data/images/cardboard/cardboard169.jpg",
+    "sha256": "a6b0a3670259dd8027b06e87ae292e8eca1c87634d785e8949a42c7d19709f04",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0077"
+  },
+  {
+    "id": "image_283",
+    "path": "data/images/glass/glass189.jpg",
+    "sha256": "f25c94515d94fcaf9c132576eb4bd0247e6578c0cd0932941e5abec8a5339b68",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0500"
+  },
+  {
+    "id": "image_284",
+    "path": "data/images/metal/metal217.jpg",
+    "sha256": "735503b328adb446f9787f872a439af4ca5bf2c33041b3728432d59d01504a6a",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1032"
+  },
+  {
+    "id": "image_285",
+    "path": "data/images/paper/paper450.jpg",
+    "sha256": "330019bcede08076860bad6d91aff0c352af470c12ebff3bf02a8072ead81c44",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1700"
+  },
+  {
+    "id": "image_286",
+    "path": "data/images/plastic/plastic259.jpg",
+    "sha256": "f62bf0b618248826ba92dd8e1b5fc33cd929e6563d3d1613c08c4f4745481cf3",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2080"
+  },
+  {
+    "id": "image_287",
+    "path": "data/images/cardboard/cardboard395.jpg",
+    "sha256": "7a97a90ad526f5298c13ad8e43f92189838fddf1d525537e8bb4b9bc76d510b6",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0328"
+  },
+  {
+    "id": "image_288",
+    "path": "data/images/glass/glass235.jpg",
+    "sha256": "7f02f6f62d55711120fa46d8dd5493f10057ccba85dec378df1dabbd5986ce88",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0552"
+  },
+  {
+    "id": "image_289",
+    "path": "data/images/metal/metal310.jpg",
+    "sha256": "10bff8c5d8e0dc1bdd5785f57de5e4a0b69913813781b10cf5ecf09b42bbe6b9",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1136"
+  },
+  {
+    "id": "image_290",
+    "path": "data/images/paper/paper164.jpg",
+    "sha256": "3a2f5b1baa2445cdc1d776bb8c928c088f453e1f6576ac9c1486299fab84d2ad",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1382"
+  },
+  {
+    "id": "image_291",
+    "path": "data/images/plastic/plastic404.jpg",
+    "sha256": "3805dc91d17d98623af7b5c2d018b85944d42796b4fa9395323177d86119225b",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2241"
+  },
+  {
+    "id": "image_292",
+    "path": "data/images/cardboard/cardboard139.jpg",
+    "sha256": "5d9a890325e8be067316639d0a107166c5fa5025a693271941bfe282cc350598",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0044"
+  },
+  {
+    "id": "image_293",
+    "path": "data/images/glass/glass472.jpg",
+    "sha256": "05b945d5d004b3c64416a2b92727d8b493f87b63732e03fb5180376d34600c70",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0814"
+  },
+  {
+    "id": "image_294",
+    "path": "data/images/metal/metal6.jpg",
+    "sha256": "37091e78c6dcb2b65011ff77534e0c24008c8ec6f6cdec4252e2b94ddcbbc64b",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1267"
+  },
+  {
+    "id": "image_295",
+    "path": "data/images/paper/paper501.jpg",
+    "sha256": "e3bb68ec0d8d6fb0628a6671c8740c3bcb01fff7d7632805923f126d0b9f70ed",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1757"
+  },
+  {
+    "id": "image_296",
+    "path": "data/images/plastic/plastic390.jpg",
+    "sha256": "74eed91f34db1284b8e69bd6c54dd37c97722f961493d3e7ae45725a8119033d",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2225"
+  },
+  {
+    "id": "image_297",
+    "path": "data/images/cardboard/cardboard183.jpg",
+    "sha256": "8746597e062e9897fd53526a66c5ac35c2aefca4ca2c5e6cf3f928b87362e55d",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0093"
+  },
+  {
+    "id": "image_298",
+    "path": "data/images/glass/glass223.jpg",
+    "sha256": "bf345ab195a5cf81b79b382c042f2b10d211a88ccef6830620f54ebc9df362df",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0539"
+  },
+  {
+    "id": "image_299",
+    "path": "data/images/metal/metal31.jpg",
+    "sha256": "bf029f4e238e7aeb266d8a5947e33f18cb17bebce18ed97e2ca9db0671f10c6d",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1135"
+  },
+  {
+    "id": "image_300",
+    "path": "data/images/paper/paper593.jpg",
+    "sha256": "202989661312ee01f985e621b8da49d47785e2fe5e25fa05e0da86acd19fd0bd",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1858"
+  },
+  {
+    "id": "image_301",
+    "path": "data/images/plastic/plastic301.jpg",
+    "sha256": "163c1534d5cb13b304af123c5961f60ac3dd1773148675e96fdb7e468c155c9a",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2128"
+  },
+  {
+    "id": "image_302",
+    "path": "data/images/cardboard/cardboard86.jpg",
+    "sha256": "0c0f13539196d62fd91ddf05ace7a2d4d980dbc3800cb532e97f9e75362f3f8b",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0388"
+  },
+  {
+    "id": "image_303",
+    "path": "data/images/glass/glass145.jpg",
+    "sha256": "d65ac069201523a3e4cb1adb2748522da9e37dd422c174584761507414ffa7a2",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0453"
+  },
+  {
+    "id": "image_304",
+    "path": "data/images/metal/metal349.jpg",
+    "sha256": "26a14c609e2c6987fa33338986e0396b3fcc018938742916d732ef52848862d8",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1178"
+  },
+  {
+    "id": "image_305",
+    "path": "data/images/paper/paper461.jpg",
+    "sha256": "75f0bbfa2b658d55e3feff9cf2c8122dd467b05ebb99491ba833088e5bad5d4d",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1712"
+  },
+  {
+    "id": "image_306",
+    "path": "data/images/plastic/plastic69.jpg",
+    "sha256": "caa7044e8e8913d0394c7fc4007dc9f40578e57d810e345e80badc68f809954f",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2350"
+  },
+  {
+    "id": "image_307",
+    "path": "data/images/cardboard/cardboard46.jpg",
+    "sha256": "774d6c72b77fafe3e1caac78568ed0a24449cdb72a96a2430ecc8c5c8377884e",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0344"
+  },
+  {
+    "id": "image_308",
+    "path": "data/images/glass/glass102.jpg",
+    "sha256": "5a4394c72619374152d0dfb44c38d22060993bd9781955bc632fac99a464c028",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0407"
+  },
+  {
+    "id": "image_309",
+    "path": "data/images/metal/metal115.jpg",
+    "sha256": "a686ac7ebf082b096d362654713571ded683da0355f6a8bfd58bfd96498dfa3d",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0919"
+  },
+  {
+    "id": "image_310",
+    "path": "data/images/paper/paper338.jpg",
+    "sha256": "30e1b52627648dd1befa6133789e732a2fa77ca53ca802b112af4053972397fb",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1575"
+  },
+  {
+    "id": "image_311",
+    "path": "data/images/plastic/plastic293.jpg",
+    "sha256": "d38eed6abb53bab0066797a23de7260e23ba0f6c2f2912d968633edfe5a49510",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2118"
+  },
+  {
+    "id": "image_312",
+    "path": "data/images/cardboard/cardboard250.jpg",
+    "sha256": "db13544f3b344b8f49b2c2da857ad0aabe503fbae3a08c7ac4526bd86ea27a1b",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0168"
+  },
+  {
+    "id": "image_313",
+    "path": "data/images/glass/glass72.jpg",
+    "sha256": "f527881746641648a7b0522a5bf446e6d0e34b08cd1a2ec35308539347637a36",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0871"
+  },
+  {
+    "id": "image_314",
+    "path": "data/images/metal/metal3.jpg",
+    "sha256": "a8c75d9475f6d0dd16a6f68c800d37d8910e74f23240d0510e47532239027714",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g1123"
+  },
+  {
+    "id": "image_315",
+    "path": "data/images/paper/paper31.jpg",
+    "sha256": "9cb0f0a8b09d20626752b88d2f1d30e13ff4012b2052639b07350d04f28d023c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1544"
+  },
+  {
+    "id": "image_316",
+    "path": "data/images/plastic/plastic32.jpg",
+    "sha256": "dd4b43a6ba69f04f3264f855f632f83f1cb5656b8bd47c08a958176662bcb27a",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2148"
+  },
+  {
+    "id": "image_317",
+    "path": "data/images/cardboard/cardboard313.jpg",
+    "sha256": "599b5806792a91633a29552b7c7d041a38dc2bafc47d9a198a14fbf64ea74cb5",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0238"
+  },
+  {
+    "id": "image_318",
+    "path": "data/images/glass/glass295.jpg",
+    "sha256": "6ee935357eff0892280896c41d8f0dac64c415a0194e28c2e224dd28deeb176e",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0618"
+  },
+  {
+    "id": "image_319",
+    "path": "data/images/metal/metal174.jpg",
+    "sha256": "8ae03f7749fc396d487244ed1cad32954c5d579fcd2620b609ac8f7f578bad14",
+    "source_label": "metal",
+    "expected_app_category": "Metal",
+    "group_id": "g0984"
+  },
+  {
+    "id": "image_320",
+    "path": "data/images/paper/paper532.jpg",
+    "sha256": "8bcd2587bab0e7a5db16c85ab5cf9128feb66e014abaca8dfa4de307bc431706",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1791"
+  },
+  {
+    "id": "image_321",
+    "path": "data/images/plastic/plastic227.jpg",
+    "sha256": "aab36d5a8153cdf5533467fffdb0fa843ed0db87f46bbd19f0f634eb2fde11fc",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2045"
+  },
+  {
+    "id": "image_322",
+    "path": "data/images/cardboard/cardboard49.jpg",
+    "sha256": "c3dde25c4e27a9ce16061e54d0862c7fa0af89ad957e59a955454bd6ea33ecae",
+    "source_label": "cardboard",
+    "expected_app_category": "Paper",
+    "group_id": "g0347"
+  },
+  {
+    "id": "image_323",
+    "path": "data/images/glass/glass184.jpg",
+    "sha256": "9e2b82a7d9e1b266764a7735b9f8d6b10530d15063ccd9180a9b5a91fc8d1d9b",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0495"
+  },
+  {
+    "id": "image_324",
+    "path": "data/images/paper/paper170.jpg",
+    "sha256": "e63f334f8f268dd4695c7842342ea1add475ff12b59f41179085834c5f0e6171",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1389"
+  },
+  {
+    "id": "image_325",
+    "path": "data/images/plastic/plastic325.jpg",
+    "sha256": "74a0b1c162d1f631f57a2470976f21de0b5ca218a709a40baa9f6f49c18308a5",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2154"
+  },
+  {
+    "id": "image_326",
+    "path": "data/images/glass/glass114.jpg",
+    "sha256": "6098988022480b9c9b7472aed9c531d64279a3eb9f19c255b0d991458d03c7a5",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0420"
+  },
+  {
+    "id": "image_327",
+    "path": "data/images/paper/paper395.jpg",
+    "sha256": "cfa21de8e6076f3fe36fbb4adc3d70af54c4a6a25b4d9152881aae08e31c0bf3",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1638"
+  },
+  {
+    "id": "image_328",
+    "path": "data/images/plastic/plastic314.jpg",
+    "sha256": "694e49b212ea8b4c1f4cad6ea8758c3a5b7aae9b54bb2da120ddbad3ca146d9e",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2142"
+  },
+  {
+    "id": "image_329",
+    "path": "data/images/glass/glass42.jpg",
+    "sha256": "b2f6fc320df5a2e21f07e4a7dc8927e99c505c2630ed036ef4fce8f1156600e4",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0756"
+  },
+  {
+    "id": "image_330",
+    "path": "data/images/paper/paper381.jpg",
+    "sha256": "35415039975290f0c7d36c93f5fc684c147e8632e93e9abddacb2cff35f0aad9",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1623"
+  },
+  {
+    "id": "image_331",
+    "path": "data/images/plastic/plastic283.jpg",
+    "sha256": "b9154db665ebc5955e2999b6b54c2702f7b895cf89705cbc9f4d284796fd5f1b",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2107"
+  },
+  {
+    "id": "image_332",
+    "path": "data/images/glass/glass333.jpg",
+    "sha256": "10e792bc96429a72d468bed74d16b2d96dddc62d58fd1a004e33bd0c25e9d795",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0661"
+  },
+  {
+    "id": "image_333",
+    "path": "data/images/paper/paper371.jpg",
+    "sha256": "921ddd2bb02e7200f0e3260b8a3e639246335b997283dc3790c306a1715a1cb5",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1612"
+  },
+  {
+    "id": "image_334",
+    "path": "data/images/plastic/plastic193.jpg",
+    "sha256": "776539e44e0e0a70b9691a97fc5803048d4e6435f2ac37c6f94054c89f65f177",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2007"
+  },
+  {
+    "id": "image_335",
+    "path": "data/images/glass/glass287.jpg",
+    "sha256": "3f136831cbe89c6e52fa4e675a7d6f55b5ea5e97fc5422a2ffa633c35898ce8a",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0609"
+  },
+  {
+    "id": "image_336",
+    "path": "data/images/paper/paper399.jpg",
+    "sha256": "6c15c94952ed7b3d68d37ac959b7eb79af921100649f312d6779f78c131b4600",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1642"
+  },
+  {
+    "id": "image_337",
+    "path": "data/images/plastic/plastic24.jpg",
+    "sha256": "0bf1327c0f1a2d08994b88c56e332f4f36c3b8dac07c59c8965e85c7e9741a30",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2059"
+  },
+  {
+    "id": "image_338",
+    "path": "data/images/glass/glass21.jpg",
+    "sha256": "94414919083006bdaa55d3fa5c1cf98324b0c3a87436c6d25c27e34ef9ffaaa6",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0524"
+  },
+  {
+    "id": "image_339",
+    "path": "data/images/paper/paper172.jpg",
+    "sha256": "846cd3a2d5456ebcd00a66353cdd8f4bac1055eb0910a87a9e7b9493aa780492",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1391"
+  },
+  {
+    "id": "image_340",
+    "path": "data/images/plastic/plastic364.jpg",
+    "sha256": "c2bc088c8e2082ed3d0cd72ec1eb7d1d329b961509741da37525ab303aaa3d74",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2196"
+  },
+  {
+    "id": "image_341",
+    "path": "data/images/glass/glass26.jpg",
+    "sha256": "d817076b3146b09fccaef94569900837a6f6c8c0524fd6d443f6234fc7e2897a",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0579"
+  },
+  {
+    "id": "image_342",
+    "path": "data/images/paper/paper61.jpg",
+    "sha256": "9ae5e85e7a9cb655510f9f48d4a53a84faa3d51d045524e030a23a75ca1e577f",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1862"
+  },
+  {
+    "id": "image_343",
+    "path": "data/images/plastic/plastic170.jpg",
+    "sha256": "1f4467071265642d3170c0336c19644f5f9b7b3944cfb5b5ad41f8771094e801",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1982"
+  },
+  {
+    "id": "image_344",
+    "path": "data/images/glass/glass34.jpg",
+    "sha256": "469732764a37f039d827de6764e99a864d3fc95f2469d5397a6ef3f7c6a5e82f",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0668"
+  },
+  {
+    "id": "image_345",
+    "path": "data/images/paper/paper36.jpg",
+    "sha256": "d20cc7e0a9cbbdc163183c88cc37d65d40156001f931568b5bd944f42ce433aa",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1599"
+  },
+  {
+    "id": "image_346",
+    "path": "data/images/plastic/plastic63.jpg",
+    "sha256": "16518e0987964ac97caa28fe32fe0f0908e7c33db070418126d5cc9c05f0e22d",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2344"
+  },
+  {
+    "id": "image_347",
+    "path": "data/images/glass/glass135.jpg",
+    "sha256": "da6da5f684a7073a2a22c2e01e1ff7fe2122bc543e28b4573be1f84a049a1f4e",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0442"
+  },
+  {
+    "id": "image_348",
+    "path": "data/images/paper/paper357.jpg",
+    "sha256": "7deca712ee1eb68294f1558bec2bc1d34c96d079686d8bb35783e88e2cd3d583",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1596"
+  },
+  {
+    "id": "image_349",
+    "path": "data/images/plastic/plastic287.jpg",
+    "sha256": "894adaed8f5888ccec198d9084553d1b1218e0f05bed3a5e8aa6918f0faece36",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2111"
+  },
+  {
+    "id": "image_350",
+    "path": "data/images/glass/glass415.jpg",
+    "sha256": "bae5907e90053845469c3f15e587f4364990b39c1841d52b1aab06756a3240a4",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0751"
+  },
+  {
+    "id": "image_351",
+    "path": "data/images/paper/paper535.jpg",
+    "sha256": "b1873815e7343f96ce71943ba13d0de9acdffcb3daaf61d6a5293ea91e580ca7",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1794"
+  },
+  {
+    "id": "image_352",
+    "path": "data/images/plastic/plastic122.jpg",
+    "sha256": "54408331bae646ccabeb2e77330bc9430d6c6ea7440f294ab7aeed0c458b4add",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g1930"
+  },
+  {
+    "id": "image_353",
+    "path": "data/images/glass/glass496.jpg",
+    "sha256": "c4658f7cf319de5a4aee93c0f194ff8624b90250a49fdf0e9105c5211ba15655",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0840"
+  },
+  {
+    "id": "image_354",
+    "path": "data/images/paper/paper104.jpg",
+    "sha256": "68825f8e99c794dafe3e72e0eed1b4c9f29b289672f1216ca23b182be6c0d390",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1316"
+  },
+  {
+    "id": "image_355",
+    "path": "data/images/plastic/plastic432.jpg",
+    "sha256": "ba6a9b30bd8d3701ac084706995bb3f68a3e56dffacfc0b4d667ef2690512624",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2272"
+  },
+  {
+    "id": "image_356",
+    "path": "data/images/glass/glass448.jpg",
+    "sha256": "412b46561dbf161c5f7882223d89c2b6fce78823a98d477947bb7e0372f573fa",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0787"
+  },
+  {
+    "id": "image_357",
+    "path": "data/images/paper/paper13.jpg",
+    "sha256": "057644efe18833281f00eb77a07ad4024d626d1c6f3bc2130b97868def2e6408",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1344"
+  },
+  {
+    "id": "image_358",
+    "path": "data/images/plastic/plastic367.jpg",
+    "sha256": "50d02a73cce4116b4c1853a25ac9b1dc913d41c37e219ead22b58d25e32b7157",
+    "source_label": "plastic",
+    "expected_app_category": "Plastic",
+    "group_id": "g2199"
+  },
+  {
+    "id": "image_359",
+    "path": "data/images/glass/glass101.jpg",
+    "sha256": "9d56e6e03f7f995df99576e22433fc6733efdaf0d27e3e85e7c74c6b5c14d38c",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0406"
+  },
+  {
+    "id": "image_360",
+    "path": "data/images/paper/paper277.jpg",
+    "sha256": "dfaae0e9d165ae8ae4f0c3d033dddf8fecd070d377c21e590be8b1d33d7cf04d",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1507"
+  },
+  {
+    "id": "image_361",
+    "path": "data/images/glass/glass104.jpg",
+    "sha256": "7816a545b6bfa2d84a09ca273b21849998b88eb26ed7d855987fb00f619365b0",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0409"
+  },
+  {
+    "id": "image_362",
+    "path": "data/images/paper/paper59.jpg",
+    "sha256": "868bba7189276887f4f84a656cdfcd0f0934cb0a0308e8eba7806f37e7317e66",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1854"
+  },
+  {
+    "id": "image_363",
+    "path": "data/images/glass/glass14.jpg",
+    "sha256": "8bf2937d21fe919fd3e32f72b60e93d1068ef5f88c122280b2097d0b69d91332",
+    "source_label": "glass",
+    "expected_app_category": "Glass",
+    "group_id": "g0447"
+  },
+  {
+    "id": "image_364",
+    "path": "data/images/paper/paper397.jpg",
+    "sha256": "7fdb4554d77ec39d4585018167349eb455e9a5358b4000afd7b3817b356b7071",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1640"
+  },
+  {
+    "id": "image_365",
+    "path": "data/images/paper/paper64.jpg",
+    "sha256": "d2976d8bd28f32817e8449f4aa100d10dddd104fef8e08b2eabadc16e54dcd3a",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1865"
+  },
+  {
+    "id": "image_366",
+    "path": "data/images/paper/paper346.jpg",
+    "sha256": "716014709461961df48d4fb1f89e93889a975e47f4e42e05c6f596d135d0a34c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1584"
+  },
+  {
+    "id": "image_367",
+    "path": "data/images/paper/paper524.jpg",
+    "sha256": "3028470d0eee7c5c2030e78b086fa6c656467788ce7953867ae728262e197f50",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1782"
+  },
+  {
+    "id": "image_368",
+    "path": "data/images/paper/paper444.jpg",
+    "sha256": "fb4af369300166fabdb19b079a2c3062f4f80fa12852dfce3f04c1380743c4e5",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1693"
+  },
+  {
+    "id": "image_369",
+    "path": "data/images/paper/paper478.jpg",
+    "sha256": "eadbe7b81899d3fd5e9a8fd309d30dce3d51a722c6b56a5560a1c6a3c58df07c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1730"
+  },
+  {
+    "id": "image_370",
+    "path": "data/images/paper/paper116.jpg",
+    "sha256": "031dd1191a2dbacb3366708667ea6ba4fe68d87619ba9366e36d7a68bc8f7e9b",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1329"
+  },
+  {
+    "id": "image_371",
+    "path": "data/images/paper/paper73.jpg",
+    "sha256": "cfc16f691225374dedc84d4fdaa372b3350aa7ec2499250b6e9cd120f159eaaa",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1875"
+  },
+  {
+    "id": "image_372",
+    "path": "data/images/paper/paper575.jpg",
+    "sha256": "38119fcc2f80936b404ef9b72083cae5e9d8fc8d97ec28e771e3b7fd5c215680",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1838"
+  },
+  {
+    "id": "image_373",
+    "path": "data/images/paper/paper69.jpg",
+    "sha256": "762411e33898bcebc7d6d682246156588719e5618e03bb70cfd2e70cf91fe2da",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1870"
+  },
+  {
+    "id": "image_374",
+    "path": "data/images/paper/paper173.jpg",
+    "sha256": "0ffc10afaa6661b7ce9373bcdf1a1ec0de0f5415f6da4e441ff4f15dbd9e9429",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1392"
+  },
+  {
+    "id": "image_375",
+    "path": "data/images/paper/paper10.jpg",
+    "sha256": "a662ba456e386945b85e1a6e6f36406e509fabd4ce75345fa3b765ec2815ca81",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1311"
+  },
+  {
+    "id": "image_376",
+    "path": "data/images/paper/paper32.jpg",
+    "sha256": "1fb0815ea681a3fd401551c8e7573dfc12abafeeced521d526973a6e0338312c",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1555"
+  },
+  {
+    "id": "image_377",
+    "path": "data/images/paper/paper130.jpg",
+    "sha256": "75773feaa96f67fa6fa6da14b3caef3311dc2786e50c6f69e0fe20e0927dc6de",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1345"
+  },
+  {
+    "id": "image_378",
+    "path": "data/images/paper/paper279.jpg",
+    "sha256": "36335b010a2b78c5d5ad34f2e8ad5e410ac61d836ec86eae8437c15bd0a002c1",
+    "source_label": "paper",
+    "expected_app_category": "Paper",
+    "group_id": "g1509"
+  }
+]

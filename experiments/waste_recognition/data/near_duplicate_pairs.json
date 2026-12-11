@@ -1,0 +1,122 @@
+[
+  {
+    "a": "data/images/cardboard/cardboard361.jpg",
+    "b": "data/images/cardboard/cardboard15.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 3
+  },
+  {
+    "a": "data/images/cardboard/cardboard72.jpg",
+    "b": "data/images/cardboard/cardboard386.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 2
+  },
+  {
+    "a": "data/images/metal/metal50.jpg",
+    "b": "data/images/metal/metal120.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 2
+  },
+  {
+    "a": "data/images/paper/paper108.jpg",
+    "b": "data/images/paper/paper101.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 5
+  },
+  {
+    "a": "data/images/paper/paper284.jpg",
+    "b": "data/images/paper/paper180.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 1
+  },
+  {
+    "a": "data/images/paper/paper308.jpg",
+    "b": "data/images/paper/paper305.jpg",
+    "phash_distance": 0,
+    "dhash_distance": 1
+  },
+  {
+    "a": "data/images/paper/paper349.jpg",
+    "b": "data/images/paper/paper246.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 4
+  },
+  {
+    "a": "data/images/paper/paper390.jpg",
+    "b": "data/images/paper/paper185.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 1
+  },
+  {
+    "a": "data/images/paper/paper392.jpg",
+    "b": "data/images/paper/paper152.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 4
+  },
+  {
+    "a": "data/images/paper/paper451.jpg",
+    "b": "data/images/paper/paper345.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 0
+  },
+  {
+    "a": "data/images/paper/paper466.jpg",
+    "b": "data/images/paper/paper459.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 1
+  },
+  {
+    "a": "data/images/paper/paper496.jpg",
+    "b": "data/images/paper/paper135.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 6
+  },
+  {
+    "a": "data/images/paper/paper53.jpg",
+    "b": "data/images/paper/paper314.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 5
+  },
+  {
+    "a": "data/images/paper/paper534.jpg",
+    "b": "data/images/paper/paper522.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 2
+  },
+  {
+    "a": "data/images/paper/paper547.jpg",
+    "b": "data/images/paper/paper123.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 6
+  },
+  {
+    "a": "data/images/paper/paper549.jpg",
+    "b": "data/images/paper/paper176.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 3
+  },
+  {
+    "a": "data/images/paper/paper56.jpg",
+    "b": "data/images/paper/paper540.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 4
+  },
+  {
+    "a": "data/images/paper/paper74.jpg",
+    "b": "data/images/paper/paper68.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 2
+  },
+  {
+    "a": "data/images/paper/paper89.jpg",
+    "b": "data/images/paper/paper474.jpg",
+    "phash_distance": 4,
+    "dhash_distance": 6
+  },
+  {
+    "a": "data/images/paper/paper99.jpg",
+    "b": "data/images/paper/paper147.jpg",
+    "phash_distance": 2,
+    "dhash_distance": 2
+  }
+]
